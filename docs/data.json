@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-01 05:10 UTC",
+ "updated": "2026-12-01 05:47 UTC",
  "usdcad": 1.4265,
  "portfolio": {
   "start": "2026-11-12",
   "start_cash": 10000.0,
-  "value": 10015.49,
+  "value": 10015.5,
   "pct": 0.0015,
   "bench": 9686.68,
   "bench_pct": -0.0313,
@@ -23,7 +23,7 @@
    {
     "tk": "ITUB",
     "cost": 500,
-    "value": 517.89,
+    "value": 517.9,
     "pct": 0.0358,
     "px": 7.81,
     "buy_px": 7.32,
@@ -121,6 +121,14 @@
    "deep": null,
    "news": [
     {
+     "title": "Government begins fresh review to identify CPSEs for stake sales",
+     "source": "Moneycontrol.com",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbVpZbThHdkVFVVk1ZHhzcDJocExPcU1vOVdUbEdhMmNTMUtzNWFsMDZUMTVPWXRzcExFVzdmT3llUjl5bEtreEM0Nmo5YnhLaFN5cDhoekZzZnh0WFF6ZWRJOFE0YzBLZjlIVVBHalZ6Qmx1eEhHVkFwdUVxVjYxVGttMmRibGtkQ3BRNWM0QnhNZnpqc25sOW5ScGR0SzB5eEgzbGRsYlE3XzVKdGxjR3pwcXVYN2RyTGlwZnJhNEtKMEtIUmhRRmU0a01rZw?oc=5",
+     "when": "2026-12-01 04:14",
+     "ts": 1796098469.0,
+     "flag": false
+    },
+    {
      "title": "Fairfax Financial (TSX:FFH) Stock Still Trades Below Fair Value",
      "source": "Simply Wall St",
      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaTNvQ1lKUE9ncWx1V1RETlo1SGpqUEFLdWZpUW9QVHk3TVRubm1TUTJWZHhlaGZuUGt5Mm03NEV5WEFnUGxHTGZBZmFGeWlKRUIxRGZiTWx2XzR0Q1huSHhxN2VCelRGVnJPNGROcFpVVUZUTjM2ZklDUEJaYWFtS2RoTmlSaUJucWlhak9YWWJPWkZlT3RrY1RuNmliRTdLTWdheFlRVzVkRzZZSmhmbk1QS1h4Q05idUgxcGJtVEsxSjZiOUpnT1FoZVdmb3BONEhPdFVkMUlEUFItd3pnUWU3NNIB6AFBVV95cUxQMnNYcFRTZ2Y0Q01vWGVTQVRvTk9TUVNKeG5oZnprS0ZDRkRJeWlqd0hnNXRRM1l4akkxYWF3WjZidFc0c2laNXh1UE54S3haUXFWNWFORE9aZzlBdmhnTU5JMlZLc2hHMy1zMmFyWktOODBZMGV2bExrUHF5NDNIeUxNQUJESk04eHpueWRrQTFQa3E3SlZFb3JYUzRpS1BaRzQ0X3ZCS2RuYURLcTFRMXlqNEE3Rm5TVjJEMGRvTFRXd1NJQ1pTSVZtbUN1Ym1idVNzbnNSN09pbHdkOXRMNW4xUEZvNng3?oc=5",
@@ -150,14 +158,6 @@
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1dkS2dJMDkzUXlRMHk5ak1CaW03UWNoTmhOQW9neDNHT2Z5QlFGLW1ZUHNUUFVmR25OOVNJVVNCNUNvNHFHQzNPYkV1eU5KT01YTUxXVmotV05kc3BLNHFhZHJqcW5VdGRlblhJclM2dndrS3YzU0ZvcFI2MmZ1S1lRRzB3eDQ2R1Faa0lVcGZNcWZ3cThPU1k3VFA5Z1Y2ZVp1ZzAwQ2ZSVFN5WWZybnl3?oc=5",
      "when": "2026-11-30 12:35",
      "ts": 1796042127.0,
-     "flag": true
-    },
-    {
-     "title": "Monday\u2019s analyst upgrades and downgrades",
-     "source": "The Globe and Mail",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcW5HRkZlMGpwVmtrcElTWDRReXQ2aS1Sdi1hdWpRQU5Tdjd3MG96eTVwNE5aLWZBX3M1M1dVb3hNcy1xZl9mY3Iyc0N2RVJta2N0X2R3LVpWMXhtM2M1SnhZb1d0bXd0VTNoRWQ1UEkxaG9hYU5sMnVVUW13M1FFZDJjZXFwYmo4b1pDTXJqdXJ5Ty1VVWZIOFBCQ2lxa1JiTEhaZEpIYXdCN25tZGlsQ0djRngtVldiODV1YQ?oc=5",
-     "when": "2026-11-30 11:35",
-     "ts": 1796038551.0,
      "flag": true
     }
    ]
@@ -211,6 +211,14 @@
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZXlGaUx0cG5HNzdid0dEa2pKeUdheG5iUFpEV3hpU2lnZXd4MUZyMl95N1VOS0ZXMjdGTGpYSTZRQ25uUHphMlFMME9BZl8tZ3hsMVhLWXp3V1QzRFNSaTlEbGlOTUdhdWhIaElfdFJkamJEVkdXSkZBaVBEclo2YmdoVC1MUlBDemEzOXl0Wm11S19GRGl6U0hIdVJXc0tST0JoZ3Vkc2Fxc3RSelhDcmhCbXVIdGU1NzBrWkc0YzVyeE44?oc=5",
      "when": "2026-11-30 20:31",
      "ts": 1796070690.0,
+     "flag": false
+    },
+    {
+     "title": "Atea ASA (MKL.HM) income statement",
+     "source": "Yahoo Finance UK",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16QzBuektmcjN1VFI3TUFhWWVHZmFpNEhNTWZHaGxnSXpZU0p6UERHNUpRWm1WNzd2Q252bGFEVkoyNHlWak8wM293T2xEWUZtTVd2V2tkZkp2a1RGT0Q4dnl4cw?oc=5",
+     "when": "2026-11-30 14:09",
+     "ts": 1796047783.0,
      "flag": false
     }
    ]
@@ -416,20 +424,20 @@
      "flag": false
     },
     {
-     "title": "Canada\u2019s Oil Producers Target Late 2027 for Pathways Carbon Capture Decision",
-     "source": "EnergyNow",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV3BhSm52aExHdnhIdl9fNjFkZHlVZWpmMGoyM1JkYmZib3dabllpX0hxdGZTWDdOYkNJMGpCT0RLTXY4X0NCQVBXZGg3QmNqNkw3SW50UE5VZE94WE9ISXZrWmM1WTA2X21oZWUzT0RrVUdKdUl1YklZN011dzFYd0p2RWJrOUNzR1ZiUmNONzdxX3BHTkdRQmdwRzlwYWJKSHFQaWpzb1c?oc=5",
-     "when": "2026-11-30 23:47",
-     "ts": 1796082453.0,
+     "title": "S. Korea\u2019s Posco Adds Chord\u2019s Marcellus NatGas Production to LNG Strategy",
+     "source": "Hart Energy",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR0hXUWtzTXpMOHRveDc4MnZCVjdJZWJvQzRxYTU0U1d1Z1BvOHJSbmlWUHlfeGNIdEZ5Uy1EZ3J1U25PVldUT2ROQXJYMTREUldaVG9tWkFzMDRrQTEtOEYyRmdvUjMtREVwdGdKTlNIMHA2dmg0TFUxdVRRWjg4RVVDbkMwLTBoSC03MW5BRUotWVJCb196LVJmanFxSVJvZ2FWQ3BERGN3ZzVJVWJnUGFIdDg4NnRKWFE?oc=5",
+     "when": "2026-12-01 00:33",
+     "ts": 1796085197.0,
      "flag": false
     },
     {
-     "title": "Major shareholder opposes $2.5B takeover of Advantage Energy by Canadian Natural Resources",
-     "source": "WestCentralOnline",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMnhPNzdodWVlSFlQZ1JQQ3FiRVB3QkIxOVBuV2NKNllTQ0VCV2tPdHd0emZoQjJSUi14bHBOaFhzUUNraHhUd0tnajBReFN3SlBtc2dMN0lQWUdjamI5aUhZY1FXYmhYbXZSU3M5SXRqZ2Rwd0hTVUtwUmk3dnVFdVE2UlQ4cUN0MWRkU0s4aVQ3ZGtyS2RpVEwwTWhST0VUQm0wbUVrcXJldVB3VkpFcjhRclJtLVRrd3gwc1hNbGxjNzFmVzJ5UE1JRQ?oc=5",
-     "when": "2026-11-30 22:03",
-     "ts": 1796076206.0,
-     "flag": true
+     "title": "Data Centers Consume Less Water Per Acre Than Some Common Crops\u2014Enverus",
+     "source": "Hart Energy",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRVB3OWhHLVhxYTNudmYzZ201cDNPQlBER3lsOVBtZzZyMHowUmRTUW45MFJYOEhNQ21kUUcyQWNKazZQZWRiUkxMQW5jdV9wZkxjWjRwN3VnWk9JUnBzYVZTY0kxaHU3QzFhcXYwbmhmYVRIZ3JBZnd0UXl3MmZUTjNmNDV1Y1JSS1M0MHhiOThrZnVKY0F4Tnp5Yw?oc=5",
+     "when": "2026-11-30 23:57",
+     "ts": 1796083048.0,
+     "flag": false
     }
    ]
   },
@@ -544,11 +552,27 @@
    "deep": null,
    "news": [
     {
+     "title": "Form 4 MUELLER INDUSTRIES INC For: Nov 30 Filed by: GLADSTEIN GARY S",
+     "source": "StreetInsider",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRlNvU0VaeTYxRmJhZE5BT3hTUDVQMmxyX01ycVVxazRnM2JFeXhJZ1ZJdWJBeTNSdFlWaTNtUktFb2ZtTm1mZkJzSFBnczhJV2duTGkxQ2habFdFVTEzbVpCZ3pILXJQMEZQMmVXY29Uckt2bF9lZjBGTzdzWExJa0FUcW5RUkJCaUI3eUloQzFQNWtHOTQ4dUYwYzQxSU1iWDJyS3hDZWdlNlpELWwyeHlaZTFlV2RqaWJ6TkVCN3I2NXlSZmt3?oc=5",
+     "when": "2026-11-30 21:50",
+     "ts": 1796075437.0,
+     "flag": false
+    },
+    {
      "title": "A Mueller Industries (MLI) director gave stock to a charitable foundation where he serves as a trustee.",
      "source": "Stock Titan",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRzFCWFJKSVRqeU52emlzYXpuMGdLRGViRGVseGt5TlNMazNSVEstaHJJOG5faU5yMW5mOVpNaEl1VEZtVG9rblk2YWFzemZ2X09hbEJNX1pRVklrNko3RktHdnpnT2NxZm5IWmxZMWxfREVoc2dId2t0aDFiX2x4Y3hfOFltdGZwcjgwQTNvUG82dUdkdVZzekNiT015X1hUbVppeDF6NHhwQ0JIRjhtZC1Ja3dlZw?oc=5",
      "when": "2026-11-30 21:50",
      "ts": 1796075433.0,
+     "flag": false
+    },
+    {
+     "title": "ESAB Corporation (ESAB) Options Chain - Yahoo Finance",
+     "source": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYjUtck1XdHlybnk2WXVleC1GSHdQMGY4dzc0eUN6OEZRSUVSNXVKOUs0b3FSbldIc0s0M1NMdDVLOVNzdlptSUZ6R1AxSEc3cjdaM19xQ3ZUYTljNjBkTjZfa21NY3Y4Y19Bc1lpaEpaTEFoM2hoTnh4UURzZlBGQlNjZU4zNFBRUjRna3NjQ1VtZw?oc=5",
+     "when": "2026-11-30 20:07",
+     "ts": 1796069254.0,
      "flag": false
     },
     {
@@ -584,6 +608,22 @@
      "flag": false
     },
     {
+     "title": "MyCPE One buys AssureOne, adds practice management, tax, audit, accounting",
+     "source": "Accounting Today",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRG43UkNKb1V2SmtTNHFrSUUxODFaX3BXQ3FQMS1zWFBzdjIyS0VYTlQwQWNKTmhmeW5iYzJvbWE2ZGwwTDdTd0J5MGJQYmxZY3pBaTA5bTJGYmVkWThzcFVFWmVQc295Z296TUpnRERQdFRDTGZhR1hGVF93RVJXRVZWTVBHRmw1enBTbmtjUjd2UXp1UjdHR25mSURyQzBTVm85MkhPUE9JOU9SaFdTdXZQLTNDV0dvMU95Rm93?oc=5",
+     "when": "2026-11-30 21:31",
+     "ts": 1796074317.0,
+     "flag": false
+    },
+    {
+     "title": "Fears SoFi Stadium tickets will skyrocket as city passes new tax",
+     "source": "New York Post",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZjVnNUUxQVphZW9MQlNqWlg4VHJsb3Zna2dGdnplWGp6SDhRN1lnVy1HREIyOXlUSVBYTnltMHhwMjVFLVozSWpwZWp3SE1rNVE2QWd5cG5ad0tEYThPWmpLY1RaU0dyREFCZVJJOHNrM3UyUFUtVVdJSzJtM1RHcGtDWlRyUjlEcTNKdDRTTlQ3MDNpSC1COHhXcC0xOTZRekY1cS10bjRVUQ?oc=5",
+     "when": "2026-11-30 19:59",
+     "ts": 1796068740.0,
+     "flag": false
+    },
+    {
      "title": "Target Cut and Mailchimp Sale Keep Intuit (NASDAQ:INTU) in Focus Near 52-Week Low",
      "source": "kalkine.com",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVU5aUUIwVlhTOU5XWExrcnB1MjJON0RJVHQwblp0bmNrUld2QzQwMjZuaGxLbXJJVVlpSDNLRTZ4SjBZb3dKM241bE1ocndTYUV2OEY3QnNMYkFFZ2FQY0paUzRYM2JjUjAzMUNHd0VDOE5jVUJjQ05IQmhkT3hoUGlDVTU2OW9XNzR4d0pLV0E4MU9GV01YS3dHLU5CUkpZMS1FR0VQcUVDOVpFaERRMTRHbXc?oc=5",
@@ -597,22 +637,6 @@
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBRjF1ZklvUjl6MWtETF9vcmNselNmYWVKNHQyNV9qM2FYZVJrVE5wVWM3S0hPWlA4SHBMN2lybHFBWHRCbHNBeDFnNy1pblY0NC1IUGFNWEtlRHJycWI0?oc=5",
      "when": "2026-11-30 16:55",
      "ts": 1796057748.0,
-     "flag": false
-    },
-    {
-     "title": "Watch Houston Rockets at LA Clippers",
-     "source": "Fubo",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wVldHUGdnSWhYa2pEM091QThrU3dRaUptUUdmVzNWMmtqTXR1WTZXLWF2OFlYby11TFJOZjhIZVVUaDJmdVNicS1kYU1uNHBEWmRZcllINzF3cHR5OVA4?oc=5",
-     "when": "2026-11-30 16:37",
-     "ts": 1796056663.0,
-     "flag": false
-    },
-    {
-     "title": "Where Builders Meet Agentic AI: What to Expect at the Intuit India AI Summit This December",
-     "source": "Analytics India Magazine",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdTl6OTdseGJYbERqQWpwZjF3MENQaVFqaVJHcHU5dGkwT0lGdXJDem1pd0lONlhfa2RuQzBPR2xuT21EZTBrcHlfNDVINUNfUzZTQjF4NU9aMnNSN1R1M1pCdFA5UHZzSFU1dUlNMTRTMW1sSWp2N3F4NVEtRURhY1NlMVA2Y3ppWkUwUV9fSk5lX0tZa2ctS2J1S1NnQ2ExWDRvYmg1bElmWnQ3TTRfYTZBdFVid0wzQVUzS2ZnVEYtNS1SYkdPVk5IZk5DQQ?oc=5",
-     "when": "2026-11-30 14:15",
-     "ts": 1796048112.0,
      "flag": false
     }
    ]
@@ -656,19 +680,19 @@
      "flag": false
     },
     {
-     "title": "Canadian Imperial Bank of Commerce (TSX:CM) Opens The Market With A New Anthropic CDR",
-     "source": "Kalkine Media",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcURfaXRGQXJ4MWpFRVRqZDB1Q29fNXdBazd5ejR2YVphRVZsZ0Vpdk10NzBzV2NDWXpkSkFKb1NRRWh4ZjlYWWpPeFV5bnl4UnV2bXBOM0FPcWcxVDJNcUp5eW5Id0JLRU9tYmxkdEdCWmVROEFvRzZKOFBKRXF3aWV0QlNsTkszdXJnVDNZakVQalBQVmhZN19wMW9hWXBOTkRhZkxfYnlIbm8wUE0wX2xfRDJZdS1vVXZlVjNLYXpJbWQzc1E?oc=5",
-     "when": "2026-11-30 20:55",
-     "ts": 1796072100.0,
-     "flag": false
-    },
-    {
      "title": "Canadian Imperial Bank of Commerce (CM): Notes tied to EURO STOXX 50 offer 150% to 170% upside with 20% buffer",
      "source": "Quantisnow",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMk9Pemo4V0pxeWJZTzNraldydVdTaDJYZkM0eHpISTJJSXBtNzFWMDZaVGZnWUp6WTMxVWNVeF9ZV2U1blkxWUtrSnBKMkdHcmlvWU15Vm1HdVZZa3dZdExvU01VVzFXNDh5TUNEcHNoWGNpSFhCS1ltbDhUTXprUzBsVFZhLWVXX1R0aENWYVkxY2dQeUc4ajR6ajdZbjZs?oc=5",
      "when": "2026-11-30 20:51",
      "ts": 1796071886.0,
+     "flag": false
+    },
+    {
+     "title": "BoC could hike and cut more often, CIBC says",
+     "source": "Canadian Mortgage Trends",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZzVXN2FlRC1LUlhVbnhyY3k2TVFxSXVBV3BEc0doWFB6T2VhT0haZVhaUVloaXpVbkFnNVEyaVFJeDMwUjQwbVVEZXd3dDdLZGJ6NDlfNUhMRzdJSWFCcXA3UTB2TnRma3doVXpHSHJ2WFN0NjlyZUZuaWFtMEdJSktPQlBHZ1VYX1hucHFCeFMtd2RwSzVJZHNFNlF2OVNQWUNTX0c0VHhtb0M0WjBCQkVmZUI?oc=5",
+     "when": "2026-11-30 20:02",
+     "ts": 1796068959.0,
      "flag": false
     }
    ]
@@ -688,6 +712,14 @@
    "deep": null,
    "news": [
     {
+     "title": "Wireless Mouse Under 1000: Five Verified Picks in India",
+     "source": "TechnoSports Media Group",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT1d2ODgxZzhCcEJNMUlWSllmbEU1XzY1ZFg5TTVNMWN2akFocS1LbDU4MW9xYThpbWRYRXVmVU1RWGUycWxzY1o1cm0wdGdqYVllNGllcEdJSEYteHk0bDBmaEVsNWdaR1hSM05VNXRQQWxrbXREY0VvbTZ5V3ZMeUZSdnQ?oc=5",
+     "when": "2026-12-01 05:23",
+     "ts": 1796102622.0,
+     "flag": false
+    },
+    {
      "title": "Gaming Mouse Under 1500: Four Picks for India",
      "source": "TechnoSports Media Group",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbkU0cmpEQ0trUFNzU3E2R0N1cDN5NTdxUFFUVkRVVFJnQTZPX20wcEdOTnlPYWt5aHlKUHpkU3hzNUNTNWU1TUY4LWJYdV91YXpyXzlYTk5tTVE4Tk1nMXIwcHFPcU5JNXFRUThiNnRxSzlSZzluYXdaU01pTVp2aW9SYUtFcUpLSVNtYjBB?oc=5",
@@ -706,9 +738,9 @@
     {
      "title": "A Look at Logitech International SA (LOGI) After 5.8% Decline -- GF Value $100.76 vs Price $97.49",
      "source": "GuruFocus",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTnBlWVIxUG1YbExhbndJRERwRGtUR2FGeWpMeXJYcEpPVzJfRFVuck5NTWR4VkxqMVlQNC1FNEJzZWVfTFVSQzNuZkYtY2pfeFk0d0d5TFUxTnZlZlBGbUJaM2o4aDczd3N5LTZ4LXdXZkl5RDhHTDJlN29mY2UtbVJaODVYeWlpb0pQbklWSmpjUVBWSUwtVXNCZ1Noa2VvWktoRjlRNEhFZGtxMEt1T2pUcXByNGNlellnSjJnTl9LRms?oc=5",
-     "when": "2026-11-30 23:53",
-     "ts": 1796082833.0,
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8wM3ZFWDB5SEhELWVmb1hjdkUzUUZoVlpqdG5vVmNOeHVPb3U0ZUItRXlOSldvTEYwM002NmVlaTUwdmlLbXRla21wQXEzRDg?oc=5",
+     "when": "2026-11-30 23:44",
+     "ts": 1796082290.0,
      "flag": false
     },
     {
@@ -717,14 +749,6 @@
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUWYwMXVqLTFURGsxMThGREpkcDBldDVmbjZ3Q0MwY1R1Vkp5Z0NaOG9pcUFlLS1FaEk4RWNzMjVQMUVBVVpaX1JmSjhxeVVaSVBadVlVNXVKNVZmTHluQWJkUWN4UFhvX0tzTHAzUWl4MS05c2R6UlJJWUlNbEZQVVNzSFl2bGdLNUtHOGxwNDBGX1NFbGVmVllSUnc1NF9EYXd5aU5Gb01fLUFtZXpNY09KcmZTaUFpaldV?oc=5",
      "when": "2026-11-30 23:04",
      "ts": 1796079841.0,
-     "flag": false
-    },
-    {
-     "title": "Save 34% on Logitech G316 X 75 Gaming Keyboard - How-To Geek",
-     "source": "How-To Geek",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON3p3RFR4aDk5cHdkMVJSVEpzWGVtdl9Uc1EwNjZvbDlvajJoVXAtdmdrVTl4SVFXamdqSEg5Q3p5TThPUmtxVzBrZVJwNklyTEczdWN0amhBUWxGUVVUZWp1OUFEVUM2VFdwYi16ZkVuSDN5NjhSMlpGZ1hUMVFoTEp6OXRsN1d5M3lJMDJYbkh0YXBpT0NJblB1ckVMc2pxbEZF?oc=5",
-     "when": "2026-11-30 22:09",
-     "ts": 1796076555.0,
      "flag": false
     }
    ]
@@ -839,6 +863,14 @@
    "src": "https://sec.gov/Archives/edgar/data/69633/000110465926121107/nssc-ex99d1.htm",
    "deep": null,
    "news": [
+    {
+     "title": "Top US companies by market cap - page 24",
+     "source": "Quantisnow",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBReEZKX1Ytdl9Fb2o2R1JWbWs5QlJsVUhiRFhHck1aM3UzOFM1SDdwNVd4Y0w1TzkwLVhZejAxRU9WelJpVzRwWU9SRnRrRTFyd1VEQzlRN2JRS2lhQVE?oc=5",
+     "when": "2026-12-01 03:57",
+     "ts": 1796097460.0,
+     "flag": false
+    },
     {
      "title": "NAPCO Security Technologies, In (NSSC) Stock Forecasts",
      "source": "Yahoo! Finance Canada",
@@ -1247,14 +1279,6 @@
      "flag": false
     },
     {
-     "title": "Alphabet (GOOGL) Says Recursive Self Improvement Is Shaping Its Newest AI Models",
-     "source": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPejg5UllmWHE5cE1SUmZ1Ujg0NU5UMnFvN0FIUExJSDB4elRRQ2x0MW00RDlQMVVYZDQ3NWtVYzJ6Wkx5dGx5eUZSU3FRMUN6R0lvVDloUlFrXzRpM21lR3o0MElDeTZiTml6SG9WS3Q1M1lGTHc1blMzNlJULVpwcEpOZXhvS3RkcFVQZWNBaTlWYkNQa1Y4YTQ1YnBUMUU?oc=5",
-     "when": "2026-11-30 19:09",
-     "ts": 1796065776.0,
-     "flag": false
-    },
-    {
      "title": "News by CNBC TV18 on TradingView, 2026-11-30 \u2014 cnbctv:f17e1cf87094b:0",
      "source": "TradingView",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaS0taQ202WkZNSEg2ckcyTVEzWXgzV0NveS1zQTJwOFJLVkcta1N0aTE5R1duRkwwSXJHS05BQlMzVUtyOWpxdk9LS1ZvX213TTFHSXlEbFZyekU4VXNfTG5XQi0zN00?oc=5",
@@ -1276,6 +1300,14 @@
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMjdTOGg2dldwQ19PU3hIVVREdkc3Q2RCMlNPVHRLNlZnWWdVZ21fa19nMWtfTDNDY3ZiVmtFSkZPSGxLWENqQU9YejFQd0RwaVZEVXZyZUJ0V0xBZjNoaDZvNnRSNUttcEpGcEpTODE2cHkyYjgzcU1BVTE4dUFMdWR3R28wYjBUdXVyYl91U1M1eDEySzFnamRMd2RIaUd2S25wckp4U0ZoUWZLSzAydmM1OXY?oc=5",
      "when": "2026-11-30 16:09",
      "ts": 1796054951.0,
+     "flag": false
+    },
+    {
+     "title": "Has Alphabet\u2019s New Profit Turned Into Cash Yet?",
+     "source": "Trefis",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMFB2REh0enBzN2Z1VE5kVnAwT2hMSWdIXzBTYWZMeVQ2akQzajhBLWtKMUxKNTdCdmRwMTlMb3dkbC0xMkZuN1duaXFVTXM2RHBNYXlqTzJLenpRcXlleWxXcXBWOWpKTVktcnNzaXBNUkszbUt1VXJyNjlLbFNaVUdCc3dGM1M3YUt4TVFTb2xnc21TMXljeXItcmhHbk0tb2xPT3ExLVlEci0z?oc=5",
+     "when": "2026-11-30 15:40",
+     "ts": 1796053248.0,
      "flag": false
     }
    ]
