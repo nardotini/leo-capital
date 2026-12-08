@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08 03:50 UTC",
- "usdcad": 1.4267,
+ "updated": "2026-12-08 04:24 UTC",
+ "usdcad": 1.4264,
  "portfolio": {
   "start": "2026-11-12",
   "start_cash": 10000.0,
-  "value": 9967.22,
+  "value": 9967.13,
   "pct": -0.0033,
   "bench": 9645.05,
   "bench_pct": -0.0355,
@@ -23,8 +23,8 @@
    {
     "tk": "ITUB",
     "cost": 500,
-    "value": 463.59,
-    "pct": -0.0728,
+    "value": 463.5,
+    "pct": -0.073,
     "px": 6.99,
     "buy_px": 7.32,
     "cur": "USD",
@@ -63,7 +63,48 @@
     "canada": "Buy NYSE ADR 'ITUB' in US$ (use your USD to avoid 1.5% FX fee). Brazil tax on dividends is lost in a TFSA; claimable in non-registered.",
     "why": "Highest-quality bank of the group at ~9x earnings. Brazil + currency risk = start with a half-size position; add only if 2027 credit holds up or price falls further."
    },
-   "news": []
+   "news": [
+    {
+     "title": "Banco Santander Brasil (BSBR): Santander Brasil board removes two officers, one effective Dec 11",
+     "source": "Quantisnow",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbE9uYzM0TDI4N2R4UE9KYzFmdlBwWDRVcmVxYnJMWTlVa015SjBFQ1Z4cWx5SDF0RlpJQkhwOHBZUHQwblNxcExwSUpGanZDSzVSUmJUc3NfRFFGME1qeU9sQzhrd0MwSVhycU9LYk1heUlZbE9SdXduU2toUlRzOGtwVzVQZEROYVQtZVB5QTFpd0w2?oc=5",
+     "when": "2026-12-07 21:54",
+     "ts": 1796680480.0,
+     "flag": false
+    },
+    {
+     "title": "Itau Unibanco S A : Reference Form - 2025 (V6)",
+     "source": "www.marketscreener.com",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWHNKSUtIMXlhRjRDbVVTRGVNLUpBNENWUnd1M0RLbFptZVBYMlRQYUUyNEg3ODd5dXZhc0dkT3p3WE4tR1Z0MU9oU2wza0Fhc3VDN2JUOFhKZy0yVk1SazYtVkJQZXVsTm9rRW1vN29mZEEwampFeWJfZVVVNWc2ZlhjbHBfSEQtNlRiTVF1bXQyUWZmNDVKYg?oc=5",
+     "when": "2026-12-07 21:26",
+     "ts": 1796678769.0,
+     "flag": false
+    },
+    {
+     "title": "Weekly Recap: Bills lift Tier 1 capital and Black Friday sales rise 8.9%",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNDVVZllDYXBvbktBdDlDbDVVLXU2LW5vcG9Hbktha0pnRmhtOVVXSU9pdVZYSWpndHpza2pERTN3ZTRqLS1pR3NLS3hSME1aa3RNbGNmdHVoeWNNcjhOckduWFUwVGM4aml5RnlHeVVsRWNWV29ob3lwcHNZdHZpXzJVN3p5eWtGaDZTQW0teHhxNFk0dU84ZWh1UlUtTjJGdjluWks4VUpaMW1MbXRnR0hPWWtPZl82ZHFqbUdyQm5OSDFSMGIyTTU1OVA?oc=5",
+     "when": "2026-12-07 11:00",
+     "ts": 1796641200.0,
+     "flag": false
+    },
+    {
+     "title": "BTC price on Dec 7, 2026 at 3am EST? | Prediction Markets",
+     "source": "Coinbase",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FMkkzLWsyVXVtZUROSE5JbjJ0R1R2R2RTczVjejZHRHpwQm05NnpDci0yX3pUek5zOWc3b05mbUxSQ2xXS08tMlU4akdhbEY0QU1ZaS1NUlZzRGdfNjhqRmRpUXpHMmwwRUgw?oc=5",
+     "when": "2026-12-07 07:42",
+     "ts": 1796629341.0,
+     "flag": false
+    },
+    {
+     "title": "Price Performance",
+     "source": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NYzktOFc5WVY0NDNzZUExT0Rzemp2RU9Reko3YUZRcm54c243Ymw5NTc0TVdoZE5pYW5WU1IyTnJSU3I5OW9CekRBN2pFZ0dOaDlfdUhOc1c?oc=5",
+     "when": "2026-12-06 21:57",
+     "ts": 1796594229.0,
+     "flag": false
+    }
+   ]
   },
   {
    "tk": "FFH.TO",
@@ -78,7 +119,48 @@
    "story": "Already a BUY (passes all 3 tests). Alert only if it drops below C$2,500.",
    "src": "",
    "deep": null,
-   "news": []
+   "news": [
+    {
+     "title": "Tracking Prem Watsa\u2019s Fairfax Financial Holdings Portfolio \u2013 Q3 2026 Update (FRFHF)",
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU3NFc21wRU40WHNhUW05UW5PRk42YVVYUy1MLTZ2XzRMektYaFFHQUJNbWY2b3Njd1BILXlkdElyMGJQX3JZM0tvV0NtOERKbzhVa0dMQ0V1U3dBSm0zVjFQU2FvODB5c2tXLTRiM3JyTnhXR2JMemNlV0l1bmRWYXI4Y2F0RW1KZHBadkRGeElVaGdKLWdjTkZlSEN4Mmh5dnNwU2w3YV9yR2paOVRwdUhNcw?oc=5",
+     "when": "2026-12-08 00:54",
+     "ts": 1796691293.0,
+     "flag": false
+    },
+    {
+     "title": "Billionaire Prem Watsa\u2019s Fairfax Made Equinox Gold Its Largest Holding at 24.5%, While Orla Mining and Johnson & Johnson Dropped Out",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYUk1MExBb0p2djZHeVNBUURjVDdvcWhmbUhkTXhFVWQ2MVlqa1VnRUVYMEMwVVB6WjVBMnZHRFBrbmF2Ukt4QVZ1dEUtMGNVVmwwWlNjTWlzZEVONHpLcmhaN0t0cDdKNW85ZjE4NkdSUklfSUNkSFNzR0pobGpVY2xBeVpGb3h1UTM4b1A4T2plN1dYcGN3d05WNWFHUlNzTlE?oc=5",
+     "when": "2026-12-07 20:01",
+     "ts": 1796673683.0,
+     "flag": false
+    },
+    {
+     "title": "Canada\u2019s India reset has a trust problem",
+     "source": "The Morning Context",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOM1lBREdRMWdxc2dlN0RyVDZUX0hEdTdHR3dIRTRuSE9TTDBTVTN4QmE3M01YS053eDV0YnBDV2tEcEJ3dVJyb1FiSUJGTnAyd2VGbVdFVjFHWDFkQ25hSmxRcFcxTzFvY3NoLUZMREhOTklyTkFYa3NyQjRFOXZ3WE5sX2w?oc=5",
+     "when": "2026-12-07 19:14",
+     "ts": 1796670846.0,
+     "flag": false
+    },
+    {
+     "title": "Fairfax Financial Holdings Limited (TSX:FFH) in Focus: Large Cap Value Stock on the S&P/TSX Composite",
+     "source": "kalkine.ca",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaGYwaFkzQ2taY05RSVNKbFBUUk4zU0FHbUN3djJhSmZiMl91cy1mRmh3YWJoTFhteXhBdXY3YTVmbm5SaDZRc3dfMzJhYUhCTzVWeFh4VWJNZ1BWSEdfU09uOHl0clFKSkNMQ1o0NDI5UDNjRXdxOHptS2xEbkVGNE81WGMwbHF3WDJ3em5ZRXlKWWNLVVRFT3A4N3F4NjZfN1VvMFhTRnJzWjR0QlhFNXg0YjB4Q1Q0cWltdjJURS0tNUtxV29jZA?oc=5",
+     "when": "2026-12-07 17:53",
+     "ts": 1796665980.0,
+     "flag": false
+    },
+    {
+     "title": "Fairfax Financial (TSX:FFH) Declares Series K Preferred Share Dividend",
+     "source": "Kalkine Media",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZUhjUFN3ZXNxVG8xN1ZxQ2FxSXg0ZFk4WS1tVkxmbDVvZnJFNS1vSHd1aWdmWE5tZHRiSzNoMUtkWXhFSUxzQUNobUExMTAwQ29UUTlwMzIwSGtTNHJtcnYwcURIeVpremoyLWdkV0ZiOE5mUVpFeUxKXzJEYkJkb3A4MlRSRjdEOUJaSVZuNDhLZGIzU3dUWTFLQnF5aUdxLU9GeVg5QjRhVEpKTFd6dw?oc=5",
+     "when": "2026-12-07 17:23",
+     "ts": 1796664180.0,
+     "flag": false
+    }
+   ]
   },
   {
    "tk": "ET.TO",
@@ -106,7 +188,24 @@
     "canada": "TSX 'ET' in C$, no foreign tax; TFSA ideal; use limit orders (founders own ~65%).",
     "why": "Cheap, founder-owned, high yield - but flat profits and thin cash. Small position only at C$9.61; check December results first."
    },
-   "news": []
+   "news": [
+    {
+     "title": "Evertz Technologies (TSX:ET) Raises Dividend as Order Backlog Grows Further",
+     "source": "Kalkine Media",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnJxQS1YVFItM0d0SFJ2RFRramFVZ1FsMHhOMzBQQzk3TU9Iemd4Nng1TVdNbEFkU3ZGRkQ5X0JqUEwzcXBpVWU0WjREUnlKc09Bb0drMFJhcDJyMjFHMEJmTmNYSF9HVE1jcUtsaHJQcDZNR0RTRGRaYUJqaFU0UWJ6eWZ2Q01nT1BYb3V0TWRmVDg2OVJjSGJ6cFcyVG15UXFROTFnVnJJOURvRjZIRHF4YkdJNFhwSEFrVHNR?oc=5",
+     "when": "2026-12-07 17:21",
+     "ts": 1796664060.0,
+     "flag": false
+    },
+    {
+     "title": "How a softer second quarter sank TSX:ET on the TSX as tech stocks stumbled",
+     "source": "kalkine.ca",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb0pRUklqOHA1Y0VsLXJRSjhkcHN1Vkw1VG82bWUzUktHMUstVzIzcWRDMjZEbWhhRnhtU2tBR0ozQTBoZkx3bUtGTHBFRDVEbmRuSDh0SENYLVVZV1d2ZVlqNGk4c0Q2ZzRYR1lsZlltZHJueXkydk16T0hyX1ZNQWtDZTlNQnU5S194NUFmNWdwSlBjOWVrZE5Ra3Zha2VLTEJuY01Da24?oc=5",
+     "when": "2026-12-07 10:31",
+     "ts": 1796639460.0,
+     "flag": true
+    }
+   ]
   },
   {
    "tk": "GIB-A.TO",
@@ -134,7 +233,40 @@
     "canada": "Buy 'GIB.A' on TSX in C$ - no FX fee, no foreign tax. Best in TFSA.",
     "why": "Clear quality business at ~10-11x earnings if it hits C$91; AI question unanswered = start half size and add if growth improves. Don't chase at today's price."
    },
-   "news": []
+   "news": [
+    {
+     "title": "S&P/TSX Composite Index: The Next Catalyst for CGI Inc. Class A, a large-cap growth Stock (TSX:GIB.A)",
+     "source": "kalkine.ca",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQT1NhTml2WGlTQVI1SW9HbFMtT0tjVzNDSEFYMHVfVnZDZ1U1X3ZBRlJoQUUxNUdqaDBDOHpfaWhCcjhINWpnR1k1bkZvTGQwTkduMkxDSEFaYXctME1Bem11dFN0ckx3MFNBNUUwdElkZGRHUE5vTHQ3SVlNZ1VRYnZfZllGVDdGS213WUljeHljdmlDMHFsWVFnTUNraFF5bC1XUkNYNHlhLVFUYlVHMFBIanVNQTB2cmpmdHRXcHpabWYzZlE?oc=5",
+     "when": "2026-12-07 17:49",
+     "ts": 1796665740.0,
+     "flag": false
+    },
+    {
+     "title": "Thinkific Labs Inc. (TSX:THNC): Small Cap Growth Stock in Focus as Canadian Markets Navigate Sector Rotation",
+     "source": "kalkine.ca",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYVpJQmd5ajhMbThlVV9PNW55eW80WjdpX0xscktHcndydE1HSTZCVTF5VVRxWEwxaFZqMnQ0U0UwcmlPNkYwV2FiZXZ3amVIdGtibDZtZTZHWWJOcTdnQWlfdGx2Q18tWEhzYkgyRXNDbmwyM0NERUtHYWhwVGhKUmIwLWVfN3hvOWtVdHpWWHMzRzQ1eTBneE9qS1hUcG9tcVk4dEQ1Mk1RRjBEUE9ubmNpaGk5RnZUYkE5WWVLN3cxcklHRl9zOElJejJPQ2FXNmtSRQ?oc=5",
+     "when": "2026-12-07 17:49",
+     "ts": 1796665740.0,
+     "flag": false
+    },
+    {
+     "title": "CGI Inc. (TSX:GIB.A): What Has Put This Large cap Growth Stock on the S&P/TSX Composite Index Radar?",
+     "source": "kalkine.ca",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVkQ0WC1DbWwxXzlzS1NUY2lrVmY0Z1FrUnExaEF2N2I2UVQtVXh0YXFzVVV1NXQ4NEd4R3ZsbWNfWmprTHUyeXBfajVuUkhTOHZadHR0emNCTXRickZ5NmxrZ21YQXJjNlVXSmZla2Z2cGJsZ2RnV2NYdHFQQno4VjJmRDZxcjBtTkxEMVYtMEZEdERhRTdlakMxSlpILXpYb3lzdXV0eFI5T0VDbmh2a1JHVzVZa0t5cllaZFFrbUJELVl6?oc=5",
+     "when": "2026-12-07 17:46",
+     "ts": 1796665560.0,
+     "flag": false
+    },
+    {
+     "title": "TSX Modestly Lower In Cautious Trade; Materials Stocks Down Sharply",
+     "source": "Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdlltQ2pldTBCWXdCdjF1U3FPWTF0aWUwQUg5VGlMaW10UFU2Q05yb1RmUHVyck5hWEhoZ2VIaUlRYjNaSnE5dl80eV93R2pZbFM0djg5TlZFcFlDZFhjUVhmY3JTRDA5UkZlaXpucGVDUUEyeDNWM0F4dVVNQnlhenlWanpHSkZ1MnIydVFOTFhLemYzdjMyaExlWQ?oc=5",
+     "when": "2026-12-07 16:45",
+     "ts": 1796661900.0,
+     "flag": false
+    }
+   ]
   },
   {
    "tk": "CSW-A.TO",
@@ -162,7 +294,32 @@
     "canada": "TSX 'CSW.A' in C$, eligible Canadian dividends; TFSA fits; thin trading - limit orders.",
     "why": "Steady dividend payer, cheap at buy price, but little growth and Pernod control. Small income position only."
    },
-   "news": []
+   "news": [
+    {
+     "title": "MTY Food Group Inc. (TSX:MTY) in Focus: Mid Cap Value Stock on the S&P/TSX Composite",
+     "source": "kalkine.ca",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRmhZUnJlcFJ0cTFfS2owVUVUWTQ0MURGSWtTNnBMTjNzTURCY2g3LVFKMTZZMGZLWDVsZ3N0R1lrUkFlS2xjREhJQmtwcGg4ZmNsZHhSUnp3Mzd4SWlPdTM4RmE2YmoxbmVUQ05aVmRaWnk0UHlDTXVuT3RRNUZpeTFseHdnbEFlMGlZUHNMVmNsbldVcHdEYTdGQTZpZmE5aUdmT094SFMxNGp5U2dr?oc=5",
+     "when": "2026-12-07 17:53",
+     "ts": 1796665980.0,
+     "flag": false
+    },
+    {
+     "title": "Corby Spirit and Wine Limited Class A (TSX:CSW.A) in the Spotlight: What Could Move This Value Small-cap Stock Next?",
+     "source": "kalkine.ca",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPS0pvODVVbGNQMjlQR1lVSXNmMHVobWM4VmhndFk2V1pvS0R0cDk1aHA3QUM4dGRhX2U3aElNakRhV1pnMzZGRjVPUHlMZURVMm9ESDd3elhzY01LandsWmwwTmNWRTNOQ3g4a29kUy1yVThGQXUxVFNrU2tONlM3Z2ltd09fRUZNbHQtNHRtWUxFbkZPMmJ4eW9CZXBvU2hobHAzT0lEbnNuQ3BQcVVDSDM3dnNGalpmZDRMWkM5am1idlJZVG9rSGZGX3RoTVJSbEpOdkY0VWJyNjQ?oc=5",
+     "when": "2026-12-07 17:52",
+     "ts": 1796665920.0,
+     "flag": false
+    },
+    {
+     "title": "Why Corby Spirit and Wine (TSX:CSW.A) Kept Its Quarterly Dividend at $0.25 in the S&P/TSX SmallCap Index",
+     "source": "kalkine.ca",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPajZ5OUVKdU5lMEk0X2RDYl9wRDctdGRjQmF6YkZDTVhWQ2Y1TVZKNXRVekV4VngtVlh1T1pVYTZSOGFsZzlZd0o1V0dpUUtYOWdJOFZLdVl6eDdfbWo4aFp0ak5CaFN2Snd3WllzaG43Ty1fT2kzdjE0anhBZkFqSDVtb3RlZnh0ZHpTSGpCam5lcTJmbTRtQ0I3UUI0UUVDZTZLMEZ6X3kwWndOSGJuam9HRjdzVDJTQWhrRXBHb0J3SFh3OHIxUlMwU0RTUlF3N3c?oc=5",
+     "when": "2026-12-07 11:35",
+     "ts": 1796643300.0,
+     "flag": false
+    }
+   ]
   },
   {
    "tk": "ABEV",
@@ -190,7 +347,16 @@
     "canada": "NYSE 'ABEV' in US$ (use USD); Brazil withholding lost in TFSA -> non-registered better.",
     "why": "Best moat of the group, but currency + tax eat returns. Small slice only at US$1.94."
    },
-   "news": []
+   "news": [
+    {
+     "title": "What Ambev Holders Saw Early",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUppWS10TnRmSVgwNHBqN2dSMkplUHlhOWFVZjQ2UnZXTm1MM1R3Zi1WRjhiUDEzRHA5ejRnVXZrcXU1NGU3WW51WkJCYU9UMTgwNHNfQXZvNllDN3VpNV9hdWVuSnRETGRHWFVOZFBaalBsUEx5UVM4TjV3Z2RiMGdnNWVCNExzU2xhRUlSc25LZw?oc=5",
+     "when": "2026-12-06 17:11",
+     "ts": 1796577118.0,
+     "flag": false
+    }
+   ]
   },
   {
    "tk": "BBVA",
@@ -218,7 +384,32 @@
     "canada": "NYSE 'BBVA' in US$; Spain withholds 19% (treaty 15%) - lost in TFSA.",
     "why": "Good bank but not on sale yet, and stacks Turkey + Mexico + Spain risks. Ita\u00fa is the better discounted bank. Revisit if it drops to ~US$21."
    },
-   "news": []
+   "news": [
+    {
+     "title": "\u2018You are a thief\u2019: French billionaire Vincent Bollore slapped across the face by a white-haired man as he heads to court",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNkdBZ1V5c1RIaEozSjFVa0hMNUpZWmJvcU9jTHlyRE5iWjU0U0tGTl9nX3JFZ3RKbEpLUDRjUTRYWm5Ud29KYW90b2lIRHA4WlFvMmRrNWhUS0lYYlFnWFB6Tk42VWY3cGx5c0dGQmVSajdTLThtcTBleVlLZVc4M0pvQUxueHJYS1RHX0RIajBVMHQ0RHMwa1V2Y1RFUWJqUFhVV0JRRFR1ODNk?oc=5",
+     "when": "2026-12-07 16:10",
+     "ts": 1796659800.0,
+     "flag": false
+    },
+    {
+     "title": "French billionaire Vincent Bollor\u00e9 on trial over alleged corruption in Togo and Guinea",
+     "source": "Yahoo Finance UK",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUXdMdEJiSFI4cGZTQkprNWp3b00xVExVdlQ2VDZmdUd0cXRUQzdsZzgwYUVlb0ZsbV9zN3Z0VG5pcXlETE1hWE1IUWR1R3B3c0xHSzBKeXVZWUNWOUxSYkpRR3NMamk5N296eFlSZklTYld1S1JNaU9JU2Z5RW5MZ0oyQ2dEYTQ?oc=5",
+     "when": "2026-12-07 08:36",
+     "ts": 1796632608.0,
+     "flag": false
+    },
+    {
+     "title": "Vincent Bollor\u00e9 in Paris court over African ports corruption case in Togo and Guinea",
+     "source": "Yahoo Finance Australia",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYVhUSExXalg4cUVrT08xWDhhN2M4R2xCdjIyek54Y1ZjQ3diSVNjTGoxdXNheVVYZWxnN29ZeTl4VlRpVi1EeTMzRzNFSm84VEFPR2pzM3UyV1Z0T21yQTZVUTNkZmVZSU1zYkNxc1Z4Q19mX284QmNUQ1FuQXU4N0Q1dlcxTlE?oc=5",
+     "when": "2026-12-07 07:22",
+     "ts": 1796628131.0,
+     "flag": false
+    }
+   ]
   },
   {
    "tk": "YETI",
@@ -233,7 +424,24 @@
    "story": "Strong brand, little debt; sales +4% (missed), guidance cut; one-off tariff refund.",
    "src": "https://www.globenewswire.com/news-release/2026/11/12/3401333/0/en/yeti-reports-third-quarter-2026-results.html",
    "deep": null,
-   "news": []
+   "news": [
+    {
+     "title": "YETI: Despite Short-Term Headwinds, Future Is Bright (NYSE:YETI)",
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQjVaSHFQb2NyMi1mVV82VzVhbDBDZl9EUm1lZU9mUFJCQjF0dUlqMi1mejNubWVTQjlvMXF3dGpqNjU1dzJKbDFZLXpNcC1HVjFFZUgySUVSQVBXNm5fako3N3phajRPTE0xOHI4a3ljblNKTjFneFJHT0xNSUxFSUNTQ3JsZVZkWlIyWnZOYXVyZks5ZXc?oc=5",
+     "when": "2026-12-07 14:24",
+     "ts": 1796653470.0,
+     "flag": false
+    },
+    {
+     "title": "YETI Holdings, Inc. (YETI) Stock Forecasts",
+     "source": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUUh6TlJ1LUcwUnN5d3liNkhyVzMyOGpxVndIRnVUTlFUM1N3SklTdWJZM2JMNUtFTW1QWG9SMG1RSU43MVhMTFlsc3NyMi1UYWdTYUJ0Y1pOWG9xamFvUDFON1NRUll3VGlrX0VPbXg4em5rLUpfREVTNXNpWEFGSVdtYkd6Vl9XY1czMTVULXI4ZjA?oc=5",
+     "when": "2026-12-06 09:53",
+     "ts": 1796550837.0,
+     "flag": false
+    }
+   ]
   },
   {
    "tk": "CNQ.TO",
@@ -248,7 +456,48 @@
    "story": "Best-in-class, decades of low-decline reserves; profits at high oil + one-off sulphur income.",
    "src": "https://natlawreview.com/press-releases/canadian-natural-resources-limited-announces-2026-third-quarter-results",
    "deep": null,
-   "news": []
+   "news": [
+    {
+     "title": "Enbridge vs. Canadian Natural Resources: Where to Invest Your Next $5,000",
+     "source": "The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQajN0RG5CWFFkTkxaajEzbC1iUmNwaF9MTGhUMW05dWpQdm92MFZ2a2xJN3U4Vmw5Rk04UjM2cXB0ajNTQnlfcDhQMjZwaUh6Zzd5T3pXVTRFRGNJQXZ2SmNuZEVhdWZHZXFyTm43U0ZrVUY2YUVaTklleVNjcUl2X2dsOGNYOWhNVEFhWHc5QUhDUGZ6cFhIU0NjRFFmRVA4RmNFSnROdVktckc2a3psWkR0Y2ZoUlZvWHJucFBrWkJRQnVyMC00c2l2MEx5clVOWWhsb0E2Zk1fWWNKS3ZiWWJnaw?oc=5",
+     "when": "2026-12-08 03:13",
+     "ts": 1796699580.0,
+     "flag": false
+    },
+    {
+     "title": "2 Canadian Dividend All Stars Set for Massive Returns",
+     "source": "The Motley Fool Canada",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYnJpTDBMWnRnbzNTTG9pUGRtMVMxd2FSSkM4R0tnenF5Q29fSDYxdWZ3QXNDcGpnUmh1QXhlU1ZLUURyZnhpSjFFVlFfOVhvOVJvN013S3lUVnVjN3BVVEdvOGxsWWhQbnZnd0lCTW5Kb0lDNkw0T3NWWFlwWWludjNZczJSM0o4d00zbjg2Vko?oc=5",
+     "when": "2026-12-08 02:30",
+     "ts": 1796697000.0,
+     "flag": false
+    },
+    {
+     "title": "Rockland Resources Extends 4.575 Million Warrants to January 2029 and Reveals Pipestone Bay Finder's Fee Details",
+     "source": "Kalkine Media",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNzYzVXZBNkZTMTVhUy04R1dVQ3lTVlZSVlQ3YXhjODBWc1hhSEV4OVZXbjE5T09CVm5yNGgyR2JRU2lSaDlsc2YwdVlWS3cwdy1IM2w1NUsxWlIyd2x5NlpiTXJsQjhPMUNiS2pZaDd0RU5PRFF4dVRpSjktYksyYUxWWUF3RTY4a3VPUVF1aTJZSV9GY3lyN0lIb1JRWmlBNjd3WFJfMXNIdVpXb3dSVWNhRW1ZRlVzaFRqZGVEbEZKdnJxMjcxQUpkN2JzZDFUUkdYSE9Mckx3eThaekJWZ0VVcVI1d1FRblJmREh3?oc=5",
+     "when": "2026-12-08 01:30",
+     "ts": 1796693451.0,
+     "flag": false
+    },
+    {
+     "title": "Newterra Resources Secures $176,000 Through Fully-Subscribed Non-Brokered Private Placement",
+     "source": "Kalkine Media",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObDRGQkh6RFZTWXFjeWZLdndWMm9mM2NqVTRRNnpRU2s1dmpyTUhSeF96bUxwNWxFeFcyRmhUbUdsRGFrQkRLQWI3SFBNMTM5dmtMMTZoX0Y4MnkxTHFPclVReGJHb2RObEtqRGZ1djdySFJtUG9mS2hEUUtHRGEyZkJKVHpBNTA4bWtwaUtiSDdCcThmMXRGWFdGU3RKcmdtRGMyR1lPNEJLWWprR0pySkRVa1IybVo2dEZmbDhVaGZsamZycnV1SHNZRzZocUh4Q0E?oc=5",
+     "when": "2026-12-08 01:26",
+     "ts": 1796693195.0,
+     "flag": false
+    },
+    {
+     "title": "Tana Resources Corp. Updates 4-for-1 Share Consolidation Effective Date to December 11, 2026",
+     "source": "Kalkine Media",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWUZ2Y3I2U1AzcTk4bTc2YllidzNxaXFFQy1CTl9oOFh4N2xHZFdGV1pwRlJ1b1RaTEhFclcxNllOVmlyclg5MjhnSzUyWmRsUmt1NFQtVEpXcEFfVHQ1Q3dXYmpKVWZQSVh4NUpzME1hU050QWt2LW5lSFE4US1sdzNpTG5qN3FzMVFqVkVucTVQalNHS2N1M2FBdkNuczI0bmpkVEFLNzFGbEhmUXFWaWZmLVlfV2NTRzVVbURUUF9EbkhfUjZ0Z3NsSXREenhndXNj?oc=5",
+     "when": "2026-12-07 23:56",
+     "ts": 1796687795.0,
+     "flag": false
+    }
+   ]
   },
   {
    "tk": "MLI",
@@ -278,7 +527,32 @@
    "story": "Leader with scale + recycling cost edge; construction weak, 23x earnings now.",
    "src": "https://finance.yahoo.com/markets/stocks/articles/advanced-drainage-systems-announces-second-114000589.html",
    "deep": null,
-   "news": []
+   "news": [
+    {
+     "title": "Advanced Drainage Systems CEO Barbour sells shares",
+     "source": "Stock Titan",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLV9pVHp3X1RadXRsWGxpbkVMek5SdC1OS3p5eExMaGdtbFBtTEZpRG9ZakFzd2xkb2hCd2ZHZDZteXYzODF5N2tiZXFlQ1ctekUzQTRMTkIwbUZoRTVFVVo4MWFNUEhFazZVaFpWU3ZaRm5fZnR6WktiWHNLamtJdGNZb2pCUEpQc2N6LVpQYVRENU45cUpQZ3ROOWVKSGRCejVQZlUwMHp1QlJ4N2wtNkhCVVl3UnptbWlxNlBYbw?oc=5",
+     "when": "2026-12-07 21:05",
+     "ts": 1796677558.0,
+     "flag": false
+    },
+    {
+     "title": "Initial Saint John drill assays show generally ...",
+     "source": "Pluang",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV0gzbjNZOUliVTFULUF0NmxaUU1NWTBISHBXeWN0cVdscWhaMTJMaUM0WUs1ejBUTzBHclcxTU1aNmRmeGFraHpXeVJMbGY1ek1oVWhNSm11a3ZsVElSRGF3N0haLV9YRm5vX0JScDJmeG5RWTQ5S1htLWd6dngteHgyVlRMczRkTUQyMDBZUmN4NVZXdTdOOHB3?oc=5",
+     "when": "2026-12-07 11:43",
+     "ts": 1796643807.0,
+     "flag": false
+    },
+    {
+     "title": "WMS 8-K & SEC Filings - Yahoo Finance",
+     "source": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53OU1JV0JtU1V6MG9xQjllTUpzam4zV0FCOWI0VnFXTXlRdTBFUnBWMW90QW5aSXdTSDU1bFNtYXdzbTZJclVQYnZiNk9LTk05bmZMeXJvb3VETFZ5QVhIVk1sSG1aUEV2VXZuQ0NKNFVBY3hDdEZab3EzYjE?oc=5",
+     "when": "2026-12-06 11:13",
+     "ts": 1796555597.0,
+     "flag": true
+    }
+   ]
   },
   {
    "tk": "GSK",
@@ -293,7 +567,48 @@
    "story": "Sales +5%, guidance kept; HIV patent cliff 2028-30 being prepared for.",
    "src": "https://gsk.com/en-gb/media/press-releases/gsk-delivers-strong-q3-performance-and-continued-momentum",
    "deep": null,
-   "news": []
+   "news": [
+    {
+     "title": "GSK shares face 2,007p resistance test after slipping 0.20% to 2,003p",
+     "source": "JournalArta",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbE9wb1lDbHY0R0J4S0Rua0lQX3dMdkREbHlDVUN0SmkwY0dCaklBWV9ZRkNTT0x3T3hPQUN0RFIzRXZUb2JRYW5PQWZFakNrVnIzSV94M0NXem56MDlVY19CODFNb2pONTVnOVRER1FwZTdEVHBNOE41bkdicU9BbjFRZDR1LWpGelJodVNyeS1ZVmdwRjFYNU9uN1o4eGhsN0wwS0FRUG4?oc=5",
+     "when": "2026-12-08 03:14",
+     "ts": 1796699640.0,
+     "flag": false
+    },
+    {
+     "title": "GSK plc (NYSE:GSK) Share Price, Forecast & Analysis",
+     "source": "Stocks Down Under",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5VNENrUVd6MXNoVkw3eW9lNnFLeVlQWGdKR3VfQ1J2RDFwZkc5TEpITlREdEFVYUFieVBxalI4TU1SdEkzYTJmM2lXZjRybGYwNU02VlY1aw?oc=5",
+     "when": "2026-12-07 21:00",
+     "ts": 1796677200.0,
+     "flag": false
+    },
+    {
+     "title": "GSK stock: FDA grants breakthrough status to bone cancer drug - ad-hoc-news.de",
+     "source": "ad-hoc-news.de",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQTRLWmpITmw0clJqOExNeUttVkdtNUFJeVVMMmh4UlUwcC1yTjgxSFJGalpXUk1wbjVMLURNazFSdHJvVjd5Q2I0dEREZWhDV0NHOWgtdGtRREV3MGdIQlM1aTJycFZnaWwzRmFqU3dMSURUQjR0ZUJneTJlWV8tTEZPUGlIdXJqVENGU19IRjZiOTgzaGpDUDczYzhBX0FkTjhrM1E4ZG1oTUxsdHFLbEVpS1JtOUFnM0duYnItYkM?oc=5",
+     "when": "2026-12-07 16:50",
+     "ts": 1796662252.0,
+     "flag": false
+    },
+    {
+     "title": "GSK Reserves 1,400,000 Shares Under Save Plan 2022",
+     "source": "kalkine.com",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc2xXaDh2VHBoaW9jVldHckZDZTJrNTFRSGhld0VkQ1FPVElnUUhDRmFUV01iaXlMTGNfN1FzMDNncnNRR1pYdVdleWdVMWIzMnhNQzRuNnJUb0FFc0o2cDNmLWFDNFRIU09OVEJLbUk4SmFIOTBJbmVCUzlOMl9oUDFkTG94SGIxY05KNjNOaDM?oc=5",
+     "when": "2026-12-07 15:32",
+     "ts": 1796657579.0,
+     "flag": false
+    },
+    {
+     "title": "GSK plc (GSK) applies to list 1.4M shares on the London Stock Exchange.",
+     "source": "Stock Titan",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORlB3QkZEc0FwdmtSTE5lZUZ0M3ExcGFfaWRlaVp5WHhFRUcxOXpxX0pkemgwTU5tcVRvTUZ6cTRsUENsdkc5N3hldVA2WWkxcERQMWswOTNBblNrRVBxT09aYXJ0eXJRVUZMLXoyWS1JaUluSUUtWU9TbkJvcVlMMlE2RWJiUGticy1zX01vamkzLUZINlVPSWhieU9lY0pDYkJmMw?oc=5",
+     "when": "2026-12-07 15:29",
+     "ts": 1796657382.0,
+     "flag": false
+    }
+   ]
   },
   {
    "tk": "INTU",
@@ -308,7 +623,48 @@
    "story": "Revenue +14% to $20B; AI-agent disruption fear is the key watch item.",
    "src": "https://investors.intuit.com/news-events/press-releases/detail/1320",
    "deep": null,
-   "news": []
+   "news": [
+    {
+     "title": "USC Beats Baylor 78-69 Behind Watkins' 36 Points",
+     "source": "Wisevoter",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUUk0UHplZTNyMXUtejFMRUZrWXVGb2NjUG9vYXhVV3Mzd1J2M2plRVg4T3ZBZ0FwLVc1TU1Ib3VPZ18wUUlBZDNWam1wV0hOYkFOMDg2MHdFTHc5NnJwc2RobklsTGFfRFFSREdYMlBDaUl4QXJpLWNfUGJIS0ZDWGdzdUhMRzU5VDFCeHVFaUlfZTVmbElLZk1n?oc=5",
+     "when": "2026-12-07 23:27",
+     "ts": 1796686020.0,
+     "flag": false
+    },
+    {
+     "title": "Cutting and Pasting a World: The Paper Craft of Henry Darger",
+     "source": "Choose Chicago",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQU5HaHZSMnpPcmVNR05YWkVGSVZRMEFOOV9XcG9EdGg2ekZZZXVObHNiMENfMHBxU0lMeTE0TmVySkE3OWdUeEFtS21SVnlrZTQxeGRtM2JDT1RlM3hTNlhqUVRsX2N2VElldzY1OU9oRnltVFJYUjNqM1NqeWhGR2JoMEpHdkxNbHZrSUViYzNWTWN3STlmYVB0THItcU1ueThwaFZtcWNsdEU?oc=5",
+     "when": "2026-12-07 23:10",
+     "ts": 1796685044.0,
+     "flag": false
+    },
+    {
+     "title": "Olivia Rodrigo, RAYE, Hilary Duff Headline Jingle Ball 2026: See the Best Pics",
+     "source": "Billboard",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVEJPMWVHQ19JeHhYdThieTVQMHU5dzVuYmZ1RVQ4NlViNjA5akN0RFdZRU9xVGRwNGF5VmNxNzZJLVpmU3ZKaTF5eE85UVBNcWpjTjVoMFprYldkTTRKZElTcEpfd0JRTmpDR1E4VUI3eENoZUtYNmJVUmw5QTVBN3N1bVJ4Y1NFTkxFcnZBdU1qY3NkeWM1ZlpMSkJDTk56aDRjUmRpU2NPWlhRZ2c?oc=5",
+     "when": "2026-12-07 21:29",
+     "ts": 1796678995.0,
+     "flag": false
+    },
+    {
+     "title": "Mark Ritson: Intuit\u2019s $8bn monkey business is an AI warning to marketers",
+     "source": "The Drum",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZlF5Um9mV0ctMTFQRVVtbGhfdTU5ZkRCTTR4RHRDWlAwRTFzZDJfVzZFUER4ZWZzb3U0d21OeTlBQ1E5Rk04WHlZa3pXZGRaNEhHUkVsdTRueTFLUDNOUEdzQ0Z5c0JuRGJqVkNyMk9teXZfd1V5NnRpYXprWDAxUmJSWUF3eXRNQjRXRzE3SVlzczBQMzg0UVRoSUVIa1RaVVpOZg?oc=5",
+     "when": "2026-12-07 16:51",
+     "ts": 1796662272.0,
+     "flag": false
+    },
+    {
+     "title": "How Brooklyn's The Meat Hook makes every ounce count, from beef to the back office",
+     "source": "Business Insider",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcjRqMHc1aHdTZUNPYUhSaVlhem45eU5wTFVHbV9mTHc3U01hcDBWdmdNdkViZUt3S2JURk9NRHNQdVJZYTNfc3JkVEdRYlMtWGFzRUVJUDNYYVhkTUFZOXBCcnlnLWt4aFhwNEpHVHFpc25IMVFhZkpGS0VjWGl6dFAzTWhuRk1tQkt4cVFqdGdkb1FDRHBweG1BN3ZGM2pm?oc=5",
+     "when": "2026-12-07 16:23",
+     "ts": 1796660580.0,
+     "flag": false
+    }
+   ]
   },
   {
    "tk": "CM.TO",
@@ -323,7 +679,48 @@
    "story": "EPS +26%, ROE 16.8%; most exposed to Canadian mortgage renewals. Wait for a credit scare.",
    "src": "https://ca.finance.yahoo.com/news/cibc-announces-third-quarter-2026-092500654.html",
    "deep": null,
-   "news": []
+   "news": [
+    {
+     "title": "EDGAR Filing Documents for 0001653242-26-000179",
+     "source": "SEC.gov",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSWlyMlBnUm0xQ2RiNng5d0FKRzFYMndpRnJienRFUGRySFlwMUliNTlpaWo3VF9veGpPaEVuaG8xM3NjTWVBTFFRRk1lVF9WMjl5b3A3OVA2TUNzLWNYV3hEeWxNdGQ0WU5rUklBTVZmZVptZXBXQXlfLUlLYlllQ1lCMzA0dTdMVk43NHFfeXhXeExqQXNXTnhrM1ZjUQ?oc=5",
+     "when": "2026-12-08 03:54",
+     "ts": 1796702074.0,
+     "flag": true
+    },
+    {
+     "title": "Treasure Cay: A $200 Million Comeback for a Legendary Destination",
+     "source": "Magnetic Media",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQVNEWEJEaUJ0aUg3Vncya3pBN0JvaktMZDNhdEZ1TUxzVmxld05QaGxhNjhHckdmM2lHdXBGNGE1ekNXanJlVGdZM3RYckpQVXJwSlpqcHA4VURrTktfY0hTQWFlNTlwNWlVSDBPTEpMSU56aExhMFBhelNnSGhSamVsdU5tRXRfa1FrZVdhZzd0dTZpNDFlbEoxT3FCX1Y5VUHSAaoBQVVfeXFMTTZqdjFRUnNPengtR0ZmWXhLRTF4OTlNUHRCaU9uRnB5OGhBNkFPMUJxbG4wTy1iSGNwRU9MYXlYRl9KRTlINGx3dzYxYldXXzJDWTAxZ1lWRTlqYTdIdUdrRmpyTzd5WU9tWHVCN3dVY25pdzFKZ29lai1OaVFwZ2ZfcXNFOFBDdFQ0V2lPTjhyX1dSR0s4T1FUdFNnbk1iVElCR1VjNmx2V1E?oc=5",
+     "when": "2026-12-08 01:23",
+     "ts": 1796692980.0,
+     "flag": false
+    },
+    {
+     "title": "The Bank of N.T. Butterfield & Son Limited Furnishes Unaudited Pro Forma Condensed Combined Financial Information and Risk Factors Relating to CIBC Caribbean Acquisition",
+     "source": "Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNejk5THg4YVNiZFQ3eER5dEd4UUtpQlZibjVaUVJNUm9DSlNYOVVxZ1NPRDhCT2YxaVF1RFlrR2lrV1JJN0UwcFljM3U5NVI3RE5tR1ZHYXJ1NGJhZ0taODJaZXJtMXE1ajZ2TUJNSTJUeDlwYkwyVTFqWVhrRWVnUUlPUGRHY1VwdkFXOERoSVV6dF9lQUNZZF9OTzdHM2MxdEVRSGxqR3FuS0JmeGRyQ3ZJZ0Q1M2psbUFFOWZIWQ?oc=5",
+     "when": "2026-12-08 00:19",
+     "ts": 1796689140.0,
+     "flag": false
+    },
+    {
+     "title": "NTB: SEC Form F-3ASR filed by Bank of N.T. Butterfield & Son Limited Voting",
+     "source": "Quantisnow",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0dSeFFGNzRBSEJMRW5mS1AwVFVWc1p2MXFLeENUMlBlOU5mWXIxQ1lYaHQwN05pNHI3ZTFPZXh5dXNxWWx1dUVvTlRJcE1NOW55MnMwaE1sNEp0a21IS2d0bVJERmZFSC1LdkFxdnRHQ1k2Y2tGZWtRWXVpNGFsdF9BRGY5dGZHOHRxN2gwaGphNXVEVldHbzNB?oc=5",
+     "when": "2026-12-07 21:49",
+     "ts": 1796680180.0,
+     "flag": true
+    },
+    {
+     "title": "Captain to Scout: Mike Blunden Reflects on Year One of Belleville Senators Hockey",
+     "source": "Belleville Sens",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTHcya1lBV0dyOWVFMkZPamQ2aFhUZk10NHR4UUVBUXIxai05TW04dWxCdlN6SGdReXNaNU56STZ1UjBLX3ViZWt6NHJLY3FpT3JPVVd3OGlFdzdDb0hXWnZyMnNtbXNOWG5MM3N1dWxBX0ZqSWllSkJXVUw2XzVfazNxV0FEWEJDeUJtN2VOb0sxdFF6eGFEeFhwWEtScE0zcnVKenFxQmRGVHFD?oc=5",
+     "when": "2026-12-07 19:05",
+     "ts": 1796670305.0,
+     "flag": false
+    }
+   ]
   },
   {
    "tk": "RY.TO",
@@ -338,7 +735,48 @@
    "story": "Record profit C$6.0B, dividend +14%; bad loans creeping up.",
    "src": "https://www.rbc.com/investor-relations/_assets-custom/pdf/2026q3_report.pdf",
    "deep": null,
-   "news": []
+   "news": [
+    {
+     "title": "Best Short-Term GIC Rates in Canada",
+     "source": "NerdWallet",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KUG9rNnh1Y25CZ25VaDVJQ2pEUFJ2RWljdTRXSjJqcFRWS3RIRHU1OFRCSlZwZ21nRzJ3Z0tSOTZKUllZVXdPUGFuLTlHeHZPbjRYel92MzFQWmFUNlNCSG81dmZsTGVqYXd2VDRLOFd6Nkg5WjlkSUVn?oc=5",
+     "when": "2026-12-08 01:27",
+     "ts": 1796693230.0,
+     "flag": false
+    },
+    {
+     "title": "3 of the Best Canadian Stocks to Buy and Hold in a TFSA",
+     "source": "The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLWxEczItVTdXNS1DWGFMWG83SVI2WEI1LTZRMWU5VmJod3FCTjZMOFdqVGhGS2hWTUt5NEM1b19fbmFjcEFCb3lObkNqRlg4ai1hQk1iOS1lRy02c2M0U08yM0FtOHBYWXA5d2R3SUM2a2xEejU2cldEcWVyQlBoR0t6T25HU3pNeHROb0NITWZWaGhlWS1rZ1RndnRpWUdtcGdJakhKTUZpTHRxLTRGZGpKYU1mSjZxODRJNWwyVUdQd01Tczg0bUxKb1VFODFZY1FEdFA3bEU?oc=5",
+     "when": "2026-12-07 21:31",
+     "ts": 1796679076.0,
+     "flag": false
+    },
+    {
+     "title": "Police in Ontario city make arrest in bank fraud investigation",
+     "source": "insauga.com",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUTFHT05odEp6NWkxVHpUbUtnRHdwY3lkdHpZdldpWU5oSjd0Unp2YWU2RG9hbDBETjZMcngtMzFpZ1FMYXYyOTdGQkNlT0FEYlpLZUFWTkdmRmZZZG1EUFMwOVp6UHhQd1ZhTFdWTTRaM2F3T0VkUnJLUERnSFVvcTFLZk13Ykh2Unc3LVVCbVk?oc=5",
+     "when": "2026-12-07 20:58",
+     "ts": 1796677089.0,
+     "flag": true
+    },
+    {
+     "title": "RY: SEC Form FWP filed by Royal Bank Of Canada",
+     "source": "Quantisnow",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYWNJUVY4WEhlV0x5UnBfX3BRT1VSdXZZRURLMmcwT21SbVVienNkbE1oMzBsNF9odFNsNzJHMjd6eHlrYXg5VmYwSV9WcnpEcUVieHlmUnhNYmJXbU92UGJOdnNNaWx3TXFJTW9GX2tqMWlXS2lFdHNFVGRheUhGaWpWcS1vOGlLWWJnMi1n?oc=5",
+     "when": "2026-12-07 19:29",
+     "ts": 1796671779.0,
+     "flag": true
+    },
+    {
+     "title": "Royal Bank Lifts Dividend by 7%: Can It Sustain Shareholder Returns?",
+     "source": "The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUV9WUThhYTdlWkhZdXE3R2dxM3dkcHF0bi1pTjJySXNJRnpLZ09QeGtkSHVGUlJJNFlPczF1MWtxUER4MThHMW85XzVUV3RJRmQ5S2pONll4V2RDQjRUV3RmcWcxX3NhSDJwVkQzcy00dUpZRWtzdHktOFlmQ3dXMkhnajVoUEQ1cmctc3ctTElEZjQ4YkZPOUNDbnlIRHRIR2pGT0hKbzNQcFJaZ092ZXhBbjB2d0x6WmJyMllxZWRBUk9CRTZ2RS1YWmx0WGpiUzdwV3o2X2thRTFib0pxbHF3?oc=5",
+     "when": "2026-12-07 19:24",
+     "ts": 1796671473.0,
+     "flag": false
+    }
+   ]
   },
   {
    "tk": "LOGI",
@@ -353,7 +791,48 @@
    "story": "11 straight growth quarters, almost no debt; supplier outage temporary.",
    "src": "https://ir.logitech.com/news/news-details/2026/Logitech-Announces-Q2-Fiscal-Year-2027-Results/default.aspx",
    "deep": null,
-   "news": []
+   "news": [
+    {
+     "title": "Christmas tech gift guide: What to buy for teens, gamers, travellers and more",
+     "source": "Stuff",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWWd0UWJaeHB5d3ctQVcyci1tTVVjel9PREpTaEh0ZVpWUllIMFNwYzYwU2lXM1VxeDlJdEd0TE1la2xjVXRoRm9aemZ3UEUteXRaWnQwTVRFd2NkckJtbEFoUHFpSU9oSHctbW9acjJfQV82NUNib0hBY3cyVWhDRUM1ZS1mNWRrVzRpSUlkUGluX0E1aE5iUGFlVm5TaTU4X2VGeHRIM3U2VTg?oc=5",
+     "when": "2026-12-08 03:30",
+     "ts": 1796700600.0,
+     "flag": false
+    },
+    {
+     "title": "Logitech G Pro X Superlight 2 vs Razer Viper V3 Pro: Six Grams and an 8,000 Hz Dongle Split the Two",
+     "source": "The Gadgeteer",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdHFYVUFKX3Q5WWdsTmdLV3hmYWpBb2pMVS1iODFMdXl5TDB5eGFjSXF1ekxRazJPVkxmTEU2MU9iNVVZVzRlcm9UM2xCOGVja0twVTBJOEk5RHVXUmNleXd5ak95U3d5aXNQaXZiZ2c2VXd0dEE1V1RtZ2JOdkVhRnFzNUdyc3JiSVVTeTNTcDM3Zmc?oc=5",
+     "when": "2026-12-07 18:47",
+     "ts": 1796669220.0,
+     "flag": false
+    },
+    {
+     "title": "Logitech has updated the Blue Yeti with fancy AI features, but this mic is at its best when you ignore them completely",
+     "source": "GamesRadar+",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxZjlQZ0llSjBkVGY1dlJ3cXdSMFpnUEJFYzFHR3hJR05yN05NY1QxRl9HUTNFZ1UyNmxGbzR5SXgwYU5NVlZqNFVucWpEQXRYcW1xOGRxNVdvSXdJczYwcnNEZndoRVZLZXFrSGx0YWhtekcwRnV5UDdGWUxrUQ?oc=5",
+     "when": "2026-12-07 16:15",
+     "ts": 1796660146.0,
+     "flag": false
+    },
+    {
+     "title": "Logitech's pro-grade G PRO X SUPERLIGHT 2 DEX wireless gaming mouse hits $100 (All-time low)",
+     "source": "9to5Toys",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOHJEU0lBb0MwTjE5cnRhQUxDR1ZrNGJoMVNUT3NEVFRIQThabHpmazc3a293VlJFcnlnSWVRVkNOcTRad0djNng4MUtXRl9ybGQwS1R0aUJ6dENwaDR5Nm5fSmppaXNHTHVJbjl2X2g0Z2tZS0xxSGhmYW1ReWI3ZTZsTThXMlYySW5hT2Z6RWZ3QWJoMlRvanFJX19SS0k5R1JETXRB?oc=5",
+     "when": "2026-12-07 15:35",
+     "ts": 1796657700.0,
+     "flag": false
+    },
+    {
+     "title": "This Logitech wireless mouse has a comfy palm cushion, and it's down to just $40 (All-time low)",
+     "source": "9to5Toys",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNalVCR3FYR1JrMnZ2bnhfSm85QjVMOHVPbzZVaFFIY3Y3bTdSSWFVdjYtb1VzOVMyZE9xcVdndnlEVzBuREhUbTJnNEl3MlpDNTJQNjRqODF2Wk1uUHJnWGpVd0VBX0poeWdpam9KRzI2TFR0dDc3R3ZOeF9CTlg3SUtHaw?oc=5",
+     "when": "2026-12-07 14:42",
+     "ts": 1796654520.0,
+     "flag": false
+    }
+   ]
   },
   {
    "tk": "CPRT",
@@ -368,7 +847,48 @@
    "story": "Land + network moat, no debt, $4.5B cash; volumes down, growth paused.",
    "src": "https://www.copart.com/content/cprt-07-31-26-earnings-release.pdf",
    "deep": null,
-   "news": []
+   "news": [
+    {
+     "title": "Copart 2026 Annual Meeting: Shareholders Approve CEO's 20 Million Share Option",
+     "source": "Kalkine Media",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOV2JHOWFrUzBpd0pJcHVSa0FDWlRMMUJoR2dMOUEtWDVYbWd0WWVIVk5uVHNmUEd0WHZYNWdNWjd4djhuWk02ZU9xR29vTkFSdXQxUkdILWIyRnNNc3NQMDMzOV80UXpCTlQtdC1PeG5HV002S0ppRmw4a0V6TF9iYUx6SUNxWjYzMmpnT3RCNEZJTzd2VmhFc0g3S3puMmJjTGNZbGJYenlzdlVrN0hUY1RXMEYzU282SGQ3RzF6cXg?oc=5",
+     "when": "2026-12-08 02:43",
+     "ts": 1796697806.0,
+     "flag": false
+    },
+    {
+     "title": "Copart (CPRT) Stockholders Approve All Proposals at 2026 Annual Meeting",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ1h4UXpvTTlmZTdrU3ZqN2l4VkFGdGIwelgyc1lIYU5qTTNpWThRQmExNW1KZ3ZBV05lUmRlb2tTQVhzaTd3VTlFZUlHR2pHMTFsTlNfZ2JGVGxTdGpFOUx4ZmpaQjRuZ2pJWXpuLWYzTUdacUNNTjRMeFROS1VkdHo4RnE5ZXRkSF9iYm9VQ2pHdEliTHlObzVCTldJWVIxM1ZmS1NnVDNvWG8z?oc=5",
+     "when": "2026-12-08 00:43",
+     "ts": 1796690603.0,
+     "flag": false
+    },
+    {
+     "title": "Copart, Inc. Stockholders Approve 20,000,000 Share CEO Performance Award and 2007 Equity Incentive Plan Amendment",
+     "source": "Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNk9sOVNHSVRhb24xQWRYX2lTdlN6aS15em9uTlM1STNoeFFRQmo4dXV5TXlKMWhIUWwyTjhva1p1MXc3eW1rcm01Q001dWxGUmFhU3VhT3FhSmp1VTF3MHNNa3AzcHptdEVWN3NNdk5vRUg5cXFkVlhmakxleWtCTHd5dzl5RFFWUlBrRlZFN1EtRVhyUGp1SXBSdl9LREoyMlZRakhrTUhESG9LT1poLXByaGhESzg?oc=5",
+     "when": "2026-12-07 23:39",
+     "ts": 1796686740.0,
+     "flag": false
+    },
+    {
+     "title": "Copart shareholders approve board nominees and executive compensation at annual meeting",
+     "source": "Investing.com Canada",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYnhZZEM0ZGtBbTdXVThxdnlWZUVraVVXWHg4bFlCWmh5a3hqVHZwMGVCNkN0a3lvX1pFQTN0bzBGaHdzSjl1cjVCRXM1eGVWU0x2czFDQnRBekNBOUI1XzR4Tm50elBlUE1kZnlUY2M1eVc1YnJjWURoU2g2NElOLW5Qd19XQm1EMWt2TWZYaHZBLWlnZEZtZkg4SEd4SUFvUTN6Nkxna3Y4SXdKb0pOWkhfdk8zUVgxREdnRVl3ZFVDUkVtWXF2M1NwLUNaVjJReFFjaVk2bmZKaWJLOHY3TGlB?oc=5",
+     "when": "2026-12-07 23:23",
+     "ts": 1796685832.0,
+     "flag": false
+    },
+    {
+     "title": "Form 8K Copart Inc For: 7 December By Investing.com",
+     "source": "Investing.com Canada",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcGxIclJlLVJBMHJlUE5lV3VKUWZLdjVZdGs3dGs5S0JzWUpONXVaUHBZMDNNcUx2em5FR0pqaWlaMXNuWnliUFRMd1hpQ3FSR1liNHM2R3pWeDFXR3RPVGgyeHlEMWJwR1Zlcm95dnhxXzEyQlE4c3ZhalJWZVV1Y3duN01SYjFaYTYtd2Fqd1JkOTFqVXljWG1n?oc=5",
+     "when": "2026-12-07 21:50",
+     "ts": 1796680238.0,
+     "flag": false
+    }
+   ]
   },
   {
    "tk": "YUMC",
@@ -383,7 +903,48 @@
    "story": "EPS +20%, net cash, big buybacks; China consumer + political risk.",
    "src": "https://ir.yumchina.com/news-releases/news-release-details/yum-china-reports-third-quarter-2026-results",
    "deep": null,
-   "news": []
+   "news": [
+    {
+     "title": "Rezera Inc. Common Stock (RZRA) Historical Quotes",
+     "source": "Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CREhYejE0NWxiTUtNRVVRMkEyLW1mM0JmbEFzWjJIUldJcnRwNmhXQXp2dmxGc3JuSE1hbG4zRmJwZk11Ry1OYVBweHAzcDVRYXZDOWEzTnhYTzhlZ05lUWpXS0ZWQWVneUlGZ3J1OVF4UQ?oc=5",
+     "when": "2026-12-07 21:46",
+     "ts": 1796680009.0,
+     "flag": false
+    },
+    {
+     "title": "Yum China: 3 Key Takeaways for Long-Term Investors",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMEZHbTQ3ckNJOTVUZXVQdVFLY3d6N0ZWUC1zQzNNcHlfR1lXelRxbWxUQVdnRzk1TTNxVldNUklMRWNQblFTNDg4UHlkM0VNTVVnSDM0RkJMVDRRS2wxYzc2NVVkakpqYW9kd2dUM29HRlQ3bndfblh6VGlTTUJIVjFObTFMMnRiWlZZSnl3NTZTS3Fo?oc=5",
+     "when": "2026-12-07 21:19",
+     "ts": 1796678398.0,
+     "flag": false
+    },
+    {
+     "title": "Shares valued at about $3.08M are the subject of a proposed sale by Yum China (YUMC) officer Joey Wat.",
+     "source": "Stock Titan",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaUFHT1RjdHo1UVFEMTVuV09FS0xuRVJHdXRPUmV1VFgtZmEzY2lmSnhEY1VmNGpZUlFKV1pfRmFPZG90WXJyRFlwOGItNWlmX18tbi10eVlXS3NaNEtER3piRnRTYi15UFhLd05KRmVzQWZ3dWMwR2c0R3ZydVFJUUkxN0ltdzhJcVBOS1lvd2xqX2dvbnRvZGhKZ0ozMnJJ?oc=5",
+     "when": "2026-12-07 21:08",
+     "ts": 1796677722.0,
+     "flag": false
+    },
+    {
+     "title": "Yum! Brands (NYSE:YUM) Retains Dividend Stability After Major Brand Exit",
+     "source": "Kalkine Media",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaXBKNURNeHVQT091aU5Hb3A1a21mZFJfa2NPM0RjVy02VGx2Y3lCZDNyaHNDS2tYdHRpLV8xVjAzdzA2MTFaa0lHQTk4MUU3RGh1NnhpYTFFN2xqcnRaQ2FsRUpBWXJGMmQzeVhoVVo5dDdudGJGMVhncEw0cG1rbTBZUUJCNlZyelNEWE42bFFhYmFJVUJWOEd4bm5TTTZzTVRkS1B5RmtsZEZySUxjclln?oc=5",
+     "when": "2026-12-07 20:57",
+     "ts": 1796677020.0,
+     "flag": false
+    },
+    {
+     "title": "Snatch This Deal Even Lower Than Director Dimitrief Did",
+     "source": "Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN0VicVZWSXRFTFkxWnVLb09DUUxNc251LTFzV3dHNzNzOEo3bS0wNmMwcDQzUkdQdGdTaDJUMWE1Q0hfd0xXNkNtNG9EV29xT19OVTRpM2Z5Y0h0U09ObkMwRDdkblJLdkFYMFRFVFVpMWRPNjFlV2ptYklINHRKNmM5WQ?oc=5",
+     "when": "2026-12-07 15:11",
+     "ts": 1796656260.0,
+     "flag": false
+    }
+   ]
   },
   {
    "tk": "NSSC",
@@ -398,7 +959,24 @@
    "story": "Recurring service revenue +11.5% (52% of sales, 90%+ margin), no debt; stock -20% after hardware miss.",
    "src": "https://sec.gov/Archives/edgar/data/69633/000110465926121107/nssc-ex99d1.htm",
    "deep": null,
-   "news": []
+   "news": [
+    {
+     "title": "Alarms and Signalling Equipment Market Forecast to 2035 on Safety Mandates and Iot - News and Statistics",
+     "source": "IndexBox",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMGJXNUs0b3dzbmxqY1B1SXNWWm96R21BUU9RclFBZzBjb0laYnNudml6SjM4MGpta2piUWR1WUE0Y3J1RHBzMVA1RlRYcTBBRFJfR2t0cHBTTl9DV01XdWp6dXVJWWlhek02LXdPbU1BZWF6bXQ5OW03Yk1SMkd2M1U2RHphRXlFbHpKazZLVEg5NjdVa3E0RHJwVnh6eV96MkFIRk41QTNDV3g2UC1UaWRPb1Nack8yX2hmQXF1dUg2d2c?oc=5",
+     "when": "2026-12-07 21:11",
+     "ts": 1796677870.0,
+     "flag": false
+    },
+    {
+     "title": "The December 10 Ballot at NAPCO Security Technologies (NASDAQ:NSSC): A New Incentive Plan and an Omitted Pay Vote",
+     "source": "kalkine.com",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPckdOTDc3MEhsN0lwa2JCTHBNTU5na2VRYzc1enNZWVFVQlA0ZkxIMTh4dWFJRTdvZHU5NUZPYnhXc29rRkhxdEIxVEZHSzBidW50bUtpbktXeW93a1NKTWZKdWJvNkM1QlZhRU5iNE5yVnE3dFRzRkJHRHN6QWk1OS1KVjVDZ1BUMzBoa3VIX2RZTWlYQ2lnTXdLVTBmMUp6ZnkxV0hXcGdKZktMTThfN1l2U1p0WXFXeDBoZGpCWGY0OTJYZkQtcGlid1RUcjFhTmpMVkNrNEVvcjBOb3c?oc=5",
+     "when": "2026-12-07 14:59",
+     "ts": 1796655540.0,
+     "flag": false
+    }
+   ]
   },
   {
    "tk": "IBN",
@@ -413,7 +991,48 @@
    "story": "Profit +20%, very low bad loans; India growth runway. Priced at premium.",
    "src": "https://www.mid-day.com/business/business-news/article/icici-bank-q2fy27-net-profit-soars-20-per-cent-to-rs-1484303-crore-23655612",
    "deep": null,
-   "news": []
+   "news": [
+    {
+     "title": "Indian 10-year bond yield seen trading at 7.20-7.40% as global cues weigh: Report",
+     "source": "Big News Network.com",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSVBOTmxDajh4bkFEd04zelY0c2RJN3RLT2NGTUQzajBMc1RzU2ZRUk1oUE1lRjRYYUhMcXR1aXJ6LWtULS1BQ2ppUzZXOG93Zk9wSUN2VEJwWW5hNksybFF5M0R5OWFZREk3dDF6RnNFZ1lRZEh0TGhDcktDVFJIOFR6eTFBM2tPOXNaX0hyQklPNjBTRlI2MkFhaW5XTWhtSUQzVG5Id3J6czdSMkVobWZpLXFnckFLSDBnc2pQNGk?oc=5",
+     "when": "2026-12-08 02:59",
+     "ts": 1796698740.0,
+     "flag": false
+    },
+    {
+     "title": "No SMS alerts for payments up to \u20b9500 from HDFC Bank and ICICI Bank from January",
+     "source": "DhanamOnline",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPXzZwREpvQ2Vid1liNlNlNmEzSFNHTmNyQ0hST055blFfa2gyNEpCamlWa0ZRV1JuaGY3OUxwdWI4dXMtUU9BSS11QTNUeDFHTDRMeW1EQ2l0eHNNSDVNTHlTZ29odmdqenhTU0R2SThIYnlTTjRUVkg0em5Cb3pVOGVPZWZxQ19VRXYyeEw3UnEtLU9zemxQVWVRNE5NQ1V4S191M045QWFzcUVVQVRjeW5NT2ZVUklSVEg4MHVubjNQcEpVOGFPaVUzM1A1SmRZNVZn0gHgAUFVX3lxTE9aT0NKcjhWbGF3Zl9sNWxuMEQtUEFJN3lxZ0JZRnNPaDVnS0NUSjJ3TDJISDZDb2pVMnZmR21jS1BpZHVGY3R5VUpLX1dhY20zVG82X3I4TVZtVXgzZ2FCczI3dE5sUXk0MXVpdENiLXFrNFhlZThyYUpZVzJEY0YwZm1TakV4eE95R3FhU1JMOW1uZlp3cHZWR05pVW5xQjVWbklPOFNwR3hYSzZxSnR6ZXUxQTZWTUNPZzJwam1neHJGbUlkY0I2ZXVVZF9qaC1qck5BdUVud2NjenJtaExw?oc=5",
+     "when": "2026-12-08 02:50",
+     "ts": 1796698200.0,
+     "flag": false
+    },
+    {
+     "title": "ICICI Bank to stop SMS alerts for these small-value transactions from January 7",
+     "source": "CNBC TV18",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTm5XLUdsTjJiSXdNemtEVXAydHZ0eTNOb0lYSlo1aGFUQUxXS0xxX1ZBUXVpNHBhUlpDaWg0MDk1T3NkU1BWckZoYU5fbHBic1Qxd2VSdGVuRGJ1S3RDbDRRTmJKdUdHMmZmamlMeDBjelJ0cVdfbWIwTzdtdmROaVVLMlhVR3NGQUhYbW8yWVd0MUppOG9VTjFCbmNjQ2VlNjhEMm1neXdhN3E4clZLUzFPcmFScEVER2dIWDlYaUpMYkHSAcgBQVVfeXFMTk53XzREd3JMNmRpR0QxbnBvRS03VzJ6NW1PZDExWEFrY05UVEQxRzZxMTRnXzk0N253NXBsbXo5THVkVUNtcF8wR09URXluRE13WFczdnExM2RXTmdla0ppNHo1eHpYUGNDS3RwN2pRczU5aU1nSGtFS3JoN2ZodzlOQjQ4Q2VkUEpzR3dUWENnRU9IRERRQ192WHB6aTV5Wno4bUZwM2ZoT1pTSzVPREYtTlZQZ3JsbTZVQ1RPbDlqMUJfQnZJTGY?oc=5",
+     "when": "2026-12-08 02:31",
+     "ts": 1796697071.0,
+     "flag": false
+    },
+    {
+     "title": "HDFC and ICICI stop SMS alerts for \u20b9500 or less",
+     "source": "NewsBytes",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR3M1WEVLZlFicHNhdl94c0w4dlVlLUx2Tmh6MzZzUmNVZUR0dWthUG5sNGc4d1RScGJNSGFPUTBteHRYNjNEYXVFZFNka0tQRWs3b3dJaTEwa29IQVNhUjJuNVRPWkR2enp2UVBaZWVXMWZVaXphM2c2NWVmRGFRMzZtLWRycUwyY1BwRUNOa0x4N1FNNXdsbVppdHo?oc=5",
+     "when": "2026-12-07 18:50",
+     "ts": 1796669438.0,
+     "flag": false
+    },
+    {
+     "title": "Banks to stop SMS alerts for transactions up to Rs 500 from January 2027: What customers need to know",
+     "source": "IBTimes India",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMkFiSnp1b3I1SVlxZ0N6OEJzbGxudWQ3U1dSV3UwYXpFeHZRcW1JQm02MmxLLTlfTFI2eVRuU2RCZ2F0T25BajVCeVBKMTlxbXBLNVBOaTZYVUpRRHJEdlR4NERQR1ZUSVpNQVlQQ2lCZzJ3ZWFsc2w2LVczeDdyZF95OW54Z0NTb3lFS0t2MDFRRGgxcVZubjJuWDN3ZXB2VkVUaDZuZFNwWDU5ZEhwWFNn?oc=5",
+     "when": "2026-12-07 18:37",
+     "ts": 1796668645.0,
+     "flag": false
+    }
+   ]
   },
   {
    "tk": "NXPI",
@@ -428,7 +1047,48 @@
    "story": "Q3 revenue +19%; cyclical upswing, valued near cycle top. Wait for a chip sell-off.",
    "src": "https://sec.gov/Archives/edgar/data/1413447/000141344726000057/nxp3q26exhibit991.htm",
    "deep": null,
-   "news": []
+   "news": [
+    {
+     "title": "Vanguard Guarantees NT$24.8 Billion for Singapore Chip Venture",
+     "source": "Wisevoter",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYUY5ZnRPcWRoOE1YOGhpUmp1cEpxVEk0YW5OYmJrVDIzUmg0dWIzNENhSTB5cTdpMVBWajkwYzI4dUhXN05vVk1LX2o0Ml9nRE9yVWVUTTJaaFZJLXhTaHFza1dwM0QtdE5hY19FQUVFcnZNN0daZm1ZLWg0a1dBV3pRMGhtazg?oc=5",
+     "when": "2026-12-08 01:43",
+     "ts": 1796694180.0,
+     "flag": false
+    },
+    {
+     "title": "NXP Semiconductors NV (NXPI) Stock Down 3.9% -- Now Undervalued? GF Score: 93/100",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQVlYSW41SnN2UjAyU1h5Q0diTXJYNGNvMHRSckdwWmYxNnprNlNNeEk4WnBBZnlRS21fVElGd1VudmtXcnA3bE9aeWJUUWZHbEh5Zldmb2lJVTgySG1yOWNEYlVQQng4R0d5MVhXVHY5bTRFZ2NWd0duS2xCRjU5X1lDQlZnaEladVBuVkNkTDNiZVJaMzBpelZYZUFVLVFETksta0lpWjlwZVFTS0hN?oc=5",
+     "when": "2026-12-07 22:52",
+     "ts": 1796683950.0,
+     "flag": false
+    },
+    {
+     "title": "NXP Semiconductors shares fall over 3% as technical factors drive heightened volatility",
+     "source": "Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUWFNSW5rQWFZUGtHN0ZydmF0RktMblZERU13djh6Z0ZQc3hQM3hZNWV2S0toQ2dZb2ZOWlRSc2NIWUtRRmxpVGhuckJzMjA2WjNUc0NYeDZOVTlfeEJLV1laUl9iLWJKSVphaUpoWGR2M25yRFE3bUxpNVBkR2stVzEyYmliY1R2M2QzcEF5S1VQanVPQTUtLWZR?oc=5",
+     "when": "2026-12-07 20:08",
+     "ts": 1796674115.0,
+     "flag": false
+    },
+    {
+     "title": "Is the USD 1.014 Dividend From NXP Semiconductors (NASDAQ:NXPI) Backed by Cash Flow as Buybacks Expand Ahead of December 9?",
+     "source": "kalkine.ca",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRTJyazlzcW9vWVE2WmRqQXlLZHVLRF94dXpVVDJad1lERExmOVdpOTBOX1g4Z3pQUkhJYUNWY193V0tGVTlHdDVKdmVST2h0Q0JZWXVNTVdvb0tFQ3o1VGliazVyWXQzUFVhendQTTVyLWhUNVh6UWF4U2V4WmUyWEd4SktXZUE3MFFIVXFaamFVWUV2d0tlMzd2Wm45LVd0N0M5TFFJNVBtbmpDQkJ4Y0tReGVtQm5OWTF5dGNrRUJoZlZHdXhENDlwaVJyUDZVU3lPOUFWVzEzWTdqUkMyWmxOYUVEaDNTR0tuLVd0MA?oc=5",
+     "when": "2026-12-07 16:24",
+     "ts": 1796660693.0,
+     "flag": false
+    },
+    {
+     "title": "ETFs Bought $37.8 Million of NXP Semiconductors (NXPI) on Thursday",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY3JkX2R0SEdiR01aZTBzeXZtSkN6MUNrcTljU21iRmxRclQ5ckpsQ1dYUTBXcTJBNmp5RzN5ME1fUmp3bTFBclFzWXZYYnhhV2NYZEtNTkpxS3JKRTZPODNRblpyQU5GUEdacjVGelNoVHZzRUptRC1CU2FXaXhHTXU0b0twbXlRdFVaZnNWWFpHZEM1czJpdXpuV3o4NU16TE1z?oc=5",
+     "when": "2026-12-07 13:07",
+     "ts": 1796648850.0,
+     "flag": false
+    }
+   ]
   },
   {
    "tk": "VMI",
@@ -443,7 +1103,32 @@
    "story": "EPS +25%, low debt; grid boom priced in.",
    "src": "https://investors.valmont.com/news-releases/news-release-details/valmont-reports-third-quarter-2026-results-and-raises-full-year",
    "deep": null,
-   "news": []
+   "news": [
+    {
+     "title": "A Look at Valmont Industries Inc (VMI) After 4.2% Decline -- GF Value $378.32 vs Price $414.21",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUFNwWEdWY3FyejlKREt5bEFodTFfdkY1cy1nbDJWb0h5WnBKdmdTWUlFdmkwNG8wekN0RFI4b3RaQ3VSdGtkNGtwNDlFOEZ6UEU4UlMwOG5EUlh2TFktaHVQNS1QdGdRcEh4UGMxc2xzbUFRNDM4cVUwekh0MV9wT1F4dVlKOTJNQm43U01FWlFxbWhiN0tJN0dXeFRFVlBZTzlxeWl1NkdYTENqcXlQXzdNSG8tZG53MVhKQUdLYw?oc=5",
+     "when": "2026-12-08 00:35",
+     "ts": 1796690133.0,
+     "flag": false
+    },
+    {
+     "title": "Matthews (MATW) Stock Is Down 4.9% Today Without Company News",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaTlEQTN2LVhuWTJMaXZhZFV2SHBkWjhfVFZaNmpPVzhqMXhaUGVsMW5FYzFubmpEekZVTDRaQ1lXSGoxVG5MS2RZRTBCVUJzS2duSGdwQTdjXzRPbkdiUWE3QUc2NnBHRGhPcGowWWNpUVJqYWpFbW1yZFZ1VFY1ckhhNk1EemMzQ3YyRkhNUkFxanZrWHdIVWNzVWw?oc=5",
+     "when": "2026-12-07 17:43",
+     "ts": 1796665435.0,
+     "flag": false
+    },
+    {
+     "title": "Agriculture Equipment Market: USD 299.1 Billion Opportunity by 2034 as Precision Farming and Mechanization Reshape Farm Economics, reports Maximize Market Research",
+     "source": "PR Newswire",
+     "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNOEZJOHY2VXB0R25fNVNwbm5iSlZ1RUJZT3NXcU11SlN0ZjFrcjY3RWdqTjlkNXMtcmZZY0ozZGQyX0Q0eFRla3JSYU82OHU1a1RJdzhkSlpnTmFKZE93T0FBTko1QS1lY2wtZ0N5d09SZDdZNjY3YTVYSGh6bXVIZUZ4cHR4OU5hWFFFVHBSbk9qQ3hFUjRLWDZYaWRDNEVoRjJfU05HT3c1b0hxQkJhdzYtZ0JDZmphd19nUEU0a080Yy1TTmcyZGt5cmlsMnlyUlhBR3JGMUF6UWdxLXJSRnM5dGpYbGpiVHlDWlBXZV83WUNLUkNoLWZrSzF5N1Y1X0dwcDIwQmN4MTh2bWFJcDJJMEdPVVp0OGNwTHlVTWl4SHdrTTdsa29QUExQbFQtcXBXZEM3eXgyRk94eXc?oc=5",
+     "when": "2026-12-07 16:15",
+     "ts": 1796660100.0,
+     "flag": false
+    }
+   ]
   },
   {
    "tk": "SSD",
@@ -458,7 +1143,24 @@
    "story": "Margins 22% even in weak housing; dominant brand + building-code loyalty.",
    "src": "https://ir.simpsonmfg.com/news/news-details/2026/Simpson-Manufacturing-Co--Inc--Announces-2026-Third-Quarter-Financial-Results-and-Updates-2026-Guidance/default.aspx",
    "deep": null,
-   "news": []
+   "news": [
+    {
+     "title": "ROCK: Gibraltar Industries Inc. filed SEC Form 8-K: Regulation FD Disclosure, Financial Statements and Exhibits",
+     "source": "Quantisnow",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcmJ4ZHRVSHBrUjJnOW9hN0ZVTHJwczQ0X19sZlJYLUdMd2xfb19aTHVFb2ZwUTRXT0MyRXIxSzdEd3ZSaDdOdmVvMENTd3ZyNk5WemN1MTVNcFIzYk05cG5CczBncnBjZjh3R0N6enRzUjVGeU94dTlpN3lkSmIzbTNFX2Y1NFprdDVOVGF5SWloem9wT19TM3NMXzdwWFFFQkRfM1hmQVlhZGdFaVU4Ug?oc=5",
+     "when": "2026-12-07 13:59",
+     "ts": 1796651979.0,
+     "flag": true
+    },
+    {
+     "title": "Simpson Manufacturing Company, (SSD) Stock forecasts",
+     "source": "Yahoo Finance UK",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNzRPSEwzeTFfcFYyUk9jVFpoS1pFV3B6ZEN3Z0wwSG1XWmJzVXhYS0NVY2xDNkx0ZDJNNEVTTDhwbDlnejY5SkdoaXpBOEdQM293R3J4YXlfZFhHR0g4UGZtQk1ldC1WUlhxMDhKWlB0OGJZWkpZUUs5Z3pGZHhvUVhCVlJVTEk0TmRpWlJFQmFjNWs?oc=5",
+     "when": "2026-12-06 12:00",
+     "ts": 1796558454.0,
+     "flag": false
+    }
+   ]
   },
   {
    "tk": "IPAR",
@@ -473,7 +1175,48 @@
    "story": "Durable high-margin model; sales flat now; 25x earnings.",
    "src": "https://www.sec.gov/Archives/edgar/data/822663/000175392626002063/ex991_1.htm",
    "deep": null,
-   "news": []
+   "news": [
+    {
+     "title": "Interparfums' Upward Momentum Continues, Supported by Goldman Sachs",
+     "source": "www.marketscreener.com",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRjZkcl80NEtvQ3BTUGZsN1FuTXhzTHUyd09rT05TbXVFMUlMX1RjQllTNXQ4bmIwMmlHaGhiTDczQi1tRFpEQ2JNeFNzS3dUaHFVX0lwWFkwREJkSU1odERNZUQ5VDZCWTNJSElIV3dxLTMtaEltZHc4UzNDZmVOdHppNTJyRDNELTNYaWlZZlBaNmlrQlVUbUhhOURQTGFzUVAzTkxvdklMSTlEdDY2RmR3YWxXTjh1Vmc?oc=5",
+     "when": "2026-12-07 11:24",
+     "ts": 1796642658.0,
+     "flag": false
+    },
+    {
+     "title": "How To Win on TikTok Shop and Beyond",
+     "source": "The Business of Fashion",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZUt1UHlCWWVYdE9pQkZNZ1dRT2syR0k3dkhMdUt0U0FPTzdKOF9TaTUwRnJlVzctU05CNGxXWW40UEwyRE9XaFZsUEUya2F5cFpGNFc0WkNsb0VJQ3c5VjNjSlNiQWI0Y1V6SFlPc3dQelpTVzlOeHBGaVhDQ1hWWkg3Rlc3ZGlsYllPd0tDRGMtb2NkdHc?oc=5",
+     "when": "2026-12-07 05:30",
+     "ts": 1796621400.0,
+     "flag": false
+    },
+    {
+     "title": "Fragrance Market Returning to Normal, Interparfums Says",
+     "source": "Wisevoter",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRVJNNXJNdkdTTlc1NEJRR3Rja295MmNZTlJ2b2xzZnNmQVRvSktRVWxXdHpfdGpwQUlXZUFfZWdmeG1pakRuZ2tPcGh3aDNqdHB1SnJPRm1PX1R6ek5KT241cXZpZE16ZXpqRmRJM29VcFFZYWZ3Vl95Yk8tSmFRdjg3X2l1Ykl6dG1wS3l4VVR1QQ?oc=5",
+     "when": "2026-12-07 05:28",
+     "ts": 1796621280.0,
+     "flag": false
+    },
+    {
+     "title": "'The new lipstick is a fragrance': Interparfums' Jean Madar on the state of the fragrance market",
+     "source": "Glossy",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcEk1dk5yNGhPSWNUcXRST0ZnMjlXRXNfRFJ2XzN0OTI1WVpIeHJZTVJ1cXdGTnd2NlpNMUZFSzN6bGdGOWxkRnNWVHg0Mm1iUlIwNjZ4a3hCYVlLaHA3S2RvTTNVaVpEZlVCZ3BoVHdHWGZwT1o2RFIxNDkxZEUydWtJYV82UzNIZldtRnFGaHRJTUp6b01McTVZN2JKbUt6X0NBcnJsOUtkYXhpYVBDR2NRdklsSlBiV0pFNi0xTQ?oc=5",
+     "when": "2026-12-07 05:01",
+     "ts": 1796619710.0,
+     "flag": false
+    },
+    {
+     "title": "Interparfums (ENXTPA:ITP) Stock Trades At A Premium As Shares Rose 59%",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRTdHTERweHJOQ3RjbXRIWFBVQ2tMaW5Nc0poUGo2NWN3djJCSVo5WXhkdC04ZG9nUVN6dlJvYVo4SUFYTTc2N09nSndMcEY0aHRKVjgwNXl4UnBKbk9QQmxVR1ZvMnhaV1dyODU0QjRWNWRuQ2w5TXJxODhRa2ZXeFNMMHpLbUlQY2g3WXN3dnBpcGtoVDBmbkppUndEd0l4YU5J?oc=5",
+     "when": "2026-12-06 17:13",
+     "ts": 1796577223.0,
+     "flag": false
+    }
+   ]
   },
   {
    "tk": "LMAT",
@@ -488,7 +1231,24 @@
    "story": "Sales +11%, strong pricing power, $390M cash; P/E ~29 - far too expensive now.",
    "src": "https://ir.lemaitre.com/news-releases/news-release-details/lemaitre-q3-2026-financial-results",
    "deep": null,
-   "news": []
+   "news": [
+    {
+     "title": "LeMaitre Vascular CEO George LeMaitre Donates 27,000 Shares on December 7, 2026",
+     "source": "Kalkine Media",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRFpZZnh4M2JvVFVmckYzLUVpalR3OVlGbk5tMFZYOU15SGlFaGp3M2ZKdGJfMGgzRlR4Wk0ydnZBbWhVN2NZLTU5ZFlsRkNjR3lpY255YUowV21iMmJkZGRxNHp3a2F5SGpHS0tqdkdlNXk0bzVwVTAxVDlZQ19VNkpHVWJlX0UzdUhZT0V3RnM1dERQd1JLd19KMHpURkhGNUdMMlI2MXZrZE03enB6MEU4RmRsbFh4OVJGN0pqMTNMUQ?oc=5",
+     "when": "2026-12-08 01:47",
+     "ts": 1796694470.0,
+     "flag": false
+    },
+    {
+     "title": "Form 4 LeMaitre Vascular Inc: George W. LeMaitre (Director, Chairman and CEO) For: 3 December",
+     "source": "Investing.com Canada",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTHk1bmFNcWdvQkdYdW00VHBiN1dEckdlV1p1aXNoX1FiLVhQaUJYcEtoUmRwTUNkZWVXRElrTVgwLVdBZllLYUVLUFNmWW5rMTAtd3dKYThEclpDVTFYSU82M2daUXJjOHN0VTJYZWd4LTVoQlNaSFM2RVJWLUhScmR5UEw5N1poeWNIRW4wRHQ1TVdPSVhhQmtjajk2QVdsSTJCWDAxRmVYbDFPZ056Zi1oeEdKUHgwX04xRWprQWJpaVR4dUZubU5mSlBtMkhZRl9KX2JsY2IxU3ZuRGR5SnVB?oc=5",
+     "when": "2026-12-07 23:14",
+     "ts": 1796685282.0,
+     "flag": false
+    }
+   ]
   },
   {
    "tk": "GRC",
@@ -503,7 +1263,32 @@
    "story": "Record sales; durable 100-year niche; orders flat, P/E 25.",
    "src": "https://www.stocktitan.net/sec-filings/GRC/8-k-gorman-rupp-co-reports-material-event-55a495ae64fb.html",
    "deep": null,
-   "news": []
+   "news": [
+    {
+     "title": "Small Caps Are Wobbling. These Small Cap Dividend Raisers Are Solid Buys.",
+     "source": "AOL.com",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5GcXNKalc1ODREREs0V21UazNMaF9DNDZnY3ZpU3doQ2szM3JqU1lxazJqaHBIaVp6QjZvalRGNm12MDBacVVqUEFNa05MNlNxanp4dFk1VFcxbkxxSDEtRjBWUURFaWs3NlJVNm5BMDVna2xSSnlNajVBOTM3UQ?oc=5",
+     "when": "2026-12-07 14:33",
+     "ts": 1796653981.0,
+     "flag": false
+    },
+    {
+     "title": "Small Caps Are Wobbling. These Small Cap Dividend Raisers Are Solid Buys.",
+     "source": "24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUllGV0FiNklRMUZfZVU3QUp3a01YbmNnT2lXMzdKelB2azFsUGE1UVlKMnFLUzdHZnR0WGt1VUZzRTNYXzc1SjVNTmxNZFAzbGNUQ2tvQlNSVGQ5NVowT3Y0a2FtR3lOeHQ3dXp0WC1KWjMxdjJxWThxYVktSTFoYjBmOVZZd285Mkw2UWt6dEpIMkZCTXViaTJrbE44UHRWXzB1SkdobHRaci1Da09MTF9PRF9LUQ?oc=5",
+     "when": "2026-12-07 14:32",
+     "ts": 1796653920.0,
+     "flag": false
+    },
+    {
+     "title": "Granite Ridge Resources, Inc. (GRNT) Forms 'Hammer Chart Pattern': Time for Bottom Fishing?",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa3NxQ0ZuaThWSDV6SEZkTktIRU5CX3J1WXBsZldmRWwwNnBIMUNQRi1fakJMWTRickZ4VDR3aU1rOVBDTE5BMWl6b3oyc0VLckJJbXdRM2NabGFfdUhFdWwwektUMDVIcDZiUXhSMTNpbVZlQmpkQXRMMnJLeXJ4V0lDcUpZRFdCRW9rS1Z0Q1BNR1VCdHFUcEFEUzNtZw?oc=5",
+     "when": "2026-12-07 13:55",
+     "ts": 1796651701.0,
+     "flag": false
+    }
+   ]
   },
   {
    "tk": "MLM",
@@ -518,7 +1303,48 @@
    "story": "Local quarry monopolies; big Lhoist deal added debt + new shares; P/E ~39.",
    "src": "https://ir.martinmarietta.com/news-releases/news-release-details/martin-marietta-reports-record-third-quarter-2026-results-and",
    "deep": null,
-   "news": []
+   "news": [
+    {
+     "title": "Virtu Financial stock adds Roselyn Bar as independent director - ad-hoc-news.de",
+     "source": "ad-hoc-news.de",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ3JvYkI2MmdxSGZMYzFORWhYTUp2WkZ0eDJJd2l5dUstS0lzcVVNS1BHcEZ1dzNuZGdiRnZXVlRuWXQzMHcwS0E2WE1UV1ZhZ1dBVkRrU0hQWnBSWkdrWFhQc1NkdkJLbVczQ09UUk91R29nRGtvZ0Ezc2ZrelRqTWcyR2JXbzliTUJTUEVMZjJmY3lTQ19YM0UwTjROV3VsZWVmVFV3Yklvc0trX3RJc21reDZsM185T2dpUjBR?oc=5",
+     "when": "2026-12-08 00:48",
+     "ts": 1796690889.0,
+     "flag": false
+    },
+    {
+     "title": "Virtu Financial director Virginia Gambale sells $206,500 in stock By Investing.com",
+     "source": "Investing.com Canada",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNzMyeS1NNUpyRC1HQ1BoTl9JelJZeVk0OWtIb1RjTV9rcUpDakRRUUtwUkF5ZDdSN185SktLV3lJN3B1aWZuN0FLOFBoNTQ2TV9VcF94ZUlKZnN0VzZRSjh2eEEwOThHTWluQWZzRDdyTWNlbnNVWkZGNFpNcG12MTV4ak51ZGhBMXVyRFdzMTduZXdQUmV0U0Z6aUVHcHVxOHlnbFZnYXJyR0NWOUtkNDg1V3ZZTXVNNDNrNGdRUUhjQQ?oc=5",
+     "when": "2026-12-07 23:24",
+     "ts": 1796685847.0,
+     "flag": false
+    },
+    {
+     "title": "Martin Marietta Materials Inc (MLM) Shares Fall 3.1% -- What GF Score of 89 Tells Investors",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcnl5MnoxRzZxU2xvaDZwTWhJUThOdlZ6Zy13ZjB0TnVtMHlUSVhRa3VydTdVd1hlUldCS3ZQaWlDV1EtTUw3ZlBONDNMT19vbzJfWmtudjFCYU9idnhvTXRLQ2FfU0lXOUxfaUdOQU11dzFhcWVSZkVMaS0xZnBFLXR2S19IX0xmbjFiOHdxSXdZX3lMcFoxOWJVTlBueFg1QnFyamJFNlNMakFZR21HV2phSDdoRldkZHJ5MFhPME8?oc=5",
+     "when": "2026-12-07 23:07",
+     "ts": 1796684824.0,
+     "flag": false
+    },
+    {
+     "title": "Univest Securities, LLC Announces Closing of Approximately $10.0...",
+     "source": "Quantisnow",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNd2JkZEhsbmxiWnh3XzFCRzNaT2tYYlFZaDRTUHh1alVseldpejdXOUdjVDlBYUxLODBpSHlhaG1tVXVScFoyNk9mRV85LVR0ZHdobENzb2p1VVdjMDdUcWZlbFdSRl9BaGw4STNzMldqSjNRd2tUZVZ6YkFmVUZmU2gwQ0FPOXNDRXdyQjFZc0ExOFRDdnJJQWdNU2RoUkQ4c0RnTWZxelBYNEM2QkR4UU5MZmRnQk8zU0R3ZzF6VVM?oc=5",
+     "when": "2026-12-07 22:35",
+     "ts": 1796682951.0,
+     "flag": false
+    },
+    {
+     "title": "ROAD: Construction Partners Inc. filed SEC Form 8-K: Regulation FD Disclosure, Financial Statements and Exhibits",
+     "source": "Quantisnow",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdHUwazlrV0F4TGNpTUxzYXdSY2YxRDV1REVwNVhCY0NTNWVDejM5RzhrMU9HVnR5OXAzbTdYWUFiSkp1Z0JIejVsM1NXY2p1akNzQjJwX1RCenU0endHZ0tTR1duVVhZVEUtRlVJX0ZwT2hzT0g3eldqd0syNHh6VXJoekdpS2pGZDVvdTliNXU0RzdOWlJzQWhkVGFzRmluWU5CTVRmZlFkR2hBc1BGbEhR?oc=5",
+     "when": "2026-12-07 21:54",
+     "ts": 1796680480.0,
+     "flag": true
+    }
+   ]
   },
   {
    "tk": "GOOGL",
@@ -533,7 +1359,48 @@
    "story": "Revenue +25%, Cloud +103%; real P/E ~30+ (one-time gains); search ads slowing vs AI. Berkshire owns it.",
    "src": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx",
    "deep": null,
-   "news": []
+   "news": [
+    {
+     "title": "GOOGL - Alphabet: activos de primera, sin margen de seguridad",
+     "source": "Simply Wall St",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVzlOWFhBTVNPclhPSjFnMkVqMG1QTGNMZ01FRG9MSjBBaURrYVpPczV3eDFodjFaYkFPWmRJZWdZMTk5dGdxX0pOa2Fxa1dVb3VPNEdhUlhNVmkwMWIwVTJkVFg0NVV4VFAwU01XMmVTQjhTcndKeS1IVEdLLXB0bFVrNHBGdTUtejkwMDIxUEhqNnBtcGtqUWFHWmRFS0J2Skg2WUF1U3RpcVUxeVRTNmZCSHZJTmJ0cVlfN0RETWlFOFpGaWM3NFV4emtFeDA?oc=5",
+     "when": "2026-12-07 13:42",
+     "ts": 1796650973.0,
+     "flag": false
+    },
+    {
+     "title": "Alphabet maps out an AI agent that runs on your personal data",
+     "source": "Crypto Briefing",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9OTDFPREt4b1Blc1luVEFHbzB5SjUyeDBKbHpsenNqcUV2LVdFMjFDa0hLaHBaVzJCRU12bF9ZSXpYei1aSUluZzFFczBDYlpCLUY3M0FoZmJsa2Nhb19LY3FZWi1pTlNJY09LMU54M21UNTZKZU5zOA?oc=5",
+     "when": "2026-12-07 13:16",
+     "ts": 1796649371.0,
+     "flag": false
+    },
+    {
+     "title": "Google Warns Websites to Upgrade Security Before Chrome's 2027 Deadline",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbGdmN3dlWG5seXJleHBid3B2WmluSWRvQ3BGdVp4LW1pU3JCMUdiS2E5NG5ldm5pek9NLUhxUkZsQlVzMFhmcF9TZlhxVUtjY1NtR1Q1Z2ExU3ZVeXBHbHZRRnp1TlRhNUJla3JCY1U3akhMMVFILUN6ejYzZGh4VjMxbWJFbGpkandBY1lHQ0RvdThuX2Qwd1BVdnl1TWRySE5NY0s2ampPQjY4TW43VDVMSGpyX3RWcmpSa3Y2YTdEZVZXZ1F4THZaQQ?oc=5",
+     "when": "2026-12-07 11:38",
+     "ts": 1796643509.0,
+     "flag": false
+    },
+    {
+     "title": "Weekly Recap: Search and ad revenue up 12% and Cloud revenue up 103%",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVE1fZHVySzdlUm4tRzMzYVBjd0daX2RlM0d6Mi1yMHM4SlJhT3pNQjh4UDZ5YmE0S0xJaGJfWnZBV3BBTWc1dHpYTEIwLWxic1A5VG5oUTJ1Mmw3TExRVHpKXzhkZjU2U2VpcmRpTkVnNEd0blpSZU42ME9heUZKY1JQUS1LVUpyRVA3YnI3V3ZHb0luZEo3dktMQzFqOVlyM3JVT1c5TENRQzE2R041a1l4NkUycUVKSElfZURsbk5Wa3VIY3c?oc=5",
+     "when": "2026-12-07 11:00",
+     "ts": 1796641200.0,
+     "flag": false
+    },
+    {
+     "title": "Sergey Brin\u2019s Return to Google AI: Why He Came Back",
+     "source": "Bitcoin Foundation",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWllRNFdlZmNFVW9hUW9STjY0R1BKbGc3QUxEdU1TWW5hLWN2eVFVZWZ3bm5aWWhBSmZFVW5vcU9HdlJfYXJEQnJIVHZQSzVnVFlPYkg0RWhOd1UzUmhzcVROMDFkR3BGTmQyNnE5bVZYa1l4RTJQREIyWXlWS0FBR203cGlvanpiOWZ1QWs3VTNlNXoyVHRQQXFPMEZqVGdjZXNsN0tPSkFCa21mdlpSVFVzYl9sN3dYUEZIaQ?oc=5",
+     "when": "2026-12-07 09:05",
+     "ts": 1796634322.0,
+     "flag": false
+    }
+   ]
   }
  ],
  "crash": {
