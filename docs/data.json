@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11 07:20 UTC",
- "usdcad": 1.4397,
+ "updated": "2026-12-11 07:37 UTC",
+ "usdcad": 1.438,
  "portfolio": {
   "start": "2026-11-12",
   "start_cash": 10000.0,
-  "value": 9990.92,
-  "pct": -0.0009,
+  "value": 9990.37,
+  "pct": -0.001,
   "bench": 9517.97,
   "bench_pct": -0.0482,
   "cash": 7500.0,
@@ -23,8 +23,8 @@
    {
     "tk": "ITUB",
     "cost": 500,
-    "value": 445.73,
-    "pct": -0.1085,
+    "value": 445.18,
+    "pct": -0.1096,
     "px": 6.66,
     "buy_px": 7.32,
     "cur": "USD",
@@ -387,16 +387,7 @@
     "canada": "TSX 'CSW.A' in C$, eligible Canadian dividends; TFSA fits; thin trading - limit orders.",
     "why": "Steady dividend payer, cheap at buy price, but little growth and Pernod control. Small income position only."
    },
-   "news": [
-    {
-     "title": "Cizzle Brands Corporation Announces Three-Year Exclusive Quebec Agreement with Geloso Group of Companies to Scale CWENCH Hydration\u2122 Through Geloso\u2019s Network of 6,000+ Quebec Retailers",
-     "source": "Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa2VXSkh5QzItU3QzTnRGOWY4c2JHMVRHOG0wakpLdWRyOENqekF4Rk5oLWRBd0g5Q2FqdzZ1bTBCY2RUUHFfX0xPMXZMbnZIV3E3ZktUVGRLNTFIbjJSLWIxNEttM0FuNVRhZnoxcFVpUWt2X0xtWVZzMnFzakFycGhiaGE4MmNGVTlyRjMtbUp6bDlf?oc=5",
-     "when": "2026-12-09 12:50",
-     "ts": 1796820600.0,
-     "flag": false
-    }
-   ]
+   "news": []
   },
   {
    "tk": "BBVA",
@@ -498,6 +489,14 @@
      "flag": false
     },
     {
+     "title": "Carney\u2019s Climate Plan at Risk as Canadian Oil Companies Push Back and Stress Need to Boost Production",
+     "source": "EnergyNow",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS3IyUGdmNGIwOU51YmJPajNxUHUyeHNKZEFCVnpmdVB3aU5nT042eGtjcm9CdnZ1RWFIa0tKUER0QWxSVnBFVjJ3S3F0N1ExWEtGQ1NVRnlNbXJWRUFOVkdpVlRZN0RpMHl1ZVZ5TnQ3XzdXQmNUdWxxdXphRkNISGtYdTlzT2NvdVJQbS1mb3dUNGFaM1l5RWE0TGJJelJKaGtzaDNDUnRjZWVhV0NWWkg0a0MxTjRBU3hJR01qQzkteWZTcTBHZGVn?oc=5",
+     "when": "2026-12-10 22:22",
+     "ts": 1796941323.0,
+     "flag": false
+    },
+    {
      "title": "Shell\u2019s ARC Deal Seen as Win for Mark Carney\u2019s Pro-Oil Pivot",
      "source": "EnergyNow.com",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSWR2UUUyM1BNNmdwdDB1T1VicDRyVkhTdEFtRVNtbUpicW9JRU5iZW9OQ3pCR0YxZE14M2dqWUJPM2wycEFWY291UFdXNG9qZkdXSkNGbUJtbnZROExraFlOYlY3TWZkeUtJVjdNWEdEVEM1dGZ2T3JVQjFXMWFLREhQOWhyeW1FR2dXcE44aVlvZDA?oc=5",
@@ -511,14 +510,6 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU3ZlWVdmbzdBNU12Q0tmMlp4dlV5QUpGSHR0ZnZ4VlVuVzdMQW82Q3pKbm9UNnBpVHJoNWtwUmw4bUFOQkpyRzFCa0tnaFgzeDRIV2lCN0xLNlIwdnpUaFVjQWFhWlA2LURrVEo3R3ZVYUZzWWZ0X3dvT2ZsWlNPWmZ5WXZUaVlzWTRkV19n?oc=5",
      "when": "2026-12-10 21:40",
      "ts": 1796938800.0,
-     "flag": false
-    },
-    {
-     "title": "Canadian Natural Resources Limited (TSX:CNQ) Operates Oil Sands, Conventional Oil and Gas Assets",
-     "source": "Kalkine Media",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVU1FN2xVSkRBRmRMU0dldnFrWkduN0VsMUFfV2xQcGp3RDdmVHRJOVByVkxfUFM1Q1EzMHpYZFdPbG5kLXlWSWNjYVVhTjNtd3dmRzBENWpSQ1RlUnFOOV9sSER1VFpLUS1QaXlXOXlBUU40NG1qRjF0WGdyMHNkeGFNS0xSazNYT005RXNUTWlVQWtncVJTeU5KTHFZVUhOZUlCTkhVZFFyR2ExTEtySWVWUTF6LXNGRXp4b3RoN3paanJFTFNqY1hQcEozZ2c?oc=5",
-     "when": "2026-12-10 21:13",
-     "ts": 1796937180.0,
      "flag": false
     }
    ]
@@ -754,6 +745,14 @@
      "flag": false
     },
     {
+     "title": "CIBC: US Core CPI Remains Sticky; It Will Prompt the Fed to Deliver Another 25bp Hike in Their January Meeting",
+     "source": "eFXdata",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RNEtVVlRhR21ZVm1vT0IwaWJhMXBLRDZGQTh2LVFJMXlVckdtU19aNWRpRnpUOFhVa0Fid2VQM25UaU11R29GNnRfZnRCS1hxYVRMbGQtaGVXbUdFTm1qcVJwanRNRW8tREQtckZnc1dOWDYyTGdzX1RB?oc=5",
+     "when": "2026-12-10 18:00",
+     "ts": 1796925601.0,
+     "flag": false
+    },
+    {
      "title": "Kickstart Rush, CIBC Caribbean continue longstanding partnership",
      "source": "Barbados Today",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa082OVZ1dkpqazZBaVNDNGZCZjdBZ1R4TEJXZTd5Z0hVMXExNjV6VVNlMDVJNVFJQlN2d2EyTDFsYVA1dDRxcmhQNjczMmVzck9qTjV3VlluZHQ2Q09FZVRVeWxLaTVuT182b3Y0TDZLVmtjTFVrSXc5cV9yNTJuN0lvY2lSRXBUSUV6VzVrbjllOHNNQ3k3dGNzQVY3bVdCSEE?oc=5",
@@ -767,14 +766,6 @@
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUS1OZnQwM2JzLWdkcDcxdHlSZVpnR2NaQUJaVTExUmZ4VmwtUENtVWcxVDNxVTJmbm9NbGt1S09BSXdaNWE3bHM1U2M5UEdyWHJ3VnQ2NEg1VzI5aTNicUY0ajQ5em1KbkNfQ2I1R1VBeWlCZVhoREpHaDRLbFg2RnJJdVpSWGZRalFwa3BDeDIyOGVIb1o4d1p5YUNRTFFFNjFwdF9jQQ?oc=5",
      "when": "2026-12-10 14:49",
      "ts": 1796914187.0,
-     "flag": false
-    },
-    {
-     "title": "CIBC Innovation Banking Provides Growth Capital Financing to CurbWaste",
-     "source": "citybiz",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdjR3ZGdpQUJ3TWtDM3NoUjdPdXBtNXpPd0xxc3ZUbEVvZnZKQXJlZklqNndBaFBlZDB0R2RmczVpc0ZmcG1CR0tDZjRZbEhfVElKNnh0SWRncDZ4RjNBdnU2WGE5RnRjYnBGYUt6Z3MyN3VfTVRtVkxUak5xaTdYb0tjbTc3aXR2NTI4N3l4SWZ5em5nU0FnYzZFUG1PenRINUE4V19pUlJ2MnBLNUE?oc=5",
-     "when": "2026-12-10 13:23",
-     "ts": 1796909015.0,
      "flag": false
     }
    ]
@@ -978,6 +969,14 @@
    "deep": null,
    "news": [
     {
+     "title": "ICICI Bank Allots Shares Under Incentive Scheme",
+     "source": "marketscreener.com",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN0ZoRWtZakRnMTFKUU1ScEFtVWZlaDd0dnE4RVBVLWlzRzBnR180R014U3RjbDZvVmRWcTNjcWFLLU5hTFNjOC1WU2I3UFFUMUpkUzFYYUtwUnFYN1h5c3U2eWNxVkk4NXFuY2ZyS0w4WDhPVWQweHRySDJuTU1oWHdWQm0wcldzSmZSaEZMM3pfdkN1WXlvWnJXamhDRlczVHc?oc=5",
+     "when": "2026-12-11 07:18",
+     "ts": 1796973504.0,
+     "flag": false
+    },
+    {
      "title": "HDFC Bank, ICICI Bank face heavy MF trimming; Vodafone Idea leads share reduction",
      "source": "TradingView",
      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMEs5X0pEMTRSSlRhNWp1U212MzhhMUZseFRVT2JBVnFjLUNscVNNLURoMWt4am00TEhPSS01RmlveXVrR3dRb0hHTngtYmlNX05kR0I1X1pDTEZEWHdfc1RjUHhhMk5RWnE2Qk8tbU43Vnp3WGdubkJMYjFJUENxQUctSnMxUEVQMi03VXlPMnN6S0lhbHF2OE5aX1RkMTlZZVZKMUNiNEVLY01Da1JqTGNkRGxXMWg4MTJaRTN0amRSbnhYOFVKWlhzaEQybGNrTmFnaU9iczBGUQ?oc=5",
@@ -1007,14 +1006,6 @@
      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNS2hTa3dQMUp1ZnA0YUZEYVNCaU8wQlFMTjhPQ2I2emlTWTc3VGNyWERDVERrbjRrX21tLXR0RDA0UjQ2ZGdMczdvQ3pTeVp6bWxTRE1ZS0dsMUtSWjg5dnRNYUdBSnE4WW9XZF9lY2dXZkZzVlZjOF83aUI3T3lOSjdSS1U1cGFndVBfMEo4Z3JiS1BReEMxVUlJVnJWOUUzTUtHRHRrMEVZOVdoZnYwUnhuWk9uSWxHN0xXQWNWMWhTeHNaZ0JoR1RHYVNiLTZMeGgzMDlKT0RsQQ?oc=5",
      "when": "2026-12-11 04:02",
      "ts": 1796961749.0,
-     "flag": false
-    },
-    {
-     "title": "ICICI, Canara Bank, Federal Bank and others hike FD interest rates following RBI's policy move",
-     "source": "IBTimes India",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaHV5SGVsTEdJTFgyZFNSbTRwM0dWU2tXaTJkdjZreThBaml0X3dIdEh4MmNQNmJUNUxZTlFkS3dRamxtZ3Nyc3JWMFBRWWtMd1F1V2FzZlF5TkEwYUh0N3FBNk51emhPRkxjZVk0ZUlmSEFOa2l5dzE5b2M2MTM0OHZnOWFITHhIYVoteWZ4OFBvN1N2eHJTaHFac0NXWUg4U21RYXBpbHpUbUZoWjk2OTlCMGVyT3lSZXJ1Sg?oc=5",
-     "when": "2026-12-11 03:34",
-     "ts": 1796960058.0,
      "flag": false
     }
    ]
@@ -1199,14 +1190,6 @@
      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAyc0VFMEI1dDNKbTZvYUlDbXlWRzY3RHFDSS1kRnY0SXJ4X3NuUkU2OWFwUnJDTFNNT3hGN3MydDVnMnNiOXVLX21Dek84RGJSS2JxMjQ5TTVmMEdLTW5JVnVGMXJhSTE0R1g4RTlzUmJScGF0UkFtMA?oc=5",
      "when": "2026-12-10 17:21",
      "ts": 1796923283.0,
-     "flag": false
-    },
-    {
-     "title": "How to Play Estee Lauder Stock After a 32.3% Gain in 6 Months?",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQmVOYjI1SEhBY0V3RzBSLUtXQ3VOTEJ3Wk9GNXJtZkRlWnMwQXdvZFhRRExORUVVeDlIUXJPZDByM0l0dldwVTRqRWpfU1lCeUFrMzFacmxyckUyNHczbDV0eGlCd1FaN3N0bGV2N2gxSEZ4X2htdlJ4aVpwb1p4YWNCeFN0a0xjUFAwSFdlZ0JHWV9wcGtNU21lT09reXduUjd5MXh2ektfX1pmNU9LZUhJZndaLU0?oc=5",
-     "when": "2026-12-10 15:08",
-     "ts": 1796915280.0,
      "flag": false
     },
     {
