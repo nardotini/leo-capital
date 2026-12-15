@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-15 11:43 UTC",
- "usdcad": 1.4431,
+ "updated": "2026-12-15 12:00 UTC",
+ "usdcad": 1.4437,
  "portfolio": {
   "start": "2026-11-12",
   "start_cash": 10000.0,
-  "value": 9957.73,
+  "value": 9957.91,
   "pct": -0.0042,
   "bench": 9428.14,
   "bench_pct": -0.0572,
@@ -23,8 +23,8 @@
    {
     "tk": "ITUB",
     "cost": 500,
-    "value": 442.08,
-    "pct": -0.1158,
+    "value": 442.25,
+    "pct": -0.1155,
     "px": 6.59,
     "buy_px": 7.32,
     "cur": "USD",
@@ -373,17 +373,17 @@
      "flag": false
     },
     {
-     "title": "Why grocery-anchored retail and manufactured homes shape the monthly payout at Firm Capital Property Trust (TSX:FCD.UN)",
+     "title": "What does Acadian Timber Corp. (TSX:ADN) pay shareholders from its New Brunswick and Maine timberlands?",
      "source": "kalkine.ca",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTkZ3MEV0MGpEZVEzaGxoN01Vemc0dW1FWTRDM0x3ell2eW9fWXBKeURYNzV1UWtJRFdNd1Jvak9VSmRBYmxja0tNLXN5NVJqZlkzVTVVOUViSEZNSUg3UUp4X0U3V3JhaHc1Y2F4bU80MXBwcThvREZUQm5BUnB0akY3ZzRLdzdjR1dMMTFEeERBS0pnclZ0Qk9tU2JWWDB6bjZoTTFrT1FaeVhINmhlX0dPQ09xZmlJLWNGY2R6VC1ULVBNRWRsb0doUk5ZVDhFanRRdkN0UndTd1NjckU0VUQ4OG9MSk0xUDdv?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPd0FSaWszR1Z4T2VkZlgyZUI2SEVZd2VuX18tNERfQXR4b0JrN1k2bmdmY0ZxbmUzcy1xUW1kZ2VGTmNjQWhrZ0lwV1dxSHZ2TkJCbjdDVlU4OUtJcXhBeEpIaTlvWnVhNURQYUFSeEtiUVp3THVPNXNKbG1Ed2p3LWJJM0pydkk0RXp0T2Y0dGV5MVlZdk8xTldSYlFpU2JENEpuSzN2VXZCNG1XOUhhbVVfUzdKZTZlUzJQbzY2cnhubW5fNG41UWJ2WlBKOEVGUDR2eA?oc=5",
      "when": "2026-12-15 09:24",
      "ts": 1797326640.0,
      "flag": false
     },
     {
-     "title": "What does Acadian Timber Corp. (TSX:ADN) pay shareholders from its New Brunswick and Maine timberlands?",
+     "title": "Why grocery-anchored retail and manufactured homes shape the monthly payout at Firm Capital Property Trust (TSX:FCD.UN)",
      "source": "kalkine.ca",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPd0FSaWszR1Z4T2VkZlgyZUI2SEVZd2VuX18tNERfQXR4b0JrN1k2bmdmY0ZxbmUzcy1xUW1kZ2VGTmNjQWhrZ0lwV1dxSHZ2TkJCbjdDVlU4OUtJcXhBeEpIaTlvWnVhNURQYUFSeEtiUVp3THVPNXNKbG1Ed2p3LWJJM0pydkk0RXp0T2Y0dGV5MVlZdk8xTldSYlFpU2JENEpuSzN2VXZCNG1XOUhhbVVfUzdKZTZlUzJQbzY2cnhubW5fNG41UWJ2WlBKOEVGUDR2eA?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTkZ3MEV0MGpEZVEzaGxoN01Vemc0dW1FWTRDM0x3ell2eW9fWXBKeURYNzV1UWtJRFdNd1Jvak9VSmRBYmxja0tNLXN5NVJqZlkzVTVVOUViSEZNSUg3UUp4X0U3V3JhaHc1Y2F4bU80MXBwcThvREZUQm5BUnB0akY3ZzRLdzdjR1dMMTFEeERBS0pnclZ0Qk9tU2JWWDB6bjZoTTFrT1FaeVhINmhlX0dPQ09xZmlJLWNGY2R6VC1ULVBNRWRsb0doUk5ZVDhFanRRdkN0UndTd1NjckU0VUQ4OG9MSk0xUDdv?oc=5",
      "when": "2026-12-15 09:24",
      "ts": 1797326640.0,
      "flag": false
@@ -482,6 +482,14 @@
    "deep": null,
    "news": [
     {
+     "title": "CNQ stock: Advantage sets debenture steps for planned takeover close",
+     "source": "AD HOC NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbWZKU0FYb19pVnViYjFZRnJRU1lmc3VNSkhpOHl0RkV0Q1JUaXNnQ2RUQWhOZS1admR1dEtiXy1QWkhfY0lCb0xNYTY3Qk9FN0dqTGtMRC04UXRUUjA5Mm9xQktsRGM5T0pfYk81bExDb2Jaaks4TkRwNW9rUkpqQmRGMGRYa2ZHRm1XM3ZMUXBSSTNJQ3pXazMzV01hN0xIZEVPeVpYeDNZUTZXQW8zcHZsQUtVWTEwRG5xMUlzVFVTMHdVZFhSVGZR?oc=5",
+     "when": "2026-12-15 11:54",
+     "ts": 1797335658.0,
+     "flag": true
+    },
+    {
      "title": "Canadian Natural Resources Ltd's Dividend Analysis",
      "source": "GuruFocus",
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWVJek5iUjJIVnplS0M5dFRCelU5YXVwR3lqcExncE4tRFk5dG5UVHNqUGN6X3p5QkVBREZocnZZOHVmTjF5aW1iN0lZVnlBUVYwVGFLZUFFZjhYaWFVUV9pS2ozYVFUSVdQSXRIYUduTkUyUHdZSTJja1gyN0RNSzR0RkJhb0NvTkJfMk45WGdQZw?oc=5",
@@ -512,14 +520,6 @@
      "when": "2026-12-15 00:37",
      "ts": 1797295020.0,
      "flag": false
-    },
-    {
-     "title": "Canada\u2019s Oilsands Poised for Mega Merger After Busy 2025",
-     "source": "EnergyNow",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNzBKZ0lxUjU5ODh4a0RHTHR6LUljcnhZZzFKZlAyT2t3U1NjRmRZTmZNdENZd1psbmtlNUFVdkdnTFZEcUdENGVEeTh4SWI5RHJ5eC0wV2Y3ZWlUSUVlVGdxb0x0Z01raFpRbmM3bUdQUHhVVnE5MjgtYTZIamJZWmJPLU4zTEhDY2dvTHFB?oc=5",
-     "when": "2026-12-14 23:26",
-     "ts": 1797290809.0,
-     "flag": true
     }
    ]
   },
@@ -586,6 +586,14 @@
    "deep": null,
    "news": [
     {
+     "title": "GSK plc : RBC reiterates its Neutral rating",
+     "source": "www.marketscreener.com",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNODUwSmpIYzJkWEVLUENHTjhTMklPXzRTVllyblRRTHc0b1JBYnp3SW1FWU5FNVp2eXRxUHRGb3lHVFExZDd2RncySzREdUFmaWxjWFdnaXVweGRQQ0xsWk9DelJQbU02MVJVX0R2V0F1WWQwS3FnRF9nb2NMUmRXd3BlTUNCTWZWbVQ4SVVzZWc3ZlVwSWFxTndR?oc=5",
+     "when": "2026-12-15 11:48",
+     "ts": 1797335293.0,
+     "flag": false
+    },
+    {
      "title": "GSK slips Monday, underperforms market",
      "source": "MarketWatch",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdllNM3dLSUJpTGVtRmxlZHpid2tMMVlLbTMzQ1pfemNLNjNwZktHNTd1UUlvelJ6R3ZoOElWeVAzSks4alJwcEREVE5RclpmUThjZjc1YkZ5cGNxdTJxT0FBdHJtbDhHY1d3RlhlR19SLXM5M3g4R3Q1ZXFWVEtyUE43LXQxaEw0VUlmcDNLV1piUEFXdXpCYXdiQzREUQ?oc=5",
@@ -616,14 +624,6 @@
      "when": "2026-12-14 14:00",
      "ts": 1797256800.0,
      "flag": false
-    },
-    {
-     "title": "Weekly Recap: Research alliance and Roy Jakobs committee appointment",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRE1vdzFxT2Q2d2tyeWVYTzhYVlAyT0dxSldDaTc2dlRidGNGaDZ2RTZJWEtJTEZLS2NIVWFfUm5Yc0Ixc0JYN05na3o1NDlGaXR4bDZONnpKX1RaRm9HRDVTc3BZUEZ4TlJDQWRzdjZzTE5DVVQtV0VpdFlXb1VfZmtnbUxhMFRfOGFhZ1d4NkhTd2lEQkQyc251NGwwa1k1b0ctTXhZWEs2WExHLTAtSl9TV0dUUkhpbzRHcTZfYktGY3l2a3A1aw?oc=5",
-     "when": "2026-12-14 05:00",
-     "ts": 1797224400.0,
-     "flag": false
     }
    ]
   },
@@ -640,7 +640,16 @@
    "story": "Leader with scale + recycling cost edge; construction weak, 23x earnings now.",
    "src": "https://finance.yahoo.com/markets/stocks/articles/advanced-drainage-systems-announces-second-114000589.html",
    "deep": null,
-   "news": []
+   "news": [
+    {
+     "title": "Advanced Drainage Systems, Inc. (WMS) Stock Forecasts",
+     "source": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaGZHaEI0b0dRamRwZ2xrM25LazdYWFZnNXZOY2FvcFhyMDJOd3dENzl2RXZWMkZCZXBRa2pfY2Q4MjNxeFVHVUpFVHFjcGo1bUo0N1F4OEd0dVNYN0pSNjJUVmxFWldKWHNFQ1NhRVhCbnFhNjA4cmZINDIzWVNrUzhuZXBCUFB1YWhtZ0xnMHhEY1E?oc=5",
+     "when": "2026-12-15 02:09",
+     "ts": 1797300561.0,
+     "flag": false
+    }
+   ]
   },
   {
    "tk": "INTU",
@@ -713,6 +722,14 @@
    "deep": null,
    "news": [
     {
+     "title": "CIBC Canadian Banks Covered Call ETF (CCCB-T) Statistics",
+     "source": "The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaDJqVEVwY0JYRk11Zi16U01EY3NpU0xkWUpWeXRUYzRDRlRMeW1lQm05Y3JkRjhWRG1qYS1ST2JoTm81bS1JWmtIZTNOV0JBcmNtUDZWUklwbFU5TGVnTlNQYjNoTFpZM2o2N3BqNlVwTEp1Mk1Da0FlOXNZUDlRTQ?oc=5",
+     "when": "2026-12-15 10:50",
+     "ts": 1797331831.0,
+     "flag": false
+    },
+    {
      "title": "Can CIBC Fund Its Next Growth Chapter and Still Reward Income Seekers?",
      "source": "kalkine.ca",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbFM4ZjRsNkJmME5BY3NwQjZWS0VqaUVMNkxXZ3FQcVRnenJlZF9GQmJYU3VQZlhyVjgyTlNfWWxxaVJuZ0xVeW92T2JZeVV1YmhENkZwZGlwb3FBOF9VY1hXU3B1UUxPMTkwdmZoaTNwTmJIN0pHb3FtN0M4bjNQWk1JN3B3bzlTVVpxZ3VfWHdrUlBseGpfVXZMMlJRem9wT3JwbFNEOHV4bVo3NHc?oc=5",
@@ -726,14 +743,6 @@
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdVNyNngxdzU4akI4TUhrQ3A5d01ORjMwSGlqQWRhcGdaSE04UDNYSWhodHhPNjhfOThSOTA4ZlVuNEJfVzJWNmUzUjRCQVBKcFNxcHA0TzBCcFRKSklZaHF6RXJRUVNmQ0xKQVpQVm1oQTRoWVpPVnVwM2xKaWZkUw?oc=5",
      "when": "2026-12-14 22:36",
      "ts": 1797287788.0,
-     "flag": false
-    },
-    {
-     "title": "Jersey Boys Chicago tickets on sale at CIBC Theatre",
-     "source": "TicketNews",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcU5OV2VwaUdyYVBrbjlxOE9JTmNRbGpzbmZSak83LWI5d0Q4ajJtbjFGeHRyMllZdEdxQmdudXRyRm9zbVBkeUpjOFJhajBXVTZuNmFmMkNKMWdYZko3bVRUNmlPOXBxbS1pTjNBa0k4TE5zdWFOWUI1cDNnanNSQ25vblAzbGVPc3dZNlYyN24?oc=5",
-     "when": "2026-12-14 20:25",
-     "ts": 1797279939.0,
      "flag": false
     },
     {
@@ -935,7 +944,16 @@
    "story": "Recurring service revenue +11.5% (52% of sales, 90%+ margin), no debt; stock -20% after hardware miss.",
    "src": "https://sec.gov/Archives/edgar/data/69633/000110465926121107/nssc-ex99d1.htm",
    "deep": null,
-   "news": []
+   "news": [
+    {
+     "title": "NAPCO Security Technologies (NSSC)'s True Worth: A Complete Analysis of Its Market Value",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN1FLU2xxNGRoOFBzeWJkWThhRVdiX211OG1VNF82djBwRkRYYV9IRHdoQnNtNldheTMzSWI3ajZQSk9iekRpVnJvVGdFYmowY2xMZjgyTk1NaTB4a0RHeVV6WHRJMlJDUmh1U2hjbXkyVlVuZHJaNEVqUkxSRnZvMDB0MzZyT2Z4TndVS1NzTnVncXh1QmYwNjBmbTBRYlBRT2dFME1HTE1YSVpHdzJFaTV2QWNvSVJnRE92TDl4eno?oc=5",
+     "when": "2026-12-15 00:25",
+     "ts": 1797294332.0,
+     "flag": false
+    }
+   ]
   },
   {
    "tk": "IBN",
@@ -952,19 +970,19 @@
    "deep": null,
    "news": [
     {
+     "title": "Patna Women\u2019s College Hosts ICICI Bank Campus Placement Drive",
+     "source": "Patna Press",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWtfVGpaOV9nQWI4cmVWUlI1cExYaG5zTEpUTUh4R0xOSjl6b1JYODF0ajE5Yi1OamF6Mm81VXhUbGVldkJaWXRlV0JhOFBnSHZPbjY3Zkd5U3lTXzRGZ2dpekdqYUpCSDB1a2txdnFWd3BhajQ2bGlyUkg4ZFR3OW9nbi1TaU5GOG91cA?oc=5",
+     "when": "2026-12-15 11:52",
+     "ts": 1797335548.0,
+     "flag": false
+    },
+    {
      "title": "Top Traded by Value Today 15-Dec-2026: Swiggy Rises 5.71%",
      "source": "Multibagg AI",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVExaWkluelV3MHJkWnFJdmhxRFRvREFyU01OWkpBOE9GVzRZamFpOWF0WUtSOHY2UFJXMVBpWm9FOWR4Z0ZyX214NnBFTjlpQnN1NmQxeExGMVVPVlJWVEpjMmpKU21LNGRscmNnWjNUSXcwV1B5QnpNbmhDckpCNVRYVVMyLVp0LUJCVDNqYw?oc=5",
      "when": "2026-12-15 11:02",
      "ts": 1797332554.0,
-     "flag": false
-    },
-    {
-     "title": "News by CNBC TV18 on TradingView, 2026-12-15 \u2014 cnbctv:5e2394c18094b:0",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0T2h3bGZrQmRUNC0tREJqUFlTZmkyaG05Y01RdnJHQ3BkUzlBMnpIdC1MNldNWmdBc2hVLWhnVHhMdnhiaXFIUmt4SlRFR2JIMlZCY3NGejhjY2VJZlJmMEJ2UzZ6NTQ?oc=5",
-     "when": "2026-12-15 10:19",
-     "ts": 1797329940.0,
      "flag": false
     },
     {
@@ -1182,7 +1200,24 @@
    "story": "Durable high-margin model; sales flat now; 25x earnings.",
    "src": "https://www.sec.gov/Archives/edgar/data/822663/000175392626002063/ex991_1.htm",
    "deep": null,
-   "news": []
+   "news": [
+    {
+     "title": "Interparfums Inc's Dividend Analysis",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hSFNpNzlUMEF2MXpka0t5c21aYkpDRENaNW9aRlRKdlZYOHl1MFFSZk1JU0FuWTRuV2s2NzZ2UjVmbGlrUFVYTHR2U3B2UXZBWWdTU0kxZFpjN3ZqblNDdHpVcmRjRkN3X3hYbW9nOU4wLWZWcnZmTldvSy1KTkU?oc=5",
+     "when": "2026-12-15 10:19",
+     "ts": 1797329955.0,
+     "flag": false
+    },
+    {
+     "title": "Shelf check: $137 for a flat $430 million",
+     "source": "Quantisnow",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRlJpZXRLZERCcXRtUnR3ZlJnOGtlS2VyQXBZSnUyZXRCU3o4SUJSWlQ0blZjQlUxR1NpSVVvOTFLeHlxRnNBZXJGNF9weHZ2TElEUlpZMDFsYjh1U0JGVEdHTjdzX0pFaTNod1NIbVNPX0c1UExOZUgwN0VMQ2h1UkFxQnpqcW90WndyeGozTEx3aHZhSFZHdlIwQ2JBS1FyWGU0NXNn?oc=5",
+     "when": "2026-12-14 03:28",
+     "ts": 1797218883.0,
+     "flag": false
+    }
+   ]
   },
   {
    "tk": "LMAT",
@@ -1333,7 +1368,48 @@
    "story": "Local quarry monopolies; big Lhoist deal added debt + new shares; P/E ~39.",
    "src": "https://ir.martinmarietta.com/news-releases/news-release-details/martin-marietta-reports-record-third-quarter-2026-results-and",
    "deep": null,
-   "news": []
+   "news": [
+    {
+     "title": "Henry Nicoll Hoppner Obituary (2026) - Montrose, CO - Crippin Funeral Home & Grand View Cemetery - Montrose",
+     "source": "Legacy | Obituary",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPa1VkX09GUk4xRk45OXJoY0g5ME5NbTVNdEFpaDBmWWNfbW9rMG9jVUYwdUFHdVZtRF9MZjNwNndMaEtEQzE3UEJXMVdCSUhhRTVFcUU1ZzhnYUJvdHI5by1ieHBvT3YtYW9xcVYtaGN0SjRUbTJjQVdWYUpKeW1yaTNB?oc=5",
+     "when": "2026-12-15 05:23",
+     "ts": 1797312206.0,
+     "flag": false
+    },
+    {
+     "title": "Newmont Corporation Stock (NEM) Moved Down by 3.65% on Dec 14: What Investors Need To Know",
+     "source": "TradingKey",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdVF1N0tmZmRSLTVOWHZoNjVKcEF5cFhxc195N05od3cxV2U3OFhKZm9mZzNfdlJ5UlJIY0RBYXY5UWpUTDNqeVNLaFFoOUprZjdvYWJpVXJ1RGZtM1drY1FyNmtwcUZDaS0tZVB3V2RFNG50NDZMeW9qS0dUSU5MVWhqdWJ4TWFCTFE?oc=5",
+     "when": "2026-12-14 20:15",
+     "ts": 1797279323.0,
+     "flag": false
+    },
+    {
+     "title": "Southern Copper Corp Stock (SCCO) Moved Down by 4.32% on Dec 14: Key Drivers Unveiled",
+     "source": "TradingKey",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQXzlnVXRHZHRlT0k3YXNDekxMbUNHSzhlRmk0TmtobXVBNElZZTJPZ1B2TTJBOHNXeUszbE9uUVlYTEZ6ZUY5QmNEYVNDWHZwM1p2d3JKRFZpX0FqTzd2S0M1ckRudTh5MDFKVEJtbEx3aC1xMjFOOG1raVFHLUFYaUlTVFBJeUZYNFFV?oc=5",
+     "when": "2026-12-14 20:15",
+     "ts": 1797279322.0,
+     "flag": false
+    },
+    {
+     "title": "BHP Group Ltd Stock (BHP) Moved Down by 3.68% on Dec 14: What Investors Need To Know",
+     "source": "TradingKey",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ1VNSlpBTGVHMVo1bVpoXzJlbjhlTWxrTkoyY2hCQXF3Y2RNTGppTjZkXzFGYnBSOWo2ZFJhRmJrSW5aeE05ZHVDZGxkVmhEa3pIQzdFTVh6RFFGV0R0NjZzak5sSFh2RDh6Z0VEXzBXampzWFh2ZjVVdmJxZlU1SHN1Y1NEME1mZUE?oc=5",
+     "when": "2026-12-14 17:15",
+     "ts": 1797268527.0,
+     "flag": false
+    },
+    {
+     "title": "Rio Tinto PLC Stock (RIO) Moved Down by 3.31% on Dec 14: What Investors Need To Know",
+     "source": "TradingKey",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdVQ1SVR5dmFPdTAzQl83VW9OU1pSbC1yVjJUZWZSQ0F2VjNPZ3JwcmdKQUpBd1BISi12aWdpOWVvMjdJeEFJa25CSkl2eFhaMEhSbEtwV2JRU0pGcUUxOFpQSS1uR0dpODFZcmU0enlTUm9rUGxMSVVFN3c0T0Y1bG1heUJaSEhIV0E?oc=5",
+     "when": "2026-12-14 16:15",
+     "ts": 1797264927.0,
+     "flag": false
+    }
+   ]
   }
  ],
  "crash": {
