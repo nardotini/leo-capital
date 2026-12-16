@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16 07:12 UTC",
- "usdcad": 1.4442,
+ "updated": "2026-12-16 07:23 UTC",
+ "usdcad": 1.4441,
  "portfolio": {
   "start": "2026-11-12",
   "start_cash": 10000.0,
-  "value": 9948.96,
+  "value": 9948.93,
   "pct": -0.0051,
   "bench": 9329.54,
   "bench_pct": -0.067,
@@ -23,8 +23,8 @@
    {
     "tk": "ITUB",
     "cost": 500,
-    "value": 434.36,
-    "pct": -0.1313,
+    "value": 434.32,
+    "pct": -0.1314,
     "px": 6.47,
     "buy_px": 7.32,
     "cur": "USD",
@@ -722,6 +722,14 @@
    "deep": null,
    "news": [
     {
+     "title": "Intuit stock: Chime partnership expands TurboTax reach; EUR 255.00, down 0.33%",
+     "source": "AD HOC NEWS",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMkp5Y0ZDRkhmN0pQbU15Q2pWdGpqY3Q3N2F4UkZETlpFdmF5VEh4a2FGNXBEQkxPaURZWm9lYjlycVRmbDVMYzlBczROaElibG5WNXJSQ2NPTTJ6MWRsbm9GRXVoVno1SE8ycnZOVTU4U3NiLVZzOWtHa0tmTFZQWnZHQ1pXQ0Nvb3FyRFVkaUFydnhnZ3loWndZTVRpVTdRRXZBQzZ4QllGc1NfSnlrZGRfWjVZY3FTd01yMFpsUW9sbXpJcWswRkpLR0VlR25lMmRMNThvRQ?oc=5",
+     "when": "2026-12-16 07:03",
+     "ts": 1797404582.0,
+     "flag": false
+    },
+    {
      "title": "The Avengers Assemble for the 'Avengers: Doomsday' World Premiere on Disney+",
      "source": "Marvel.com",
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbjBjRlhQenBlVldDN3RmMVNkRW5xOHJsSy1uZGhIUGJ6YnE5S2lSRHBUUWtTci1qRTRFV3lfMWpkaGFTeXd3b3E3V1pQNExSTHg4c3NNS181Q2hlTkM5MmNsNWl2eTFHaFJmZTZqeWd1TkwyLU10X1hMVzJwelBhZTdn?oc=5",
@@ -751,14 +759,6 @@
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMUtDUGFPN01Ba3ZROG9vZU1HNS1ZbjlGR0xCRV83Rk5tNGd6eThfXzJFU2g3TkZUR0JDMlc1T2tOS053SlVLelo3LV85RzBJTUNNd29VQ1U1QXNyR0pISGx6cFUzQ3NGVjR5ZE9jcHZzcUczZW1DdzdRT2lneFZEUnRua3piRHV6dUJydVFRX3NDYmlodDFvRkJxaw?oc=5",
      "when": "2026-12-15 18:56",
      "ts": 1797360981.0,
-     "flag": false
-    },
-    {
-     "title": "\u2018Avengers: Doomsday\u2019 movie premiere in L.A.",
-     "source": "East Bay Times",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRWdIck9DdENOMHZVanZxMlZvN0tURVVQRGRtT09Ndmhfa3VTUDhFX2ZZamgzbE5ucElqY1RRdGNkWmg4aFVvejJtY25aTU1BWFdoVTdKX2NhRko3VEw4Z09SVlB6N3RTMEFvdERYMkRCd182c1BPWGxjc2FMWGJwaWNxeUlncG_SAYwBQVVfeXFMTnA5U1JMVHcwOGpoUHlyTkhuSGFyWjBjUndSdjIxWExDbTI3dXhMRm5yWGVYRy10eUxxOEI3Q05XRFJYeWJ2M1VBYUs0blczdEJHSzhYX3RvRlZGWjhvRVRNRVNFeWJVYmhQWE5lMUMwVVQ3eXVmcFJYY1hPNHhaMUJCOGxNbDFqRHNPNjA?oc=5",
-     "when": "2026-12-15 18:40",
-     "ts": 1797360030.0,
      "flag": false
     }
    ]
@@ -834,11 +834,11 @@
    "deep": null,
    "news": [
     {
-     "title": "Canadian Imperial Bank of Commerce (TSX:CM) Operates Banking Services Across Canada",
-     "source": "Kalkine Media",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObjJoSXlEQTJLeDI3SzM4NlVZNmR0WTVMYzdGSl82ZzFNNEprVFNrWjFTXzdpNnp5SXpTd29heXN5eDF1SzNIeElabG1xelFScGJIb29veFpPakVBNXVmZmtMQ1JDMzJWZmM3WjZqTF83TVR5R1c0Y3BTRzRwenJkdzRxenRvc1Ayejd4dF93akJobVJFZ3pGOV9mT0pESVhjV0tIYUQ0VXhDTjNiNGlMNi1TX3FwT1pfTHB5ZHl3NmhmR1k?oc=5",
-     "when": "2026-12-15 22:17",
-     "ts": 1797373020.0,
+     "title": "AVANTIS CIBC WORLD EQUITY ETF (CAGX.NE) risk",
+     "source": "Yahoo Finance UK",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yY010RnhiSHkxRHVfSlhPQ0g3WV8xOXF1UU1xXy1vZWw2ZmlOV2tqdWY4X3ZZeUJnYVRYeXVwVG5DNGRpZkY1X080QXlmX0VmdkpZaXRESmZCcjRQ?oc=5",
+     "when": "2026-12-16 00:44",
+     "ts": 1797381881.0,
      "flag": false
     },
     {
@@ -850,27 +850,27 @@
      "flag": false
     },
     {
-     "title": "AVANTIS CIBC WORLD EQUITY ETF (CAGX.NE) Company Profile & Facts - Yahoo Finance",
+     "title": "AVANTIS CIBC WORLD EQUITY ETF (CAGX.NE) Options Chain - Yahoo Finance",
      "source": "Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tT3hIUWhnWHVjU1lBM2NqZmp6cFNTQ0hzc1RkMmZVU0dDT1dIdjBZdjhTVWxSSTd3ZUkyUmczV2YxdG1rTkdsd29fMTZ1S0x0M2szbFR2eWZyVEhkYV90RQ?oc=5",
-     "when": "2026-12-15 16:49",
-     "ts": 1797353361.0,
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FSHhoa2Q1UnZqZE5lcm9RVUlIbGE2bDEtYmE5M0FlVTNnUnRfUVh3bFc3YmZfeGRfMVI5Q3JzcFMwOXVYVnVHWXMtaGRwb01PekxtMUVJTGQ3aDRsYU1jQg?oc=5",
+     "when": "2026-12-15 16:51",
+     "ts": 1797353460.0,
      "flag": false
     },
     {
-     "title": "CIBC in Focus as Mortgage Credit and Capital Markets Set the Earnings Direction (TSX:CM)",
-     "source": "kalkine.ca",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRGlDWGtCOVljM2E5OHd4S2tCTnd5eFZXcXAtNlJiRmh4T0NfQm9ZZTVKUlhWN0s0b2ZKYlZtZkcwdDBEZHQ3ai1pejFDOEx0cDdpZVNHTWQzaFpkU0hRRjhLX05IZnpJVmZGNGJ2aWowSk03R29aTF9Bd1N6SG00cXd6a3ZISzFtOWJyXzc0YjgzVm1zaENsZTBUelY4ckk4UXZnNmlJazFpRzAwWVdvNWpNUnFacTI4RGxj?oc=5",
-     "when": "2026-12-15 16:43",
-     "ts": 1797352980.0,
+     "title": "AVANTIS CIBC WORLD EQUITY ETF (CAGX.NE) Performance History",
+     "source": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zZ0pRMVZRa2dSTHVhaU9VLUVrM2lJNVYwYnJkcVN1czROdUpxcmU5RXY1ZkJ3bE51NkczWHIzeTBNX0xjN0FKNGdsak9xQXFRRWVzREFpODRUdGRYQTJuNFkxNGdIQQ?oc=5",
+     "when": "2026-12-15 16:48",
+     "ts": 1797353308.0,
      "flag": false
     },
     {
      "title": "AVANTIS CIBC WORLD EQUITY ETF (CAGX.NE)",
      "source": "Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yWWs1dHk0cnhORFcxZkdrNGZ4ajd3ZDlvSXFVdVo0bUxSWl9TYmxRUUFRYzNQaUtpdHhVQmxFRnA2bTJKU3V1QzdBTlZSVFlBUmRPY3ZJdlItNkY2?oc=5",
-     "when": "2026-12-15 16:39",
-     "ts": 1797352783.0,
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Udm56R05RYzhvYVEyT3BKcVNuR0tySmIzbVUxVUNEdXVJbGpUV1BSQUZDYUFFZUhXUVNUenJxS3R4bWw2amdMVk90TEZJRGlQd2F5MmFBU2xSOXBIb0wtcWR3?oc=5",
+     "when": "2026-12-15 16:48",
+     "ts": 1797353305.0,
      "flag": false
     }
    ]
@@ -1010,6 +1010,14 @@
      "flag": false
     },
     {
+     "title": "Mistras Group, Inc. (MG) options chain",
+     "source": "Yahoo Finance Australia",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOWE3S3BuSGhfZXlqSTI2OGN1YzZrX1d0aEhwdkF5bk8zTEpiVFBYelNkOTBlMldzQUlDc3ZpYWxaOVBMVDlRVEhpLU84TnFKeV83YXlJLTZqZjRoWUdrRmczX2gtclc5LTBvR1RhbHJ5ZFR3aFAzLU5rTkE0TW5Ca3FXSThEcXFkYXVWV3ZzZw?oc=5",
+     "when": "2026-12-15 13:27",
+     "ts": 1797341242.0,
+     "flag": false
+    },
+    {
      "title": "NAPCO Security Technologies (NSSC)'s True Worth: A Complete Analysis of Its Market Value",
      "source": "GuruFocus",
      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN1FLU2xxNGRoOFBzeWJkWThhRVdiX211OG1VNF82djBwRkRYYV9IRHdoQnNtNldheTMzSWI3ajZQSk9iekRpVnJvVGdFYmowY2xMZjgyTk1NaTB4a0RHeVV6WHRJMlJDUmh1U2hjbXkyVlVuZHJaNEVqUkxSRnZvMDB0MzZyT2Z4TndVS1NzTnVncXh1QmYwNjBmbTBRYlBRT2dFME1HTE1YSVpHdzJFaTV2QWNvSVJnRE92TDl4eno?oc=5",
@@ -1033,6 +1041,14 @@
    "src": "https://www.mid-day.com/business/business-news/article/icici-bank-q2fy27-net-profit-soars-20-per-cent-to-rs-1484303-crore-23655612",
    "deep": null,
    "news": [
+    {
+     "title": "HDFC Bank to Paytm: Bernstein sees 16% to 43% upside potential in 5 financial stocks",
+     "source": "The Financial Express",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORVdna2dLaDlZdUNJM0hpMnpuMkxrcE5RZ3lUM3Zpc25vVG1Nelp5LWM0ZnV2SHZVeGtnR0oxSGVqVnlkcVpYMHVBSGtNS1V0T0RVOUdFeUlpTS1KaDRDSWF1TEd5czYxZWs1ZGxLekNBamVRSTMwNDNXY2czenFfX1FsN3JZSGViUjlHUXM2MjBXN1NPNmVnVzlneTVzSEZqSWJrbW5SUFkyVVJBeXZYNkEtNFQ2TzRTVDlpUW5fZU52WkJxeHRlRzNB0gHQAUFVX3lxTE1YRjJhemlfcTlQdVFPa0tKUjdVTlFZd01CQlh4aWtKdWVrZGhDbno4WTNIUjJFMy1NckprTmMzNHNzYTltSllLLUNaMU5Bb2JtUzY5MWZjUjlPLTdFTVQtUXBWZkVtOC1ndHJReHNmM2FLbWVqTEsxNDh0cGw5NjI1ZTJKbThKNi0temxuR3dUSlRFQXFKYWUzMy1xcUlsM19CUzVYTzlpRmgyZDFKX01xamhkTXlBZXA2clJuem1nY2FEZmxqb0tZVHZ5Mkh4UVg?oc=5",
+     "when": "2026-12-16 07:08",
+     "ts": 1797404887.0,
+     "flag": false
+    },
     {
      "title": "Is Your ICICI Bank Card Affected? Free Insurance And INOX Benefits End On These Cards",
      "source": "ABP Live English",
@@ -1063,14 +1079,6 @@
      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNM1phcTI2MlFEcFNPUXYwQ1RseEkwaTlQRm0zd0FOOWVGQkpZOW1jRnhTQWlETEV3ZDdFODZuZVgtTGRGY2lUOUJFaUh0WlZPUEhyN2hJZmlUMUUxRzZfSC1sZXFyNXh6cmxFYlJTWVQ3azNXazhLU1RWeVdfTkh4cUJFS0Y3RFI0aWd0Y05QenU5Mi0yMUtMTVZZS1lyRWNoUVFQY0xFck9IMzJLMlZqMHc0ZXl3NGVlZGltUTFJWmlPYjBmcy1NWmNCQVVGak3SAc8BQVVfeXFMTTNaYXEyNjJRRHBTT1F2MENUbHhJMGk5UEZtM3dBTjllRkJKWTltY0Z4U0FpRExFd2Q3RTg2bmVYLUxkRmNpVDlCRWlIdFpWT1BIcjdoSWZpVDFFMUc2X0gtbGVxcjV4enJsRWJSU1lUN2szV2s4S1NUVnlXX05IeHFCRUtGN0RSNGlndGNOUHp1OTItMjFLTE1WWUtZckVjaFFRUGNMRXJPSDMySzJWajB3NGV5dzRlZWRpbVExSVppT2IwZnMtTVpjQkFVRmpN?oc=5",
      "when": "2026-12-16 04:00",
      "ts": 1797393640.0,
-     "flag": false
-    },
-    {
-     "title": "India's current account deficit seen at 1.7% of GDP in FY27, may ease as oil prices fall: Reports",
-     "source": "Dailyhunt",
-     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNaG5tM3Q2WV9SMlU0VFNNN0Rkb1RBYlNkVHBJVlpZQXJ6QkE5V0VCX2J1RXZ6TTFXcE5NX21rY19lZHp3YmVUSEp1Uk9pLXM5dUpOeTBSRE5pOUJxZHB3cEttRjNxOEZvRWY4RGpVbkNrWVk1RC1DTWd4MXhiVGhxMHNmVjhFRjdzMWZOaHBhWjdBclVwak83R09yQVFPeGpTU1FzUHp3ZzgxSmJBdC1Eb2RZR3R1VzY0THJKcVpJcFJVeUxVNF92c3dDbFRUNjBvY3UxRW9vcS13YmFEZjdmVkZnS2pVNl9peFVLa1ViSmZ1Z2g0WFJ6QjdTdUFNNjRSWUFDb1VUZWY1dw?oc=5",
-     "when": "2026-12-16 03:00",
-     "ts": 1797390046.0,
      "flag": false
     }
    ]
@@ -1202,11 +1210,11 @@
    "deep": null,
    "news": [
     {
-     "title": "Form 4 Valmont Industries Inc: James Christopher Colwell (President, Infrastructure) For: 11 December",
+     "title": "Form 4 Valmont Industries Inc: Jennifer Paisley (Chief People Officer) For: 11 December",
      "source": "Investing.com Canada",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOak9QX2tiVXA3aVNwME81UjliY1ZhRS1pcGVQal92VGZMT2dmLWlLbkxWTk41UUNhUWNLVm0zemlNczNDd08zV2dVYUpoMkxseUxLaHlOQXJIVHBhbUJXUlI2Y2pObmc5YnVRTFBoQk5GT1RlcnVCdDZzRVE5NUJNTzR2aDJIVWJac2E4UDdUbW50Nk1COE10STV1UjNhcUIyT0hzZmhUcm9UUWM2OFhYbFd4Q2gzSzE4ak5USHh2VkRRMTljQkVxVVRiVFYzYkFjV2dZNWVOajZlNlZFNmN3d1lrcVZRdTFWLVpXRGt3?oc=5",
-     "when": "2026-12-15 22:51",
-     "ts": 1797375105.0,
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaHYzV3Q4YVdKeVNXLXRjQ1NKZjEyNXpQQmtza1dYcGxPamwzMHl4bjQyNzVKaERKOGtuQjRiTGZWVWw5eUkzRm5yODIwYUI1U2tNWjRjUS12N0p0VDd4N1JMRktMb3pta3FpM2FvX09WTnNaVWh2MGVNRmtVWE5felNJZXBxUTRfQU9XY1ZITjI2NmxWTkhRSkhEU0hrcEZQalFUQWF2c1gtQlg3Q1RWS2lVYlhTWlYyQ0hmb3p4V2tFaWgxcVlQVVZuNmZrNVdQSURWNk5UVkcxRjNL?oc=5",
+     "when": "2026-12-16 07:17",
+     "ts": 1797405434.0,
      "flag": false
     },
     {
@@ -1337,19 +1345,19 @@
      "flag": false
     },
     {
-     "title": "LeMaitre Vascular's Trent G. Kamke Receives 1,456 RSUs and Stock Options in December 2026 SEC Filing",
-     "source": "Kalkine Media",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMEZmem1BWTNnVVlGbGd6MGJFbFZVMTlfREU5cThNMDFrTGViMURyY2hERS14T3lHcVh0dGRna0h4bllTYm5vMDJUZDZyRXl1ZDc3NExoN0VoQWtLYVJlMEZ0YVRwUkN6V2Y2ejlSM29wNmpMN3V0N2Iwb190RHRLRlNoNndDWHlGZV9NZ3dPcjA0V2FuMVdpdXJaODBuVHZ5TzcwWnYtUDZiZVpMckJxQlhZZkFLUy1mTlVrQWxGS241ekxNUGY1X1VwbWZuQ3ZpSTY3ZnFuZFRnUlF6?oc=5",
-     "when": "2026-12-14 23:00",
-     "ts": 1797289258.0,
-     "flag": true
-    },
-    {
      "title": "LeMaitre CEO George LeMaitre Gets 7,766 RSUs and 44,420 Options",
      "source": "kalkine.com",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYndKSTlkNmkyOEN5OGhaR2s5aHQzWGowWDJtaGlDQWk4TUxqSm9WQ0lxLVNZYkdReTJ0eDdUaV9rMzBPVHFfNGwwa0pMcHhOdWpENjk0d3RzSjJLSXhnOGlJcFVseG41cmFudTB0TjlwQm9TbUdSR3QwejVGS2FRbHM5cG9lMEZOUW5FdkpMeUxGYW5jR2ZkcDFKTG91UkhhQVE?oc=5",
      "when": "2026-12-14 23:00",
      "ts": 1797289251.0,
+     "flag": false
+    },
+    {
+     "title": "LeMaitre Vascular Director John A. Roush Acquires 660 RSUs and 4,032 Stock Options",
+     "source": "Kalkine Media",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU1lzMVd1T3laTmw2UFAtcUM2TnpJSUVnbWVZdEdqVW1lOFJfazlTcXRHSDRnMWxVazV5YUlYOGVGaDVUcGtRQlBMNmFzRTdnTnJJNWJPcHNlMS1UYjVQMW1GTHhGcFdscFVJWHRGREk4aU5mT1NmLV9PSkJ6TXZZS0pvZG9raXl0bGM0Z0t5VW9QN3NYOEF0OG1GcmpHV2txM1ZDU1JNd1VVLVVMX3IyZDJuaHlDNENtekFpYkw5cWEwS04wa0E?oc=5",
+     "when": "2026-12-14 23:00",
+     "ts": 1797289224.0,
      "flag": false
     }
    ]
@@ -1505,19 +1513,19 @@
      "flag": false
     },
     {
+     "title": "Martin Marietta Materials Inc (MMX.HA) cash flow",
+     "source": "Yahoo Finance UK",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03UW1SUG9IRE1tQjktQzNLZnFXRklOSWNFekItbHlfZFJaRDlkb1F1b1ZSSjZ1VndCb1ozVmRzMXBRemxzM1RPcHNhN2QyU2dmU05ITFBsVThhZGJpMkk2aUtR?oc=5",
+     "when": "2026-12-15 08:50",
+     "ts": 1797324601.0,
+     "flag": false
+    },
+    {
      "title": "Win Tickets to Legends of 60s & 70s With the NC Symphony - Foxy 107.1-104.3",
      "source": "Foxy 107.1-104.3",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQkVWd3JCem1IamhWdXRpV0FiVEgyNnJiMzdnTmhiQ2VvUi10NVljX0ItekV2ZzVpVWJEN3Y3NlI2UVROYm5qdWNjRy1MbWZBNDRiS3QzeXpTSWwzSktoY2xWSXZkOHVINnFuWllaT1RkMU5YWkIwT2RLc2ZSdnczeEp6RXRyVGt6MlE?oc=5",
      "when": "2026-12-14 09:04",
      "ts": 1797239050.0,
-     "flag": false
-    },
-    {
-     "title": "Obituary: John Andrew Hall",
-     "source": "The Fence Post",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4bjRHY1FpVWlBMDRnc2FLVUFnOThXc3lMRHdsLTFyNnlLa3NhZE1FR3FtY1hEWjVwN1BDUHdHZGpOZE1xcG9NV0dBVTdqNy1IVnhvRXNadlRnWlhQZ3pjS1FlcEk3VXF4Nmc0VC1WcTRaUnNhYy1PcXBjMA?oc=5",
-     "when": "2026-12-14 07:43",
-     "ts": 1797234203.0,
      "flag": false
     }
    ]
