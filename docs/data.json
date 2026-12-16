@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16 22:23 UTC",
- "usdcad": 1.448,
+ "updated": "2026-12-16 22:38 UTC",
+ "usdcad": 1.4478,
  "portfolio": {
   "start": "2026-11-12",
   "start_cash": 10000.0,
-  "value": 9947.58,
+  "value": 9947.55,
   "pct": -0.0052,
   "bench": 9409.51,
   "bench_pct": -0.059,
@@ -23,8 +23,8 @@
    {
     "tk": "ITUB",
     "cost": 500,
-    "value": 439.53,
-    "pct": -0.1209,
+    "value": 439.49,
+    "pct": -0.121,
     "px": 6.53,
     "buy_px": 7.32,
     "cur": "USD",
@@ -65,6 +65,14 @@
    },
    "news": [
     {
+     "title": "BMA: Banco Macro buys back 1,000 Class B shares for Ps$10.1M",
+     "source": "Quantisnow",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLXJTTldkN2RGYlVkWUFtSGg2THNubzZhSTBwaUZub0xzN3BHd01qWm13STR1eVVmR1V0bVFvSmhJS1FGMmpXWDk2Qm9ELWQwcmFIRHVmaWlJZ0YyVTFTMGhITmRBWDVHQkdWV3JMWlVmMGFwNERySkhVMWd1Si1OZ0VCZ1haZ2JWSEtnZEMtUUhiMUhIdXhV?oc=5",
+     "when": "2026-12-16 22:29",
+     "ts": 1797460156.0,
+     "flag": false
+    },
+    {
      "title": "Itau Unibanco S A : Reference Form - 2025 (V7)",
      "source": "www.marketscreener.com",
      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNMEtYMW9wUGJOWUs5amc4bVF6TzZMNm1HSFdoX0pDWUdUWmVrV0Fkdmx2ZDR1cFgtMDdSdGxsSC13Y2wxaEdnbW1SNnZVRnNxMjdOZ1JvYVVZU1h4V2tTaUgtTjktbVNsZFJqWmVXS2hDaEJTU0FYblR5YS1abGw1ckJHdjZIOHpPcWJ4SDNQblNKdkxWZWxoajh2Mi1WcnVQZHZ5UEVGclNCV21uMzhBaVFEZjhFRkVxUmdvRDFuX0laZmFnUXFvMGw0SUNNMnVkMzVsbXJpdnppSnRBR09BZngxNmlFWkl4enZLM3R4ZUMwOTRneDBtQWtTaHZUaDBhU081alZPQ19jTWZINjljc1ZwdVJmeld5?oc=5",
@@ -89,19 +97,11 @@
      "flag": false
     },
     {
-     "title": "BMA: Banco Macro bought back 960 own Class B shares for Ps$9.45M",
-     "source": "Quantisnow",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ1pUZTZyZXhJcmVHbDBnaTY1ZVdvQVJXTHFnNjYwZGNxNTZCLWpRSENiQlZKQ3VPZFdUaUFRaHBjQk9mZXl5ZHdFUHpkbWdWZUtCZ200RGpxaGRSU0hVMXgzOXU2SmFYcjMyZ1A3aVM2OGxNMUhPWl9Xc3pQTmo4cF9JSlBoN1ByU0tRbXJScTFWTGNWdExqejZRNUM?oc=5",
-     "when": "2026-12-15 22:13",
-     "ts": 1797372820.0,
-     "flag": false
-    },
-    {
-     "title": "CyberHero Brings EngineAI's New Robotic Sports Technology to Life",
+     "title": "Transtek Launches TeleRPM Scale Gen 3 to Support Patient Engagement in Remote Weight Monitoring",
      "source": "ADVFN",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1NUd6bVEwajk3NzZxVXdwTk5xWlRDT2xxdjhfb0dVcUIteVdEeVhJUXQ4UG9oTS1BaTVXVEpwbFUzMUtCWmhBX3RqLTR5dHZyekRuU0RsZGI2UmdKbXNlRGljTTFXeEU?oc=5",
-     "when": "2026-12-15 04:50",
-     "ts": 1797310200.0,
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OUndqWXQ2U29WZGNtcHJpSWRlT3ozOGJtZE10d0hJektYYjhQY0Q0TTQ5M1hOSk1VeWg1OTZYdXZ5SDVOT18wczdaU20wZm9ESEY5OWxEZ1hVY3d1RWRBejdnb0dFd2c?oc=5",
+     "when": "2026-12-15 03:41",
+     "ts": 1797306060.0,
      "flag": false
     }
    ]
@@ -259,6 +259,14 @@
    },
    "news": [
     {
+     "title": "EDGAR Filing Documents for 0001193125-26-499530",
+     "source": "SEC.gov",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLUZIdjRqWFNWVDZscWFrcmpDTE1OTFFuQ19vUWRrN2VfSTNCOVBfWkRyTzQzOGNTbjBZR0xCWDZLUnJXbEd6OXVGYVRsdUtLYVQ5Rkg5N3NfYUpkQ1VTU2h6RmZPNTVaR25KMGdwZkJ3d3NtQnNBcWRiTmtRWmlDSExxUVlvaGFmNWFMZDhKNWtaM2J5Si1HcWVuS2Ztdw?oc=5",
+     "when": "2026-12-16 22:28",
+     "ts": 1797460091.0,
+     "flag": true
+    },
+    {
      "title": "GIB: SEC Form 6-K filed by CGI Inc.",
      "source": "Quantisnow",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5rdS1zdWpGNS1fU2g5MF9xVE45S2prRkQ3OWxxR1dyRHVHa3c3eVQwbWRKbHRRSHd6YktURVNIeXhPUVFENFc1M3c4S3BENW0wRHJISnBHM0RmNG9uTUF0Q05NRVFGdUp6MEt3VFYwdDJYZnRTZFpNVmJiRVo?oc=5",
@@ -288,14 +296,6 @@
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNXRvZXJUQzlWam4wX3JnTUktVjlZMnBIQkt4Y3ZHX1hmOTBRZE9vT0V2QmppOGVDemtycnVHd3pWXzMxQTJTWWVydWhTbno4QUlSUU1Ccl9kYkRBZWNLbjNCNGEzNGhwTzIzZmhMU19vbmNwWjRBazlDR2F2emhhZDhkWUdiODBMTTQzLXh6YjhaSndlejNYRHlvRzhnUlNkelQ5UmpvLWFPMlhMa2t4YUZhQm9BOGFHZ2l0RVZiUEU1Z2h20gHKAUFVX3lxTE9Ib1dtcUJlZ1FSZG93OHBxZEc0akdwb2JRSUxVdDlOX0QyZERUV3ZYVmRDQlNKZENXZlZVSk1pRUxSWUlsQ0lSWllwd0ppcFlLTmNZcUpyRHZpUVR6b09EaVVvbVdmeDdkTzJCenN1eGQ5MFFtV3owN2RSeWhITnBnVTkybkJ5QWd0bnVyS1VVNXk1WDR0TXg4ZzRxWkYyVy1BUXZObzBXLUpYdlppc1FqNjNOb01RZ09OdFNaNmFObEEwTlNJMk5TMHc?oc=5",
      "when": "2026-12-16 04:24",
      "ts": 1797395098.0,
-     "flag": false
-    },
-    {
-     "title": "Earnings Calendar for:",
-     "source": "Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeEdnZGc3OUY3UlBVOXZqLUw0Y3hMTXZaR2x6WllMT3FQbDhKN2w1bTRnLU9waU5UcEs0TWZxNEtSR3dYcTNTQ2NoSEZWdktFb3hKSnFWekprVkgtTzhJYWJMZDVxVnZjbG9ES1dMTTFvOGR5MFNVMmRWd0dXeElHUTdoV3pONmNhcmgydzBnbGxFZjBzNWc?oc=5",
-     "when": "2026-12-16 02:06",
-     "ts": 1797386794.0,
      "flag": false
     }
    ]
@@ -333,14 +333,6 @@
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWGFUczBpcjdtMG9mTkxnM1VBWnd1bFBKTmJHXzRLc1BFQ1pkR00ybk1sMFRjeFVXR1RUTnZUUmUyVlRXdm4yRU9namdUT3J4VUVkQzNrb2sySHdON25mYlB2OGY5Z2JfWHFpOGZuMGd5clNZWjU1TkZaLVlxUG92MGJDUXdrTWIza0xYdmo4Nm8weXlxLXkzNVZmZGFfQVFhaGVpR1pn?oc=5",
      "when": "2026-12-16 21:12",
      "ts": 1797455578.0,
-     "flag": false
-    },
-    {
-     "title": "Top Stocks Under $20 to Buy and Hold",
-     "source": "Kiplinger",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR0Z6Z3EtNE1fcTIwdmdSTXpKazEzOUo1enl2djlzaTNXeFVMQTMtLWdaYWdrNnloQngwNGFncm1WWU1fRVRiclVpOGh2cWtYLTZ5Z3E5eVVybXlKWVJUMFpKTUttN3NDRmN3cXY1V2VaVjFGQTYyOXVYTG0wdlZzTWxhblBha012a3ctOXZfRQ?oc=5",
-     "when": "2026-12-14 22:28",
-     "ts": 1797287304.0,
      "flag": false
     }
    ]
@@ -772,7 +764,7 @@
     {
      "title": "Don\u2019t gift your teacher another mug: these 21 devices from Samsung, Logitech and JBL are far more useful",
      "source": "TechRadar",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZjZDNTA5bFZnWkt0MVVJSHV2dmRJa3VZNV9menZ6WWcxMFdIdXF1eWoyYUNsX1Rmc2hjaFJVXzlIUU8xWVR2TGJZSVhXYkhjMXVoSGVoT3ZIbm1IX0UwLTFtZXYwS2k4bTlFdTVwMGZfSERiTGpPc2FhV0FfeDVPaU03eV9CQzRwUWNzSjZJMDR3aURJelQ1YVRtRnhJaGtEZlEwSUszeXRWM29MalRGaDZDRmhkSm9tS3ZVd3U2UkVWRDJVM2RWd1BCNkM4cDdJZlhETFZrdVZvdWVuYXc?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb2Zab2x0VU83STBYSXU0NEt0OXZqWE9nS2RkWVFxWld5cHlkcExwbW9iMVBoTlhDcms3MnNJV3pmYUhYRGFiUjVCaEFhMjJ6QmowSXFKaWV4M1lwNVZDMzZFYmpVWHBVSWtsTjZBWVZKeEZ2RXlUMVpubl8xcWVuNll6S1Biako1YWhJakZvMTBVSHUyT09Ob1lKYzdzblhTTUptUjdqLWZWUm51UV9LME1uTTlaS0NWZXo1UW1jNmJtX055RjlsWWdvcGkzX185bW11bDE4UlBBdw?oc=5",
      "when": "2026-12-16 22:13",
      "ts": 1797459205.0,
      "flag": false
@@ -826,6 +818,14 @@
    "deep": null,
    "news": [
     {
+     "title": "The Fed is tightening into a slowdown, says CIBC Capital Markets' Chris Harvey",
+     "source": "CNBC",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZVZFbUVWZU1DTWdQbGMwTzBlSzlxdFZGWnNHRFJpYTFSRnd3U3kyWXpnQ3RJU3RmTDJaYXA1QzB3Um1WdFBWcGxDM2ZyYnlGbHBaNWwxU3NKV1lyZ09CVWh1TmJkRmcxd3BGc0NMcTNUZGY5ZERtdkVXZ1ZRQXZlV0JITU1keVVYMVZLMDMyNFVSSnFiZlEtUTd6UzMwWUJyYmdBd09iZUs0LWY0cFBnYmdiZndyby0wMThR?oc=5",
+     "when": "2026-12-16 20:20",
+     "ts": 1797452440.0,
+     "flag": false
+    },
+    {
      "title": "Pembina (PBA) Upgraded to Outperform by CIBC on 2027 Growth Outlook",
      "source": "GuruFocus",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX2xVR0pOY05mcWo0eDhZVVNSSDFQVk5ETVNwRjVBVldzTUZiUmR5aklvNkhfTzBITFVSeURzT3lGVU1DM3AyamJNSjRBeEhUdHkzQ0lXNUhVMThLN1BVSnV6Zl9lNW5yc2o5YjdfQjBuX2owMmNTUGs0MTJNckttOHJIbC1PRUU1a2Nfem05OHM3MkpYUTk1VmJkY3lLZWZpek1UbEEyUQ?oc=5",
@@ -855,14 +855,6 @@
      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeGRkYjl2eTBtVmd0THBqTVJnZzFtdUs1R0F0dGhtcXpaMWRkcWtmY2lsS3hGdmhyTFlBbU5mckJ6M0lwamg2LXV2R0hVbWNidnFFYmhFaHVsRTZNUzlyOFpQeVZkcDUycDAzSVFSVVczSF9ZRHN5Rl93OVU4a1FhMU5XclhmZm9VSXRKcEJrUGlaQTRPU2VSWm9BX3J5ajhTS29WbUdfLWUtLUtaQkgtQnd6dk9tWnFFNlJTeDVRUy1rVUxQZUsxdERiZWZHa1FQ?oc=5",
      "when": "2026-12-16 16:44",
      "ts": 1797439498.0,
-     "flag": false
-    },
-    {
-     "title": "Pembina Pipeline Upgraded to Outperformer at CIBC",
-     "source": "Moomoo",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMUxRbi1oc0JqaFpZZ29WVVAwZDBjYnVDZHhkQWZhQVA4enRJWGJPYWNONU5rTE9DVC1UakNKZkxMRWo2dVFXcDltM2p3X215TXdZZ1IzVEFGRU1LR1daX0JaRXBVcm9WbExKak1LRjgtbEJELXJ6bUV5LVlPVjBnQVp2SWF1b2RmNkZ4ekNndTkwM0F6eGczWQ?oc=5",
-     "when": "2026-12-16 15:04",
-     "ts": 1797433455.0,
      "flag": false
     }
    ]
@@ -1050,14 +1042,6 @@
      "flag": false
     },
     {
-     "title": "Credit Card Rule Changes From December 2026: SBI, ICICI, HDFC and Axis Bank",
-     "source": "LiveChennai",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrYmdSVEJwWmQ2M0J2YmY3XzdEdllQVU9ralRlRTZQbnpEcEhoOVNqN2QyT0ZJZGFoY2NiSVVUSEJRWFRjZmRKZTNqYi1fVmpGbzZDaHlDM3Z4UDQ1V29WYzJEQVBqNTdmdnRpR3I3bHoxVXM?oc=5",
-     "when": "2026-12-16 14:30",
-     "ts": 1797431445.0,
-     "flag": false
-    },
-    {
      "title": "HDFC Bank raises deposit rates by up to 45 bps, follows SBI, ICICI",
      "source": "Business Standard",
      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdFljLVplQ0VyWnA4T2J3X1l4QUVyRXRjbXkxc2o0UThMNl9OMUs2c1V6cHNjYldQOGV0T2hJWUVMRk5QZEF0cjhLSlhIR0tYWVZBV1F3ZmJxQ3hDOEs4S1pHM3dWTVZUU1N0T3pUcDFqdG1pVnI1TmJJV1VKVVVFd0FNbWZvWDFDWmRzUG9UdDMtZjNXRnh4NzgxV1Q5M21pZjdZY2ViTFlNWFJidlN1Ujc1b3BPbXdsYW1HVHZnaXJsZ0ZzOEs2VUJMUdIB0AFBVV95cUxNNDNqYTljR0lxY0FoQU92UlhMbXUtVkQzLTJUd3Q3OWpoNVVldzF1bS13S2gxX2J0c01XWEVmeC1SVVZrTEFXZ3RkeGNXTHh6V2JqNVdaUnJ6S2tEMUJHZzNlTkJDUWxtODVWclQ5OXBJNU1KcDg0aS1YeWVUdU03NEFmUjF2YWxCb3BWYXpRcEhUUC1xX05zemJsVndydUkxdWpYNGE5bzRzV3VYekRqeS1hb1Axbnl1ZXBCMTBud2tEM3dEd1AzaEM3U1pfaGJ1?oc=5",
@@ -1066,11 +1050,19 @@
      "flag": false
     },
     {
-     "title": "December 2026 Bank Rule Changes: SBI, HDFC, ICICI and Other Financial Updates",
-     "source": "LiveChennai",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1U2RsTWdwSjdZckhqb2lnMWxOd3hXQW9xaE9QQWc0Y29EaDRYd1o0NzVQOTFhNktlU1ZQNTMwUTZNUzdWY1VqaldHOVlQQ0dfVTdsWTRxbWJYX01mWlpuZXZ5dGpPck9oNGQ3UnBCNEtHUQ?oc=5",
-     "when": "2026-12-16 13:29",
-     "ts": 1797427777.0,
+     "title": "Irdai reclassifies Prudential as investor, sets 18-month deadline for ICICI Life stake cut",
+     "source": "Livemint",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNc19GTWYtQWlrMUJjZGVCZm14dDFhdGYxbl9VM0M2OHJqZklQX08tdTlwZ1RkTk1ISzdkS3g4TkluNEp6WVp2bUZKM2VfYXUzNzdnR3hHWmYta2h5eXVoZlJNVkVYM0dCdlVocU5JblR1TWtwOU43bkR5NHNKQlNaQnkzTnFjWGE2M2hVUHlNUGRka2tta1VBeVZ0WHRxWnhFNElWVWxJRUVzYnpxcnpmTF9xZUpidktiTWY5VmM0dnpIWU90ckpDTFZVS1pkeGlxZDZJekwxcUxTbi1Rems2T1pHb9IB6AFBVV95cUxQTWNWaUxkRFM0YXJkaWV5SmgwYW9DN25EVUpxeUd2U3pneE0zcjdmMjlSX0hPWjZpekNuS1BranhCY2VaaERNaC1zUld1UzhoMm1rc1FnYkEwYU1URExTcW4ta19xYUtLZUVTMExBMGJydFVVRlJGV2xnU19EUWhsWWZLTF9pR2xMbW53dnNKbll3ZFNVTWxHcFBLaDJVMk1lSWttYmtSd01Pd3ZrWkZWd052bHJrSThXQlRoaXdaaDBYalVZU0h6TDE4NGI2SmlMUVNZRzVnMm9LLWctUDR2VkViaFl4Mlk4?oc=5",
+     "when": "2026-12-16 13:01",
+     "ts": 1797426073.0,
+     "flag": false
+    },
+    {
+     "title": "Bank of Baroda, ICICI Bank and Bajaj Finance hike FD rates after RBI repo rate increase; check latest returns",
+     "source": "Livemint",
+     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxONmVxVXl1Z3RCLXRhcGhTSDdUNDE0eUZoSEhoUkx4ZTNxbWpXbjUtYzN5NjVENUdoMl9oN05paThqTmplSkZKLUVwdTkyR19qQng0VlZibDkyZ2FaX0FOZlRYOFVFRjBwTFI0dEtvNUI5ZFpMNjROYzRFdUVUYVdUbkhqTDRvbVA2UmliLU4wZHhlNXpDQ3hrQUxzZjZ6b25hUnVzSGRZemZNWXlfWkhwaVZRYlQ0V2F5WEJNYUQxc2VYNmkxakJkMk1VS1o0M0JNRVRSMVRnQ3V1aEROY2FQczlhcmpSbjY2OElnTldvTXc0SzJRa1dFR3dTcDlKVHVNLUpUc2FB0gGLAkFVX3lxTFA0dE5wWnlFV2dYVUJpSnhYa0o5ZzBmckNieUlRbjBoYmtMamdHTWVnOHNxMVNrSDJpQlNYeDB1YkZRWnJsQW9iYmkwY1RySFkybU9oMTlqOG9EYlBoMnJuSFFReGJkVXg1b0ViaW1jVm40S2VUbGxyTEpxTW5EQ05UbEh4Y2Q2QW5TWTR2aUZ4cTV4TWY0cmo3ak5aU0JqYlV5aXE5c0J2WVcwclpxUDI4bE0tbGZkckhOdEwyRWx1VXRzckc1bmFIM0ZzSzU3WnNSR2xmRzRLdmsxcTh0bHRtRGRXUzFKWGFmWEVDV05vUDBxUjVzOEkxYXVWZGR0Sk1BVUF4VjJJQTRsdw?oc=5",
+     "when": "2026-12-16 12:47",
+     "ts": 1797425264.0,
      "flag": false
     }
    ]
