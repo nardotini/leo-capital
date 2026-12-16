@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16 07:23 UTC",
- "usdcad": 1.4441,
+ "updated": "2026-12-16 09:34 UTC",
+ "usdcad": 1.4464,
  "portfolio": {
   "start": "2026-11-12",
   "start_cash": 10000.0,
-  "value": 9948.93,
-  "pct": -0.0051,
+  "value": 9949.61,
+  "pct": -0.005,
   "bench": 9329.54,
   "bench_pct": -0.067,
   "cash": 7500.0,
@@ -23,8 +23,8 @@
    {
     "tk": "ITUB",
     "cost": 500,
-    "value": 434.32,
-    "pct": -0.1314,
+    "value": 435.01,
+    "pct": -0.13,
     "px": 6.47,
     "buy_px": 7.32,
     "cur": "USD",
@@ -419,7 +419,7 @@
    "name": "BBVA (Spain bank, mostly Mexico)",
    "cur": "US$",
    "px": 22.08,
-   "chg": -0.0169,
+   "chg": 0.0,
    "buy": 21.02,
    "gap": -0.048,
    "verdict": "\u274c PASS for now",
@@ -482,14 +482,6 @@
      "flag": true
     },
     {
-     "title": "Callaway Golf Company (CALY) Stock Major Holders - Yahoo Finance",
-     "source": "Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QZ0tEdkY4Y1kwVS1ybmQ5WTZEb0N2Q3VmekJJTDhHWUtlWG5JVlNyMHFSQ29OdFByY01kczRCYTJwelBGWnpBMUxtWUZlU1N6RzJxSTV1Z0JpMVlnV1dnTmFZYw?oc=5",
-     "when": "2026-12-15 11:41",
-     "ts": 1797334894.0,
-     "flag": false
-    },
-    {
      "title": "World Reusable Water Bottle - Market Analysis, Forecast, Size, Trends and Insights",
      "source": "IndexBox",
      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUjMybTBxX2hVdDVKRzl5NVZWcV81eEk2bjJ3d3BhLXRlTFItOFlqTTBUZWVxV3BEaGNpRUwyekhJWVktMnQwOVhmcnM4Qll1Zjk5Ym5kSEZ0cWdGdUg5amFZaTB0S3A4b0pRSjNBV3FpT1lVeHlwa2xmWEx2TzFNSER1dlBwM1VYZnJmM093bTlGQURuLXdBS3BCb3N4R1ZLemxaWHhtN093T1BoUHlZNE83M0cyQlpkN1ctU3dPYTIzLUZtbEFpd1hrOV9WSWVh?oc=5",
@@ -514,6 +506,22 @@
    "deep": null,
    "news": [
     {
+     "title": "Canadian Natural Resources (TSX:CNQ) Moves Closer To A $13.55 A Share Acquisition",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYlJoU21SeURiYktqM2hJdm9GZjR2NGJqSmdNcmNGV1JHdHVZVkozRUxkeTM3cXNyXzdPZTE3NHpqUXcxeXR5YUh6RU01ZHhrOTIzcFNfdUNCLXFwamtfUnVrZnpHa3NYSlZkLU13aWdtbjBLRks3WUxjaW5zUERqQU4yQVFuVXYxTUpDMGZWYlR4ZVhUODRtR2hvdlVlWDRJ?oc=5",
+     "when": "2026-12-16 08:07",
+     "ts": 1797408479.0,
+     "flag": false
+    },
+    {
+     "title": "Shell\u2019s ARC Deal Seen as Win for Mark Carney\u2019s Pro-Oil Pivot",
+     "source": "EnergyNow.com",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSWR2UUUyM1BNNmdwdDB1T1VicDRyVkhTdEFtRVNtbUpicW9JRU5iZW9OQ3pCR0YxZE14M2dqWUJPM2wycEFWY291UFdXNG9qZkdXSkNGbUJtbnZROExraFlOYlY3TWZkeUtJVjdNWEdEVEM1dGZ2T3JVQjFXMWFLREhQOWhyeW1FR2dXcE44aVlvZDA?oc=5",
+     "when": "2026-12-15 23:40",
+     "ts": 1797378016.0,
+     "flag": false
+    },
+    {
      "title": "Canadian Natural Resources Beats Profit Estimates on Higher Production",
      "source": "EnergyNow",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdUVObXpCMlk0TGpEUW5xS0Q4eUxmMWJXejZPdFVWS3N4M1otMG1QRi1KaWVWZFdRTlBCTE5feTVzUkdNcUMwaXBxcWhYd0s4VXJueW12NWdNSDExMnpXd1BQYWd0Rzg5dHhVZTYwaS1IT0xpVE1xZ1o3MVJWbW9YeThTS3N5ZC1CdTV3ZGxlSjFtcE00aUlPeUZCb3FOQVBReVE?oc=5",
@@ -536,22 +544,6 @@
      "when": "2026-12-15 21:40",
      "ts": 1797370800.0,
      "flag": false
-    },
-    {
-     "title": "Fort McMurray Leaders Frustrated by CNRL Mine Expansion Delay",
-     "source": "EnergyNow",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNXzdMUFdzVXEzcnc4LXVPek44VTFPRUtyeGVVR0hteVdMSjJDbkFTb2JRNjJFazFGNUo1Q1V5SUExV1R5V0VuQVJicHQ5b04tTzhINElpczRNXzF5NkFDMWhhWmdlT1c3aW5RWU5yY1lZOFNlMW5FMUNIbEFxSzJGVHhlNElZRGgxMURXTmJJM01JRDhVeGc?oc=5",
-     "when": "2026-12-15 19:01",
-     "ts": 1797361315.0,
-     "flag": false
-    },
-    {
-     "title": "Canada\u2019s Oilsands Poised for Mega Merger After Busy 2025",
-     "source": "EnergyNow",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNzBKZ0lxUjU5ODh4a0RHTHR6LUljcnhZZzFKZlAyT2t3U1NjRmRZTmZNdENZd1psbmtlNUFVdkdnTFZEcUdENGVEeTh4SWI5RHJ5eC0wV2Y3ZWlUSUVlVGdxb0x0Z01raFpRbmM3bUdQUHhVVnE5MjgtYTZIamJZWmJPLU4zTEhDY2dvTHFB?oc=5",
-     "when": "2026-12-15 18:52",
-     "ts": 1797360739.0,
-     "flag": true
     }
    ]
   },
@@ -560,7 +552,7 @@
    "name": "GSK",
    "cur": "US$",
    "px": 48.89,
-   "chg": -0.0149,
+   "chg": -0.0008,
    "buy": 31.47,
    "gap": -0.3563,
    "verdict": "GREAT - wait for price",
@@ -712,7 +704,7 @@
    "name": "Intuit",
    "cur": "US$",
    "px": 273.0,
-   "chg": -0.0153,
+   "chg": -0.0018,
    "buy": 159.3,
    "gap": -0.4165,
    "verdict": "GREAT - wait for price",
@@ -722,19 +714,19 @@
    "deep": null,
    "news": [
     {
+     "title": "The Avengers Assemble for the 'Avengers: Doomsday' World Premiere on Disney+",
+     "source": "Marvel.com",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbjBjRlhQenBlVldDN3RmMVNkRW5xOHJsSy1uZGhIUGJ6YnE5S2lSRHBUUWtTci1qRTRFV3lfMWpkaGFTeXd3b3E3V1pQNExSTHg4c3NNS181Q2hlTkM5MmNsNWl2eTFHaFJmZTZqeWd1TkwyLU10X1hMVzJwelBhZTdn?oc=5",
+     "when": "2026-12-16 07:21",
+     "ts": 1797405716.0,
+     "flag": false
+    },
+    {
      "title": "Intuit stock: Chime partnership expands TurboTax reach; EUR 255.00, down 0.33%",
      "source": "AD HOC NEWS",
      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMkp5Y0ZDRkhmN0pQbU15Q2pWdGpqY3Q3N2F4UkZETlpFdmF5VEh4a2FGNXBEQkxPaURZWm9lYjlycVRmbDVMYzlBczROaElibG5WNXJSQ2NPTTJ6MWRsbm9GRXVoVno1SE8ycnZOVTU4U3NiLVZzOWtHa0tmTFZQWnZHQ1pXQ0Nvb3FyRFVkaUFydnhnZ3loWndZTVRpVTdRRXZBQzZ4QllGc1NfSnlrZGRfWjVZY3FTd01yMFpsUW9sbXpJcWswRkpLR0VlR25lMmRMNThvRQ?oc=5",
      "when": "2026-12-16 07:03",
      "ts": 1797404582.0,
-     "flag": false
-    },
-    {
-     "title": "The Avengers Assemble for the 'Avengers: Doomsday' World Premiere on Disney+",
-     "source": "Marvel.com",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbjBjRlhQenBlVldDN3RmMVNkRW5xOHJsSy1uZGhIUGJ6YnE5S2lSRHBUUWtTci1qRTRFV3lfMWpkaGFTeXd3b3E3V1pQNExSTHg4c3NNS181Q2hlTkM5MmNsNWl2eTFHaFJmZTZqeWd1TkwyLU10X1hMVzJwelBhZTdn?oc=5",
-     "when": "2026-12-16 04:19",
-     "ts": 1797394775.0,
      "flag": false
     },
     {
@@ -746,19 +738,19 @@
      "flag": false
     },
     {
+     "title": "Omer Adam Inglewood tickets on sale at Intuit Dome",
+     "source": "TicketNews",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc2ZoVFVEMnZ4eXJZak5LY2N1TVBjZ3R2Y1NYZXYxRVdaaVctSFdZYXlEZG14SG5OTXRqcVlzWkZ5N3I3OG5JVXlCbjh6Y1hwYzg4NTJOUGZhN3R6eTVOTEtuMjV1NTA2RmpLa0hRamlPSjAwY1Y0alQwMkQydXZMOVRZc3N1MXljT3FUbEVWcw?oc=5",
+     "when": "2026-12-15 21:34",
+     "ts": 1797370486.0,
+     "flag": false
+    },
+    {
      "title": "The Best Shoes at the \u2018Avengers: Doomsday\u2019 World Premiere [PHOTOS]",
      "source": "WWD",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc2lWY2QzZnlVaWw4b1BFd1ZWbmM0VnZ1Zm5VcXNRRlVUSnZjN0dkYzJmbDBNbFhoMm9zUmlyT0NfV0Rua1VTX1N1YjJLbGdRRU1wSVYyeDk1WlI4aVJWb0NqQll6bmd4bkRkSXdzWmpLbi00Ukg2dU9iZXNEX3JEWGlTQVZ4bE15YWFOUktRNmdaWUE3WkV1YkEwSWt1QV9ROGIwcHNiQTFNZEdPSEhzd2NGWG1kMk0?oc=5",
      "when": "2026-12-15 20:39",
      "ts": 1797367184.0,
-     "flag": false
-    },
-    {
-     "title": "Avengers: Doomsday Premiere Held at Intuit Dome Inglewood",
-     "source": "Hoodline",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMUtDUGFPN01Ba3ZROG9vZU1HNS1ZbjlGR0xCRV83Rk5tNGd6eThfXzJFU2g3TkZUR0JDMlc1T2tOS053SlVLelo3LV85RzBJTUNNd29VQ1U1QXNyR0pISGx6cFUzQ3NGVjR5ZE9jcHZzcUczZW1DdzdRT2lneFZEUnRua3piRHV6dUJydVFRX3NDYmlodDFvRkJxaw?oc=5",
-     "when": "2026-12-15 18:56",
-     "ts": 1797360981.0,
      "flag": false
     }
    ]
@@ -768,7 +760,7 @@
    "name": "Logitech",
    "cur": "US$",
    "px": 88.71,
-   "chg": -0.0375,
+   "chg": 0.0,
    "buy": 51.02,
    "gap": -0.4249,
    "verdict": "GREAT - wait for price",
@@ -802,19 +794,19 @@
      "flag": false
     },
     {
+     "title": "Kensington Expert Mouse Pro TB900 EQ Review: A Maximalist Trackball for Control Freaks",
+     "source": "PCMag Middle East",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSmticW53bUowM2JVZkJPWFd1Q01mRFg5Nld3aXMwaWdWYUVETkNFN1FuMEtqYnpKbFZNbkRvMDdwc0FiSGVDeEp2cUk3WjRKZ3d6cnYtWUpvS0RUOVlOUXZFaVAxU25jODNDdkxzZ25sWW0wdnpFY3l6dktpTC1MRGNKc0R0U0FtU0ljZ3dLMmt6MjNRdkg1YWdEWUhsUDV1MmZleDlqN2ZKZU1CdEN3am41NHpPX2hYUVUyZVM3cnRaTlZHYUloTA?oc=5",
+     "when": "2026-12-16 00:14",
+     "ts": 1797380072.0,
+     "flag": false
+    },
+    {
      "title": "A Look at Logitech International SA (LOGI) After 3.8% Decline -- GF Value $100.94 vs Price $88.71",
      "source": "GuruFocus",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdEo1RlF3YjR0VlpDOWwzelk4dWVQN3Q1TVpsN0c3Z2FQWW42Ml9QN1NwTlJDUUxyZFBHanJveFZsSG0tRi1VUVJoMElXTk85UjdIUFVSSllZaGM4STdIejlrTWpaZlNjaVVPc2hfTV9YTXR4VFFGRW9mamYwSnRibVF6NUJ4ajNVc05NRXVLRHV6ZmJPcjk4eHJQS2hfSXBxUm0wN2dzTHAtOVgwRTh3UVRHS1RiNXVuZEhaVU1KUk8td1U?oc=5",
      "when": "2026-12-15 23:31",
      "ts": 1797377463.0,
-     "flag": false
-    },
-    {
-     "title": "How to get to get a deal on GTA 6 for PS5",
-     "source": "MLive.com",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX0lNTnQ1cExlUjlBRDMtOW1lcHlIbC1PcndFZERaS0N2cEdRcWdjNXNRVmtmODljUDBveUdmWjFTdHZKVjdycHVzQ0xtSllYZnBHTlplQU5kem1XYWh0WjR3ckw1MlJKdTFwOXY1Mkp1dnF1WHlfbkhCNk1TTm1WZ1pDME1vYk1RZGVwVjhB?oc=5",
-     "when": "2026-12-15 18:35",
-     "ts": 1797359700.0,
      "flag": false
     }
    ]
@@ -834,11 +826,19 @@
    "deep": null,
    "news": [
     {
-     "title": "AVANTIS CIBC WORLD EQUITY ETF (CAGX.NE) risk",
-     "source": "Yahoo Finance UK",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yY010RnhiSHkxRHVfSlhPQ0g3WV8xOXF1UU1xXy1vZWw2ZmlOV2tqdWY4X3ZZeUJnYVRYeXVwVG5DNGRpZkY1X080QXlmX0VmdkpZaXRESmZCcjRQ?oc=5",
-     "when": "2026-12-16 00:44",
-     "ts": 1797381881.0,
+     "title": "Aritzia stock initiated at Outperformer by CIBC with C$190 target",
+     "source": "Investing.com Canada",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQb1Y4aFIxUFA0M0hzdVNMbG5mcVJuYzlJUHVOSy1LU2lydEktMy05eVFVNTdNNmljc1hDWVBhN1dJQVNZS1lMNFI0QzNxWnFoNmRwU1R3WW1EVmF3c1l4cGdhLTh3WlFiMm5oZlgtdWFGMGg4ZGJ3S3pGdUNLdVJjNVJFUWdVTVRtOGV1dURvQ2NfNFRSaDFpbU96QTlVOFdJQ0N4c2k5SHNwN2Q3X3lvWTh1RTBsWWJWYmZjRkxCRktjbTg?oc=5",
+     "when": "2026-12-16 08:27",
+     "ts": 1797409641.0,
+     "flag": false
+    },
+    {
+     "title": "Canadian Imperial Bank of Commerce Targets 9% Annual EPS Growth, CAD 1.5B in Savings by 2030",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQc3hfMmdsUzJyVThJODZBR0VLX2FGX08ybTBET1V6dTFEWXpfWUVqOEtaRXpBNTQ0bVlQaFBjVGF6SDNKdklJcjdQZlhtTXBxMHI5LXlfdDFMSENYQzlUNEk4TXE4X0VENGlaUzdrZmhjSktPd3AwNi1fRF9pLTVaTjhCNW1RY05nNFRTd1ZISWVVdUNiZUJac3ZZMThObnRRT3JwT1RYbkpaMUlTVG9zTWxPRVhrQVJTYUZZMTBSYlRJaVlLZFFjbXI1SnU1ajM0V3dOZmlTcHRuRHNHTHpTNGVXR00zQQ?oc=5",
+     "when": "2026-12-16 07:12",
+     "ts": 1797405120.0,
      "flag": false
     },
     {
@@ -850,27 +850,19 @@
      "flag": false
     },
     {
-     "title": "AVANTIS CIBC WORLD EQUITY ETF (CAGX.NE) Options Chain - Yahoo Finance",
+     "title": "AVANTIS CIBC WORLD EQUITY ETF (CAGX.NE) Latest Stock News & Headlines - Yahoo Finance",
      "source": "Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FSHhoa2Q1UnZqZE5lcm9RVUlIbGE2bDEtYmE5M0FlVTNnUnRfUVh3bFc3YmZfeGRfMVI5Q3JzcFMwOXVYVnVHWXMtaGRwb01PekxtMUVJTGQ3aDRsYU1jQg?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xWXlxeUtxOGNtOUtDQUY3OW4zakF5b3IwbE1EaHpfWEd0cmdyZHY0Q2tfX1RFTmFtQmdkYXZkZmIzSzg5cnNWbWItN25YYlBXZDVyX19TcVpSVXhN?oc=5",
      "when": "2026-12-15 16:51",
-     "ts": 1797353460.0,
+     "ts": 1797353474.0,
      "flag": false
     },
     {
-     "title": "AVANTIS CIBC WORLD EQUITY ETF (CAGX.NE) Performance History",
-     "source": "Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zZ0pRMVZRa2dSTHVhaU9VLUVrM2lJNVYwYnJkcVN1czROdUpxcmU5RXY1ZkJ3bE51NkczWHIzeTBNX0xjN0FKNGdsak9xQXFRRWVzREFpODRUdGRYQTJuNFkxNGdIQQ?oc=5",
-     "when": "2026-12-15 16:48",
-     "ts": 1797353308.0,
-     "flag": false
-    },
-    {
-     "title": "AVANTIS CIBC WORLD EQUITY ETF (CAGX.NE)",
-     "source": "Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Udm56R05RYzhvYVEyT3BKcVNuR0tySmIzbVUxVUNEdXVJbGpUV1BSQUZDYUFFZUhXUVNUenJxS3R4bWw2amdMVk90TEZJRGlQd2F5MmFBU2xSOXBIb0wtcWR3?oc=5",
-     "when": "2026-12-15 16:48",
-     "ts": 1797353305.0,
+     "title": "CIBC in Focus as Mortgage Credit and Capital Markets Set the Earnings Direction (TSX:CM)",
+     "source": "kalkine.ca",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRGlDWGtCOVljM2E5OHd4S2tCTnd5eFZXcXAtNlJiRmh4T0NfQm9ZZTVKUlhWN0s0b2ZKYlZtZkcwdDBEZHQ3ai1pejFDOEx0cDdpZVNHTWQzaFpkU0hRRjhLX05IZnpJVmZGNGJ2aWowSk03R29aTF9Bd1N6SG00cXd6a3ZISzFtOWJyXzc0YjgzVm1zaENsZTBUelY4ckk4UXZnNmlJazFpRzAwWVdvNWpNUnFacTI4RGxj?oc=5",
+     "when": "2026-12-15 16:43",
+     "ts": 1797352980.0,
      "flag": false
     }
    ]
@@ -890,6 +882,22 @@
    "deep": null,
    "news": [
     {
+     "title": "Royal Bank completes Yarra Capital acquisition",
+     "source": "grafa.com",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNblpoWl93d2JWcmhXd21lcW9aMVU3Rm1rYk5wSWp4SnNlaGpOYUc1V0p1Ri1xU0JaeEFCeFdUdkdtTlFHWUN6S0RvRzBXeFMwd216STc3c0xYOFh2VG1kNjgxV3VicV9hQVhwTFpGdUdWNUU2UURfci1tb1NpNkxlcTZrTHBQcGN1M184NDlmbDJvZHByOGZUOGVmWEljbjVWS3c1S0Yzaw?oc=5",
+     "when": "2026-12-16 09:10",
+     "ts": 1797412251.0,
+     "flag": false
+    },
+    {
+     "title": "RBC finalises Yarra Capital Management takeover, retaining star stock picker Dion Hershan",
+     "source": "The Australian",
+     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNVWljMzNjcXBQWDRDOUFNbEVmSDlieHE5WGNNYkR5NzlFb3VaVkZvS1Rad205Y3FzTDJ2U2FTamUwajRHVmhYR2lQZnhNODdYT0gtSnJsT0VlNi1wV0psejBwYmJwT0RBbE1YT2tpYkY0NHo2QWphTkJGZkdPdFRDcG5NYWx1RTFxUDNkTGlNN0VZSVhsR19SZ0VacDdOc1J3UmFYdV9GT08xXzRSdUlxa2pXdXF3bTRpdHcwVGwxYzlQRGJORmppbVptWVJnY01fTFZFOGk3WndtdTEyN2JjaHFjajcwSzdIWXh0TjJQaHByZzdGTVJQTWhRQW8zNkprVzhLUHFObk01ZGM?oc=5",
+     "when": "2026-12-16 08:27",
+     "ts": 1797409668.0,
+     "flag": true
+    },
+    {
      "title": "Royal Bank of Canada Completes Yarra Capital Acquisition",
      "source": "Gotrade",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPemVxZ1hQNjVZcmpSSmN2eHhzQ3JWa2toREl3cFZIcDk3VkJ5ejIzTEZYN1dTOU82d2Jla2FIejFYd0RPMjEyY1FOUU9sMWFKYmhPN1ZUbG1jSVJuTVJmMXd2Q241aUM2cnlyODNkRzczaGtjVjVpZnpURnM5M25Hb3R2WHJvNGVGcWh5bGZjTEVLV2t4dWJ5T2hiZ1RsekpvZlhXck53?oc=5",
@@ -898,11 +906,11 @@
      "flag": false
     },
     {
-     "title": "Royal Bank of Canada completes acquisition of Yarra Capital Management",
-     "source": "PR Newswire",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWUUtdGtIUzluR1FVZjZDMnIyd2xSSUV3VzdWWDNOeFFUdGxWZjItcE9qQlEtVXltdm9xbmx0Xy11ajhqODhJODhSX3BsUEtBSWtHVUxqeEpNdmVzQkhyeWJkcVFQODUxYi0yOGplRTVtZ2xKNUowOHV1N3lnZjBqV2x2cEVWTGp2SWVWTmJKNGwwZmxnNm9EdWI4VExiSnBtcU1kLWFfa0ZVZTlCeTNWa2kxV1RKNk8wYTJyU3dQQVVlVkotZmNiaW5KMA?oc=5",
-     "when": "2026-12-16 02:06",
-     "ts": 1797386763.0,
+     "title": "Royal Bank of Canada Autocallable Contingent Interest Barrier Note With Coupon Memory AAZICXX (AAZICXX)",
+     "source": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mclhvdkFuS295S21rVlRhOW40am1lN25pMFBSZXNXMUFHOGF1V0p3ckZ4MVJfaWpWdXd1NEVHaW9IMXoybENyeVlHRDBPdVZFY0RPNUEzQmExREZGNUxsMmdLTmVydw?oc=5",
+     "when": "2026-12-16 04:58",
+     "ts": 1797397092.0,
      "flag": false
     },
     {
@@ -911,22 +919,6 @@
      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOcktScE5DOEJKa0M0ZzUzRUkwbEN3cC1VQm1tQ3BkVVkzWi1aQ29SM2NRWk9hd3g3OWhKMVFISHFaSXVINUplbzQ2aW5lbktoandpNFpBcjFMYl9rV0VVX2Y0U1NNenNxNm1HQnl6SXk3VXltU0ZURlM5SzBQWFZhTlMtYVhnWkZuLWIwVVlJNXh3ZXZEb2tfMkw3RzFadEliZkdjRXNPZl9zN24tZ3FIdkpVRXl0UllpV1ZhS3NiNGhKMlBibm9nUG5SeVQxRkpvc095Q21GdmI0eFNtV2FVOHFiOG05WmFXenJENHh4S2xOa3c?oc=5",
      "when": "2026-12-16 02:00",
      "ts": 1797386400.0,
-     "flag": false
-    },
-    {
-     "title": "Royal Bank of Canada stock falls Tuesday, underperforms market",
-     "source": "MarketWatch",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVTJhNGdkV0FwOEdOUnZiV1QzRTY1RW9GODFHbi1aZERycG1GMXFPTWpPNjVjVmFzZzZ0VE5fdUVTelR0X2tLQ0VNSnZJem5ZSzRyMEIxMHp4d3gwN2hwN1AzTnBvdlNRV1NDbXBYczA2VjhaQUpiX29jYVU0YjBDaWNKSjVuUHl5SDF3SGNRcWJGaDJtMWphZmFSVWlXRVlYOXphSXZlUlVwa1BEUHIwS1dxRGZqWFU5SnBFcnV3?oc=5",
-     "when": "2026-12-15 21:35",
-     "ts": 1797370500.0,
-     "flag": false
-    },
-    {
-     "title": "Bank of America, seven other banks to pay $408M to US cities in muni bond case",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcGI2ZWc3N1pxZE1QQ1k0cUtaU3ExS0JMYnlhb2ZQUExQamx2a2FrVW03eTNRaFBKZ2w5dERNNlJCcUlDc1ZCX2NCSlpnN0p4cUhVeDZhV1NsT1Jsa20wSmtlLUwyTmlDeUt2djMyUlNDbFdkZ2l2SzRmOUZqbGJrQjRnZmY2N0c4MzJkb1l0R0NGQUV5TC1sajAyREg4MlpnWlJaWW1vM05oeVJHcnpkcmZRd1lneHJNQ1BKcGlKaUZHTVQyeGxtMG5PeExQcVZ5dmF1ak5n?oc=5",
-     "when": "2026-12-15 19:54",
-     "ts": 1797364459.0,
      "flag": false
     }
    ]
@@ -954,6 +946,14 @@
      "flag": false
     },
     {
+     "title": "Bernadette Linn Visits Guangzhou and Shenzhen",
+     "source": "AAstocks",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUjV0b2RVdEYxbDZmM21UNDljcl9vSm5lR2xJOGdrUlkwcUstRXBQLWJ0aE40N2lLaFNkRlpYaTgzNHBqM3VpNGtCLXVjeDVVMzBjLTNacVQ5RUg5c2dOU2pSR0JhMlU4LUtoQXVCZFFOLXJWQVRjeGtLMjNfM21UVGlTRllNdw?oc=5",
+     "when": "2026-12-16 02:17",
+     "ts": 1797387420.0,
+     "flag": false
+    },
+    {
      "title": "YUM CHINA (09987.HK) Repurchases H Shares and ADRs on Monday for HKD8.51 million and USD2.7 million Respectively",
      "source": "AAstocks",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa3F5Z0V2ajFVUloyNk03ZFp1MUstSDB6RzBSOGFDOEM1VjQxNThHYXZjbFpGOFhRRnBtSzkzTmEzdzNNRFdfdkpBN0tEcmx5a3FmZTBJaHhsaVpoTGNWNUpxYXFDbURkNlhGbU40TFQ1RXRBQldxWVZnMkkwSzVlMGx4UVN4QQ?oc=5",
@@ -975,14 +975,6 @@
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRlpPOU1fNW0yMzFjMmEta2YxejhPOVNxREJEMWtENDNudE45T1ZycG9aUWhTYzlmNmFGWHB0TkZaUm9aSmp6VnJpUjZqbm1zYi0xYnd5X0hKZW1XaWkzWFdrNm9rT2Viai1FNGFBbHpQdm5zYlJTbTUzZDJ1YUpDSEtJckpIQQ?oc=5",
      "when": "2026-12-15 02:14",
      "ts": 1797300840.0,
-     "flag": false
-    },
-    {
-     "title": "BPCFF Stock Price and Chart \u2014 OTC:BPCFF",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YV3FCRkd2a1JTN09ES1lYbmtfQW1ScWlRd3J1ZWN1U2RiZEs4TV8xTkF5WVdPN2VmU2thU0w5SDQ5RDZhQ0lwN2pCUEVNYXp5SzlJY0FPUUVOZw?oc=5",
-     "when": "2026-12-14 20:55",
-     "ts": 1797281751.0,
      "flag": false
     }
    ]
@@ -1042,43 +1034,43 @@
    "deep": null,
    "news": [
     {
-     "title": "HDFC Bank to Paytm: Bernstein sees 16% to 43% upside potential in 5 financial stocks",
-     "source": "The Financial Express",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORVdna2dLaDlZdUNJM0hpMnpuMkxrcE5RZ3lUM3Zpc25vVG1Nelp5LWM0ZnV2SHZVeGtnR0oxSGVqVnlkcVpYMHVBSGtNS1V0T0RVOUdFeUlpTS1KaDRDSWF1TEd5czYxZWs1ZGxLekNBamVRSTMwNDNXY2czenFfX1FsN3JZSGViUjlHUXM2MjBXN1NPNmVnVzlneTVzSEZqSWJrbW5SUFkyVVJBeXZYNkEtNFQ2TzRTVDlpUW5fZU52WkJxeHRlRzNB0gHQAUFVX3lxTE1YRjJhemlfcTlQdVFPa0tKUjdVTlFZd01CQlh4aWtKdWVrZGhDbno4WTNIUjJFMy1NckprTmMzNHNzYTltSllLLUNaMU5Bb2JtUzY5MWZjUjlPLTdFTVQtUXBWZkVtOC1ndHJReHNmM2FLbWVqTEsxNDh0cGw5NjI1ZTJKbThKNi0temxuR3dUSlRFQXFKYWUzMy1xcUlsM19CUzVYTzlpRmgyZDFKX01xamhkTXlBZXA2clJuem1nY2FEZmxqb0tZVHZ5Mkh4UVg?oc=5",
-     "when": "2026-12-16 07:08",
-     "ts": 1797404887.0,
+     "title": "Central Bank of India holds analyst meet with ICICI Prudential AMC",
+     "source": "scanx.trade",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMUR3WEFTNG9nOGhEWS1lTWxvRDJYUEtjd2tVX1VEc2JpMy1OazZZSkZaNE4xY09BMmd1SUk3YTFtNTZmQndvMEszaWZSRUpSMjlIZERBNXRGdXlzMEY0RlB0OXFHeFVkMEdvcW5UNmxyYVRyQ0laWDVGN1pyZnFmdlN5OTRQc1N1aEtfeXNGYlk3Q2VqVmF6ci1WMzh2eE9ocFowWFlZVUZMSEo4OXRfUDBKSnlNdw?oc=5",
+     "when": "2026-12-16 09:20",
+     "ts": 1797412804.0,
      "flag": false
     },
     {
-     "title": "Is Your ICICI Bank Card Affected? Free Insurance And INOX Benefits End On These Cards",
-     "source": "ABP Live English",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObE1DTG82ZFJteEttMm9ZNlRqRmxqcVZGTUoyX00tSFp2bzNyS3RMZ0JiYUh0TVRXTHN3dUJSLTRyVDhwS1JidEFTbW8yR2ZkY1Bicy1QMU1xMEx2djFiUGNObWt0OVBQRnRscE9UdVNiU2lnb09FdG81QUo5MTlXY3VnME9IZThtYmlrTzNZMmY4VFhIRWF4UjBOT0RZRUhlZHVjNS1qSmxadzR5RnN6R9IBtgFBVV95cUxQa2E0eWtDQTZna21UdE1sbzN6RkRLdjFFbnpqN2VpMERBMWN1SldsM0dQbmdxUGM2TTVtdWZ1NENnRFlXQXltbzNBbXFJcE9HOS11YzJiSGc0MUZmTXF4WkhvZzJrUkhtdnFuMk1LRUdtSHZMakN6TGEyS2lYU1FEd3JUTzJMRzJNT1ZhU3Qxc1pCRkFUYVdMQWdod29HVWs1TEI2Q21JalZGU3pIY3lMbm5RQlJBQQ?oc=5",
-     "when": "2026-12-16 06:05",
-     "ts": 1797401153.0,
+     "title": "Bernstein sees strong 2027 for Indian banks; HDFC Bank, ICICI Bank top preferred picks \u2013 Check target prices- Moneycontrol.com",
+     "source": "LinkedIn",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbUNnRTAxbjJnZW84Q09TOHJyeVVUTGpuSEFZUXI2ZFU4bWpJenJ1NVFMaGF5YmpQalZWdXNmT2VWbVFzMGZ1WE9wM1pyT2dIbk1MSDhpSXZQRjk1RzVrcW5FNmhrWHNlTTJwekpPZEotSU1iR3JibHVra2ZyVU5GaWR5M09zWi1tOXpzbksxb0t2LVFnVEc5SFRSLXBSWmUtaXM1b2Y2N2Y3NmgyRWFkVlZieDQtUlVKNEp4RWV3?oc=5",
+     "when": "2026-12-16 09:01",
+     "ts": 1797411699.0,
      "flag": false
     },
     {
-     "title": "Recalling 2026: Abrupt exits and unexpected events \u2014 a year that defined HDFC Bank",
-     "source": "Moneycontrol.com",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTlVZUDZSY3VnTDBPVHpCRE1aSHRtOTBTdjY0eTBaZDNhTEJ0NkJSWG5DUHJTMjhESGFfaUF2N2lnYkE4TmF1d2VNRldHOEhFSUdWRVZqTWR3OWt4bGY3YjVIUXNvSW1tVjlNRnJPblM0NllsbjJWcWszeGNHcVVka1E0X1dibDdsMWQ2SVNqM1d2OUlzSG9OXzFqOFV1WXo0eFNfMVB1NUt2SHpVUGtoV3g0OURQQXJwRWFUTG1lYnZQUjhpLVVuRjhRT0I0SjA4SFkzTWNtODJQQdIB3wFBVV95cUxPSmxjbTREZG9sZ1FSYU15TUxLaVNMUUljOVZoRExKT0FqSUIycFJLa2VfUWZjZWJvcDZ3SVdmeVBMcDE2c2V2TjAwSkFPMW1uUncxSTlxMjdQOVNYTzdLd29EVUtxdTFjNnBMajd6cFM4SGY4Q3pkVy1jUFNoa3h6N2VTS1loclhUVXJDUlVsYWRsTWxZOHpoRVBqMWg5UkRBMm1RWHloNDBnZ2YyVnlMelpTZ3NpcmNLc3QzWlhLY1c3TFJmZ25NRjhMVTN6cnIxTXJVeE9iUndXR0FoNlJz?oc=5",
-     "when": "2026-12-16 05:41",
-     "ts": 1797399700.0,
-     "flag": true
-    },
-    {
-     "title": "HDFC Bank, ICICI, Kotak, Axis, SBI, IndusInd shares: Bernstein's 2027 outlook, pecking order",
-     "source": "Business Today",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZXdwYUpuQllPTUlOUVIxS1RaYm1WaVhpZ2M0THFqRmVyTkZmYjhONU1DRTlKZFBhUXdFZGFjYmJIZFZFSUhLOFBYVFBZajVzQVpja1VxU3p3aFpnaVFUMk5wUDdRSU1HNm1zWHpOeHZqMUVnTzBnSVFtaXc4eDlxdzRjVkJCZ1lCRktDbnRqYko3aXh5Qm1SVDVWazVRSmdkUGx2Nmp3aFkxRmxqVWZLNWFhcXRCWklFaldrc09JRk80NG41VlJ1cks2X1d4d2E5U1plV3QxYWJkUmVOeUppYS1Fd3B0QXfSAewBQVVfeXFMTkZ0LV9EcGxjNVZLeTQ0dUZWNV9MaEJ5T3kxbUpVX1h4NXZOcDlSUjFib2d1QTNsbFp5Zk95MFFuY0hjLTFwZFJfX0RuUzhwWjRKLTdZU0E2OGdoOTI4V2dBcUFfOXAyRGQ3Unh6blctRjdpVkRmamU3cjdkeW1HazdXMmdlNVlZamp3cU1Dd2kxVW52VWFHR1hHTEY2VDBZS3ZLZ1lkWkZqU2ZQcDVUWGFmNUZ2c3Y0SHRVcDdIcUZ6VXFkQXZwbk0weGx1OGtIWDE0UnpwT0UzYmtBUE1aQXkyRFRaRXJSNTl0S1I?oc=5",
-     "when": "2026-12-16 04:04",
-     "ts": 1797393897.0,
+     "title": "Bernstein sees strong 2027 for Indian banks; HDFC Bank, ICICI Bank top preferred picks \u2013 Check target prices",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPRDVzc2ZmZ3ZwNFBKZkVDTEVGT2dSRWxtUEJsZ3hpZTFGOEZWaGotelZ1WDN3N21HZjJWYURLbEl3LXhGaU4xSFZvcWtLOWhtaTZwTVVWZ3F3X2l6NnUzQm9sTXQ3a3ZUWjZvT0F5LU1tb0JCVGlzcUlSaTd6T0xjSlJybWVhMDJHVGlRdncxVUgxeHA0dkZRT2hkUTVOUkJqTlg1bElVUkpzMTFEbUVCdUZLRHcySFB1OUlTT1pXVVFibWJnVlBFQWNCUVhldXFrOWVTVjJLR09ucDN3bl8taHVSVnRjZV9rYzZWekZsT0xVRTJPUVl6b3phcw?oc=5",
+     "when": "2026-12-16 08:19",
+     "ts": 1797409140.0,
      "flag": false
     },
     {
-     "title": "Sensex declines 300 pts, Nifty below 25,850; IT shares top losers",
-     "source": "Business Today",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNM1phcTI2MlFEcFNPUXYwQ1RseEkwaTlQRm0zd0FOOWVGQkpZOW1jRnhTQWlETEV3ZDdFODZuZVgtTGRGY2lUOUJFaUh0WlZPUEhyN2hJZmlUMUUxRzZfSC1sZXFyNXh6cmxFYlJTWVQ3azNXazhLU1RWeVdfTkh4cUJFS0Y3RFI0aWd0Y05QenU5Mi0yMUtMTVZZS1lyRWNoUVFQY0xFck9IMzJLMlZqMHc0ZXl3NGVlZGltUTFJWmlPYjBmcy1NWmNCQVVGak3SAc8BQVVfeXFMTTNaYXEyNjJRRHBTT1F2MENUbHhJMGk5UEZtM3dBTjllRkJKWTltY0Z4U0FpRExFd2Q3RTg2bmVYLUxkRmNpVDlCRWlIdFpWT1BIcjdoSWZpVDFFMUc2X0gtbGVxcjV4enJsRWJSU1lUN2szV2s4S1NUVnlXX05IeHFCRUtGN0RSNGlndGNOUHp1OTItMjFLTE1WWUtZckVjaFFRUGNMRXJPSDMySzJWajB3NGV5dzRlZWRpbVExSVppT2IwZnMtTVpjQkFVRmpN?oc=5",
-     "when": "2026-12-16 04:00",
-     "ts": 1797393640.0,
+     "title": "IDFC First Bank board approves appointment of two independent directors",
+     "source": "Business Standard",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNLXVYLWxWVG1pVXdoYUdwYWpfbjh0emtjdkdlM0EzaVpxS0RYTTNuRk5GSGxTdkNtN2xwLU9UbnJvb0ptWnYzQjVhUkhFWWpiQ1Q2anVHU0tYNVU4MDF0bWZMMkF1c2dKelppYnFpSklEdmJFRm1weXNFUXJ1M3lnSGFocE9Ya2M0YTdhT3NGQ212RUVHU29CRExfZzZEb0FJUUxTRVVrVGFkWC1yWTBybzhoWWJsRjQycVJNelNkaHJBVmFfNk1yUXJ4UFE2b3l4eDg3OVNsU2FMVVl4Y3hWY9IB5gFBVV95cUxPVDV4MjlDeTBqdDNiNW1TSFhGTTdpcHMzSktHS0VZbVYxZGdZMXd2N2E2emhKMzJ0QVpZc1k0bkNwRXI0anZFOHR6TEtKbTRZRWNSRkY3eVJVTzBpS1lkLWZlX0lmQ05FOHdqR3Jpc0ZtaTc5VGVxZ2Z6S3NmNUJjME12R1FJNTRtdkZDZnV6YVN5NTBjSXRreU9TUmZubmZLdFFYN2ltWDBKQUp1M0N6TXhVTDctWmlzRzFQZ2FTRUNhbkttTEZwRDlfWG93NW15QS1XTk94S2ExQUt2QnNvZ2I2bjlkZw?oc=5",
+     "when": "2026-12-16 08:08",
+     "ts": 1797408487.0,
+     "flag": false
+    },
+    {
+     "title": "Emerald Finance secures \u20b95 crore term loan from AU Small Finance Bank",
+     "source": "scanx.trade",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOHpFSXBEdlNHUElSTUVhWW9qTDVhSk1VUVM4Qmh4Sk1oS0I1TlZSMnpXTmhYTHpPN1NJUV8tWWc1MC0xWVVtVFJzcWpETElxNFN6TUxSYi1XX0dpUDNMb2VlelJoblVBNkNheHF1bDlhV0pnREtjZm56REN0OEZBZ25fREZBMDFTbkRYcGJOVXdOSjVMSWZoSzJiUHpsbnE1aWNwMHVsOTVPQ29BZ3Z3WEV1NUdsQ19tcEVBTw?oc=5",
+     "when": "2026-12-16 07:31",
+     "ts": 1797406297.0,
      "flag": false
     }
    ]
@@ -1097,6 +1089,14 @@
    "src": "https://www.copart.com/content/cprt-07-31-26-earnings-release.pdf",
    "deep": null,
    "news": [
+    {
+     "title": "Copart: Lower Cost Per Unit And Unit Growth Should Be Visible In Q1",
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd1lhYmlLOXgxYW9DVUQydDI4RWxLZlJDQW92WVBPMkl6RkdGNC1KVzNacTY1VFRFUTlnRV9wZjRPUTZ6LTFMY2lQb21iX3MwMmJJQ0E0Z0dXNFNCbENjWmJJZUR5dDAyZGF6R2Z4cGltMlM2VzJ2Ti1QaHlvWVY5bzNYVUNOTmlrR1R4T2tJcHBId2h3RE5hNWl5Q015UUJ3UlJQR084NmZkNHM?oc=5",
+     "when": "2026-12-16 08:39",
+     "ts": 1797410358.0,
+     "flag": false
+    },
     {
      "title": "Man Wins An $800 Convertible At Copart Listed As Run And Drive, Pays $3,002 In Total, Then Spots Tires Suggesting The Car Has Not Moved In 20 Years",
      "source": "NewsBreak: Local News & Alerts",
@@ -1127,14 +1127,6 @@
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSldkZmZzbDh4UzhLZ2RwUkh2Q0lyaHl5eDFYUndIZnljc2ZmemdsdXRfdm5Pa2hKcUVTZld4aWRqMTI1MjNKYndyMm1aSlhxUDhkZE00OHJaUWN4MjdrMmNHSG5SQ2VicWx3VEN0ZDQ2TFVQYzZtd0RXX3Q1SVFLWFRUR2hQajRyYjRRSlFrWm1WOHpvQk5iSXVKNTUyQQ?oc=5",
      "when": "2026-12-15 15:34",
      "ts": 1797348853.0,
-     "flag": false
-    },
-    {
-     "title": "Copart Stock Climbs 18% On A 7-Day Winning Streak",
-     "source": "Trefis",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcUcwZ3RfYzlVNWdqcG5kQXVtUV94eFc3VVBhcXRXOHpoTVlMRHhQRzcxaG1GNm40bDR3SFJobmlhV1FJYTF1ZFQ2LWZIUFVKOXpsUkZUT3FJQ0wwbUJ6cmRuTzVVby1GcklHY2puUV91TEU5OVZaVHltMXFScG8wSS1XbHBDQ0Q3elN2bUNpMjlNbElKemN2WmpRTTR5ZmphazNvSTJPZmpBT1MxeFE?oc=5",
-     "when": "2026-12-15 08:33",
-     "ts": 1797323596.0,
      "flag": false
     }
    ]
@@ -1210,11 +1202,19 @@
    "deep": null,
    "news": [
     {
-     "title": "Form 4 Valmont Industries Inc: Jennifer Paisley (Chief People Officer) For: 11 December",
+     "title": "Form 4 Valmont Industries Inc: John L. Schwietz (CFO) For: 11 December",
      "source": "Investing.com Canada",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaHYzV3Q4YVdKeVNXLXRjQ1NKZjEyNXpQQmtza1dYcGxPamwzMHl4bjQyNzVKaERKOGtuQjRiTGZWVWw5eUkzRm5yODIwYUI1U2tNWjRjUS12N0p0VDd4N1JMRktMb3pta3FpM2FvX09WTnNaVWh2MGVNRmtVWE5felNJZXBxUTRfQU9XY1ZITjI2NmxWTkhRSkhEU0hrcEZQalFUQWF2c1gtQlg3Q1RWS2lVYlhTWlYyQ0hmb3p4V2tFaWgxcVlQVVZuNmZrNVdQSURWNk5UVkcxRjNL?oc=5",
-     "when": "2026-12-16 07:17",
-     "ts": 1797405434.0,
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeUxRTFdnMjY1VGRNcU9ueVd3V0hIYjBPX2poUTBmeS1FNW0ydWEtbUJ0dlRnalh0RTFVdnhHakdmMzd6VzRIMjBVQmJuZ1hvVDZKUnJ3TEJmWlBqWThQWkFSeUFtWS1lWHpTaUd0SUJLRlZVOGl2VTIwd0txU2g2aVNGeFlmRTNHZ1RsMlhyYUNRQWhFUFFaX2ZKdmczWWNKeFdSWUxtX09yUTM3QUtTLUdlT0laTS1fbnRuVzZHcTdISklK?oc=5",
+     "when": "2026-12-16 07:37",
+     "ts": 1797406635.0,
+     "flag": false
+    },
+    {
+     "title": "Form 4 Valmont Industries Inc: Jennifer Paisley (Chief People Officer) For: 11 December",
+     "source": "Investing.com UK",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObktXUWdGMkQ4UERFeEg5THpYbW9GTy1hRXhWelBlTnp2OHFIczFza3VES3phNkZ0d0haOXlLLVgzb1BMbGtjLWRFbzlhNUJyXzlDMXR3QjlsTUxma01GTmVwTm9nejlmLUNZa19FSTRKMnVJYmVXR01kVWpMYk1ueE5wWGFmaXcySF9vZjhoajR6ZzFlRGFFZ3haWU5yeFAxMVZ2Y3MtRUZfbjRrREJsYU8xaEFPSUJDRE9MeXRMRy11c29mTWNELUNqdWxCbUNBS3F1NXFtZ1JhSWZU?oc=5",
+     "when": "2026-12-16 07:16",
+     "ts": 1797405360.0,
      "flag": false
     },
     {
@@ -1239,14 +1239,6 @@
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc0pQVEt6NFdpMDdZbnRQdS1ZaXlyeVNraHFwcldBT1lxX21Da25vOUUyaUo4RUhWRklELUg3a2pEMEVyUnJmTlRXTENucjliOXB3UEcyMEs1YmNpWlRiR1F4TGtZaVdUM25BeThtN0VqTHpYRll0aW5iNGljelZiLTRIQmFuNUxDSWlGTzlDRQ?oc=5",
      "when": "2026-12-15 22:38",
      "ts": 1797374316.0,
-     "flag": false
-    },
-    {
-     "title": "Valmont CFO Schwietz Disposes 78 Shares via Tax Withholding",
-     "source": "kalkine.com",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbFpwSTc0ZkF4ZW9DZ0FSWmxfLWZpZnMxX3JocFRpNWViLUNjOXF4VmZFT0VtNDJEbnZUY0dpYzNhaUh0TjQ4ckRnTjh0Slo5cF9va1lROTA4YnU5SUtIa2tjQUtvNlNpNlVIaERvY2tmSkZuWFNLUEhMUG1JdWREN3VzTW1hcElCMzJRMVk3MVNQOEtqOEZOejVYTk9GZ3M?oc=5",
-     "when": "2026-12-15 22:38",
-     "ts": 1797374313.0,
      "flag": false
     }
    ]
@@ -1294,6 +1286,14 @@
      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWmJfb2RXakhJQWtLRGhqTEg1cG8wZ2tsV1lSSDVZNXBQa1RGR0ZwaFFmYmRJWVZCUG9SNE91RGlvUnZMLU96eGk4U2R1VEpOdHZMMlhHVzlIQmxldm53MVRCUHBsZGtIbk9UbEF5VVc4Y19fM1pFUTVBSTYwdGtJRTgySHFLTm16bGg4TEJYenlWMlR4TWllNVpNOGFRM25ybkt2TkVLZzdkRDVuN3o2OVdTOG9WUmJpYjJoTEszY3I0WkpWdk9FbGl6bDBIcU9qRWdsU2QwRlJFOEIxWmZF?oc=5",
      "when": "2026-12-15 15:27",
      "ts": 1797348420.0,
+     "flag": false
+    },
+    {
+     "title": "Which Consumer Brand Pays the Most as Domino's Pizza (NASDAQ:DPZ), J&J Snack Foods (NASDAQ:JJSF), G-III Apparel (NASDAQ:GIII) and Interparfums (NASDAQ:IPAR) Go Ex Today?",
+     "source": "kalkine.com",
+     "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPYTM2dlRsaXlVazgtb2NhWndIdTg3R2diTnV2RFNxbHZnNWg4cndXdC1fd1k0QjVlX3BkRFpjZjVqV3lDNUk0N1NDWFpnMGQta3hKaW5rY05fNmhxdE5qdjZXTTFMZ3lBUkN6Mm9zenMyeUp1UmxBR3EtMFlyeWozXzQyZVVJcmtyNU95b3RrdGxIdEZmcVBYeDc2MFFDOWl0Y0VSRlJvay1MS3hMQVFRbFBUU25mQmU0djcwTTdseFBodEs3ang3Yk93Q1RBVlVMb1RnUVlCQy1iRVBEcVo0VzlISzk0ZXBab19faEg5YmxzRGxSRl9wWmZwbXRkakF0NW1KQVJ4UVZ6QVV3dmkyVkluZHlCZ293SGt4UmZuNUs4X1NwV2c?oc=5",
+     "when": "2026-12-15 15:25",
+     "ts": 1797348300.0,
      "flag": false
     },
     {
@@ -1345,19 +1345,19 @@
      "flag": false
     },
     {
+     "title": "LeMaitre Vascular's Trent G. Kamke Receives 1,456 RSUs and Stock Options in December 2026 SEC Filing",
+     "source": "Kalkine Media",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMEZmem1BWTNnVVlGbGd6MGJFbFZVMTlfREU5cThNMDFrTGViMURyY2hERS14T3lHcVh0dGRna0h4bllTYm5vMDJUZDZyRXl1ZDc3NExoN0VoQWtLYVJlMEZ0YVRwUkN6V2Y2ejlSM29wNmpMN3V0N2Iwb190RHRLRlNoNndDWHlGZV9NZ3dPcjA0V2FuMVdpdXJaODBuVHZ5TzcwWnYtUDZiZVpMckJxQlhZZkFLUy1mTlVrQWxGS241ekxNUGY1X1VwbWZuQ3ZpSTY3ZnFuZFRnUlF6?oc=5",
+     "when": "2026-12-14 23:00",
+     "ts": 1797289258.0,
+     "flag": true
+    },
+    {
      "title": "LeMaitre CEO George LeMaitre Gets 7,766 RSUs and 44,420 Options",
      "source": "kalkine.com",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYndKSTlkNmkyOEN5OGhaR2s5aHQzWGowWDJtaGlDQWk4TUxqSm9WQ0lxLVNZYkdReTJ0eDdUaV9rMzBPVHFfNGwwa0pMcHhOdWpENjk0d3RzSjJLSXhnOGlJcFVseG41cmFudTB0TjlwQm9TbUdSR3QwejVGS2FRbHM5cG9lMEZOUW5FdkpMeUxGYW5jR2ZkcDFKTG91UkhhQVE?oc=5",
      "when": "2026-12-14 23:00",
      "ts": 1797289251.0,
-     "flag": false
-    },
-    {
-     "title": "LeMaitre Vascular Director John A. Roush Acquires 660 RSUs and 4,032 Stock Options",
-     "source": "Kalkine Media",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU1lzMVd1T3laTmw2UFAtcUM2TnpJSUVnbWVZdEdqVW1lOFJfazlTcXRHSDRnMWxVazV5YUlYOGVGaDVUcGtRQlBMNmFzRTdnTnJJNWJPcHNlMS1UYjVQMW1GTHhGcFdscFVJWHRGREk4aU5mT1NmLV9PSkJ6TXZZS0pvZG9raXl0bGM0Z0t5VW9QN3NYOEF0OG1GcmpHV2txM1ZDU1JNd1VVLVVMX3IyZDJuaHlDNENtekFpYkw5cWEwS04wa0E?oc=5",
-     "when": "2026-12-14 23:00",
-     "ts": 1797289224.0,
      "flag": false
     }
    ]
@@ -1423,7 +1423,7 @@
    "name": "Alphabet (Google)",
    "cur": "US$",
    "px": 262.57,
-   "chg": -0.0203,
+   "chg": 0.0064,
    "buy": 65.71,
    "gap": -0.7497,
    "verdict": "GREAT - wait for price",
@@ -1521,11 +1521,11 @@
      "flag": false
     },
     {
-     "title": "Win Tickets to Legends of 60s & 70s With the NC Symphony - Foxy 107.1-104.3",
-     "source": "Foxy 107.1-104.3",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQkVWd3JCem1IamhWdXRpV0FiVEgyNnJiMzdnTmhiQ2VvUi10NVljX0ItekV2ZzVpVWJEN3Y3NlI2UVROYm5qdWNjRy1MbWZBNDRiS3QzeXpTSWwzSktoY2xWSXZkOHVINnFuWllaT1RkMU5YWkIwT2RLc2ZSdnczeEp6RXRyVGt6MlE?oc=5",
-     "when": "2026-12-14 09:04",
-     "ts": 1797239050.0,
+     "title": "Rio Tinto PLC Stock (RIO) Moved Down by 3.31% on Dec 14: What Investors Need To Know",
+     "source": "TradingKey",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdVQ1SVR5dmFPdTAzQl83VW9OU1pSbC1yVjJUZWZSQ0F2VjNPZ3JwcmdKQUpBd1BISi12aWdpOWVvMjdJeEFJa25CSkl2eFhaMEhSbEtwV2JRU0pGcUUxOFpQSS1uR0dpODFZcmU0enlTUm9rUGxMSVVFN3c0T0Y1bG1heUJaSEhIV0E?oc=5",
+     "when": "2026-12-14 16:15",
+     "ts": 1797264927.0,
      "flag": false
     }
    ]
