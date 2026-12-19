@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18 23:42 UTC",
- "usdcad": 1.4423,
+ "updated": "2026-12-19 00:47 UTC",
+ "usdcad": 1.4422,
  "portfolio": {
   "start": "2026-11-12",
   "start_cash": 10000.0,
-  "value": 10063.1,
+  "value": 10063.07,
   "pct": 0.0063,
   "bench": 9671.34,
   "bench_pct": -0.0329,
@@ -23,7 +23,7 @@
    {
     "tk": "ITUB",
     "cost": 500,
-    "value": 451.22,
+    "value": 451.19,
     "pct": -0.0976,
     "px": 6.73,
     "buy_px": 7.32,
@@ -190,11 +190,11 @@
      "flag": false
     },
     {
-     "title": "Aecon, Blackberry, Chorus At 52-Week Highs On News",
-     "source": "Mena FN",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcmtVYi0yYVM0VjZOaVdtbm54dDZsSExObVVjSGNsODg1VWlXVnJyN1hxRVR4NE5mWUhvV3JOZ0FTWkRnOTg0VkZLbmszWGw1bjBQYVE5OTRUWnJEQk52U3kwcl9yVjRIVW5NMDZEU1VmT3dBWEZ2RGlTckx6U0gwZGhRQnI?oc=5",
-     "when": "2026-12-18 16:32",
-     "ts": 1797611569.0,
+     "title": "Financial Sector Focus: What Could Shape Automotive Finco Corp. (TSXV:AFCC.H)",
+     "source": "kalkine.ca",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTlViY2xmaTRGemVEZ0dWWjVpMzFqZ1p0VUtPeVc4U1RHa2IzU194dFhJTndxb1pMTmp0ZzkxeS12Uk9LQTZ0Yll5ZGdEdENNUHgyOUt4TFF3b0pQTmVCX045eW1FWXV2YlJsR1o0SmZDT3VJZWx6TnhPOGF5TmRYNy1pQmhxUnhMWW1INHpHVXppemdRWVpUNkF5OEdRMFJyQUFVVFV3QTc?oc=5",
+     "when": "2026-12-18 16:15",
+     "ts": 1797610500.0,
      "flag": false
     }
    ]
@@ -692,9 +692,9 @@
     {
      "title": "GAME PREVIEW: 5 Things You Should Know About Clippers vs Heat",
      "source": "NBA.com",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41NmFtLTlabmFrZDFiSzJlOS1GNVU0ODdiVXJqU01LaWdqUVV5Vkpwbk9EMlUtdTFoU0ZhVEhkVGxCM19EajdIRWlndW9GcHpGaTBTMW1ZY295eTByLUV6bjB0TmVWMFVMa3RvUmZZRXRZWmFVZDBBNg?oc=5",
-     "when": "2026-12-18 22:26",
-     "ts": 1797632791.0,
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wVUdMUVg4bEx2bFZQb2RtRVozR1Y5dzNVeUthRTNvS19Id1JqOWtoRXB1ZkdXeE1aRUctTEk2UkJJZENkRVRjTXlZSC12X2w4NUlma2RSZEtFWS1FMHlJamxSOTByeWhpVWdYYlh3?oc=5",
+     "when": "2026-12-18 23:09",
+     "ts": 1797635389.0,
      "flag": false
     },
     {
@@ -802,6 +802,14 @@
    "deep": null,
    "news": [
     {
+     "title": "Best GIC Rates in Canada",
+     "source": "NerdWallet",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0eEZ3WjU5SzFOTDlVVzNDcU4tQTdyUG8xQXFmbU45UDZjdmMtR0tpa0tnVWR5S3ZkM0JKdldaUTJUb3VHWXAwNWw4MEdNQWRqYW1GRGUxMlN6Zk9GbU12aVZrRnlmeXJkcFl2a2x3QlNNWnV0ejU4TQ?oc=5",
+     "when": "2026-12-18 22:57",
+     "ts": 1797634664.0,
+     "flag": false
+    },
+    {
      "title": "Form 424B2 ROYAL BANK OF CANADA",
      "source": "StreetInsider",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQT25tZ0txMFJYSGM2RXM2RFZVUU5DLXNxbWRsTkduMXE4X3pONEUxSW5yWm9WMzlHeE4wZ1dlVHVoYXZIZHJpVVVmOS1EQ25TdDQ3SzRMTFFwQ2JXY3Z6MUVlTm0zXy1KX2hmN1cwS29JWUkxTnYzczdFamZoaGR5clVOa3paR3ljMjhpNEd3d3Y?oc=5",
@@ -832,14 +840,6 @@
      "when": "2026-12-18 20:42",
      "ts": 1797626529.0,
      "flag": false
-    },
-    {
-     "title": "Financial 15 Split Corp. Monthly Dividend Declaration for Class A & Preferred Share",
-     "source": "The Globe and Mail",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNakVnMmhaLXpDUVFCYUlYNHB0b1NiTDJ3eEwxbkxoRHBLQUdqazFVczhSQWJMS0xlY2xEWElaLXlvNmJ5ODVIMFB1WklCdXNuT3pmbk5aVlJrVUhSYmplUE1oTHo4MFVxcEJpRGttNTNHS0IwRlZKRFk5cGJtN0p2X3NzNGJxaFdxWEo2UzQ0NGN0dkNMTjRGMDBQNEU1M0g0TmphV1EzNjdNTURMOVMtYmJHd2wxa3BmcUo1Y0gyalhGbXh5WmFYdUtiU093elB3LWM2M2I3bUpSMEZINzFSUnpkbzNtTGhkWGVtOU5WM0NYT3RUclFyZG93?oc=5",
-     "when": "2026-12-18 18:12",
-     "ts": 1797617522.0,
-     "flag": false
     }
    ]
   },
@@ -861,16 +861,16 @@
      "title": "Logitech International (LOGI) Jumps 3.3%, GF Score 81/100",
      "source": "GuruFocus",
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUG0wTXlaVnVZaUlPb3k2RXc3ZVI0Z3JGR0dGMkkza0dVblhpSWpiQ3BDdXlKRXRJTkV1c3A4ck15VkNZT2VfalpIZWo2dWMwRFEyQ3I1dkUwdnZrZ25GYVBNamo1TVlyVE5RcVpnLVZUNWFQenE4WEtFRUtsU0oyM2hEY2NkUGJuN1lZVUVuclJMX1RR?oc=5",
-     "when": "2026-12-18 22:58",
-     "ts": 1797634715.0,
+     "when": "2026-12-18 23:16",
+     "ts": 1797635768.0,
      "flag": false
     },
     {
      "title": "Logitech G PRO X SE Headset: 7.1 Surround for $59.99",
      "source": "The Inventory",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR0xNVzRkU1h0RDU5R2VxX1JMb1BTbFZJNF9NOXZjb1c4UWU3YXlrMkZtcFZxLWIxTkRmSnYzbDE4R2FHSlVRc2FaV1ZZUDhQZDRpNjhQV2lCLXJ3SS0ycXlLbkZGXzBUYVNPZkdsUnd3R0Y3THBwOVNMRkFKWFFmQ19rejJ0aU1haXRr?oc=5",
-     "when": "2026-12-18 17:59",
-     "ts": 1797616796.0,
+     "when": "2026-12-18 18:00",
+     "ts": 1797616813.0,
      "flag": false
     },
     {
