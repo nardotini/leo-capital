@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24 00:53 UTC",
- "usdcad": 1.4365,
+ "updated": "2026-12-24 01:39 UTC",
+ "usdcad": 1.4358,
  "portfolio": {
   "start": "2026-11-12",
   "start_cash": 10000.0,
-  "value": 10110.13,
+  "value": 10109.92,
   "pct": 0.011,
   "bench": 9762.27,
   "bench_pct": -0.0238,
@@ -23,8 +23,8 @@
    {
     "tk": "ITUB",
     "cost": 500,
-    "value": 463.41,
-    "pct": -0.0732,
+    "value": 463.21,
+    "pct": -0.0736,
     "px": 6.94,
     "buy_px": 7.32,
     "cur": "USD",
@@ -441,19 +441,19 @@
    "deep": null,
    "news": [
     {
-     "title": "YETI Holdings, Inc. Market Cap \u2013 LS:A2N7XR",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5NV3c0bEI2MGtHdk96bnBpWElkZzEwc2hLcW85b3Axc0RWcHF5bTJDWEh2bDByd3BQcmhQeHlobElMdlpoZk0yNU9tN3NtSFN4cUVyblRTUk5nRmJhU0oxNnptbDAzWkZxemxNbXFlN3dxS2NWaEt3?oc=5",
-     "when": "2026-12-23 18:09",
-     "ts": 1798049348.0,
-     "flag": false
-    },
-    {
      "title": "YETI Maintained at Neutral by Goldman Sachs, PT Cut to $36",
      "source": "GuruFocus",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVXU3WFdLcXRlMVU3bGRoUjJnYUtKMlNhVFlIX0NOSUl4QTBKenVsXzlkdXc2WGFzbFRLY2ZfMlYyMXJYUVdqNzEzbzk5T2ljNHhVOVFXcU1CTVY4dGZpVWRraGVWeWdtdC1MQmFUZnQ1dGFmRHI5NmhOOW43Rk5wYjFIV0JqX0l4Qm5KRWpfLXoxQmlMbVpQSnRFaw?oc=5",
      "when": "2026-12-23 16:59",
      "ts": 1798045156.0,
+     "flag": false
+    },
+    {
+     "title": "YETI Holdings, Inc. Market Cap \u2013 LSX:A2N7XR",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNEVDTEc3eEpXTHJHenlBWnRfNVZWbmdBeXAya3dYRmYwV1RxMTdlbmNBTmFOMGd0Z1k5dU83UVpNMEhpeElmVWdteUR2c0xIRnpXS2NDSnJoZ2x6TXdJc0o1TEprUFlvTzNUVGVHbzk5Yzh3QWhXQw?oc=5",
+     "when": "2026-12-23 05:01",
+     "ts": 1798002093.0,
      "flag": false
     }
    ]
@@ -489,6 +489,14 @@
      "flag": false
     },
     {
+     "title": "Ninepoint Partners Announces Revised December 2026 Monthly Cash Distributions for Certain ETFs and ETF Series Securities",
+     "source": "The Manila Times",
+     "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQWDdndzdwOHNmSDJCbThsS0VoRmRqRW5PVWtnUWItWVRydF9ZRWNnSGhiYjRnRVkydG1ZOGpST3lKYVdxMDYwTHlFM0hWQWtIcjlkNXJrcnI2dkhhX205dUY4TWt1VTFRZll0blRnc0JaNVRpLUNra3dzT0k3ZHlkWG1JWVR5LU5aQzNaQk5lM2g2MVRYM2ZqcXZ4TEg5MUNiQ1FMVjFZRmxWNDFnbGpIYmxnVVpQQjhzR3k5Q3h3aE5lNlEyRnlNZzFyRXZ0cDhWbnFhaU1abF8xYWlHb0MxRmpaQ1M4VkxwQjY1M0tLeEhsNzhNdjVTb1dIbmsyaW9zYzNfcU5McFhoMjB5MTZUczZxOG54d01QSnVUbjVuZ9IBpAJBVV95cUxPRXh2MDdwaVJBSDU3RlVkYmJqUkhqQ3BqZktBWlNDR2o2c1MtOEZFa0dSZEQwbmR3MDFrcXlfYlItbnJicWRFOTc4RnpYd1BaRFM0T3F0Wi16blRybVZVd0Vra1A1c3VSb2hXYVdXN2VUSDdtUW9QNkRNZ2M3RlA3YS1SeFROUmtTaDVVWTNqbS13SEVhMzdlTWxHSmVnbm45YndTQnJXUnBCN1NkcDRQdzNUdkMzbm1tVnd4Vnc3Z3pvc08zeWE1c3lsNlFFR29FMDQ3MHdSUnN0SHpUQkdMMFVvSlJEcDY4dEJLOFgwWGlyTEN0X3VTZHhpR0Fna0NPSnJ3MGdlcEdtNmpUY0UxWkRQOHNMSGxMSFNpcTBhbU9ka05f?oc=5",
+     "when": "2026-12-23 19:50",
+     "ts": 1798055423.0,
+     "flag": false
+    },
+    {
      "title": "Canadian Natural Resources (TSX:CNQ) Tests Undervalued View After Lithium Infrastructure Option",
      "source": "Simply Wall St",
      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMjJrYXZVbnFIWlhDNHdWNmV1SHN0VzgtRTdNR2FtdnZEa2hRaU5vQkV5b0h6THdBWTZreGk3N3ZGNlVYaWVqRDNvNFFyYnV4OFl4UXZuWGZhMXlVODRFc0c3VHMwSDNVSUFUSU9VMVptczI2c05MQUxkc18xRDhFbVlua3VsNkJxcF9YLU1EWjlScVJkWUZFNVZfQ00zaVZzbWxjM3ZaTFJrUzZ2Tm10LWVhSGUtZXhENERHTC0tT0ZQWE90aF94Z2xzU3FZYk1zOE9VRzVjSmhqT2tleVBj0gHkAUFVX3lxTE1hNWo5T0NvaVNiWC13Q2hsd1VFMll3Y29jeTh6MFNRVHhhRk9LLTJnQVViZjlzZDZyb25JUGFpZHNSVE9IY2Q2R0tEbmhsb1ZMeVFSeHpvSUJzdGk5eF9iUXhJQm1jc0tBQWgwNk9ldXhubHlmY3pMOXRWOS1RMDU2ajE3dDFJVEwyei1VYUZicl9TS05KYjFscHVNN2ZiN2xBWDZ4STdXZ25RMFRyMDdpeDZFOFJlOGRMcWZPdXhOeFZYM09JejFfSmxSWk5hbXBHM2NsRGtFV25xQjhPb0JxZEN0eA?oc=5",
@@ -502,14 +510,6 @@
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTVo0aEpvSmg0NkE2QV9oVERSY2hfZUg2T1hwS2pkOWhWV0lTN0xUV1cybTVQcVdqdE01SHRKaUhKU1AxV3lJeWk2TFVYMEdYY0dtUDE1YXJNQmp1WnY5a2RicXlZTkFRWlFtT0pWWnprNzBSMDhwQUpzTHBZSkdXczNDVElaLW9wVWEyWmFPV2hCRXZrY2xwVTRIaDlKSU13NUF2QVFiZzFST0VEQXM4aXlGZ3c1RGQ2SGRR?oc=5",
      "when": "2026-12-23 18:31",
      "ts": 1798050673.0,
-     "flag": false
-    },
-    {
-     "title": "Canadian Natural Resources Limited in Focus: Long-Life Production and Commodity-Cash-Flow Balance Shapes the Next Move (TSX:CNQ)",
-     "source": "kalkine.ca",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZUE4QTd1SFhPcWlHc1hlS1V1SUhKY3dWbDZYMmpyeC1QckF0bnRrS3BzczlOQUpXLXltbThJR0xzVkg3dWpGbDBwdC1yRHJYcENiZU1JLTZmaW9zWjE4b2ZsS3hXOXk5ZGpISUthNmxtUnhXalIzenhlU1ViSDVDZWsyQklvXzRGdlh3Wl9ueVQ0REFnYVdCMzFaVUExRC1nSnZ0MnREZXRkNFZSTGMwTm9pMHdGMlMteWZ6ZG5CTUVPQ21MYVUyX2VpcWwwMTA1bHhRczJLZjM3ekpaOFNtakdJOFFMYWFRQkJz?oc=5",
-     "when": "2026-12-23 15:43",
-     "ts": 1798040580.0,
      "flag": false
     }
    ]
@@ -585,6 +585,14 @@
    "deep": null,
    "news": [
     {
+     "title": "AAON, Inc. (AAON) Options Chain - Yahoo Finance",
+     "source": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZUM4MFptS1ZZb0MxbnMzQXdiVXktMG5mVjRZVk44NjdoQWJ1dG0tMkxPM2hoUndkQ2pVSXYxa2NqS0JYVC03NmRBWXVDblRhQ3FNODNOWXZvSjhrWmhHbVZHdkpyb3AtamJ3b1ZiRkZFMjJoQjRpekNtUUp0SnNLRnlwOHdYR25TR2dVYlM3ektvUQ?oc=5",
+     "when": "2026-12-23 02:01",
+     "ts": 1797991265.0,
+     "flag": false
+    },
+    {
      "title": "Advanced Drainage Systems, Inc. Market Cap \u2013 NYSE:WMS",
      "source": "TradingView",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QWkFIbXo5VXpudzRRelJQb2V5QjQtQmpEcnJRYU8xaDNZblMyWG45aGZpUUg2MjJNc2gtZU5jWGludmxNeTRBVUlvSmdKS1otUGhHcnJnWXlKWVQzOTExNHZkdXFxbkpNZ0tjdzdsVHZRXzhUQ0E?oc=5",
@@ -647,7 +655,48 @@
    "story": "Revenue +14% to $20B; AI-agent disruption fear is the key watch item.",
    "src": "https://investors.intuit.com/news-events/press-releases/detail/1320",
    "deep": null,
-   "news": []
+   "news": [
+    {
+     "title": "GAME PREVIEW: 5 Things You Should Know About Clippers vs Warriors",
+     "source": "NBA.com",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyXzNyNzdqcFc1bWV4cEFGRWZMRmpsd3hUMWVreHRvVS1GYmtkRTVoMWxic3U3Zk56NlhHd0R6elF0eWREN0ViUXVTT2NKS2FRSEhyMDJpakw0dFFYYUdSSElpWUhUVFBPUHo0VjZTYjZOb00?oc=5",
+     "when": "2026-12-24 01:16",
+     "ts": 1798075017.0,
+     "flag": false
+    },
+    {
+     "title": "Intuit (INTU) SVP Lauren Hotz Sells 1,628 Shares",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUm96Y0szcXZIWF81cHlUT3AtX2cyanBBcS02N1dhWERLZThheU9pR0RBZkFRVV9rZkpUajM5cEt5aVZkd05QYlN4NnJUZHNKYXc0S0h6UE1PM09waWI1Z1I2dWIzMU5lY0MtRkdyRUpnMnppaWpGdy1hTUpabEE2TG1rRzVaQlpVLU82YQ?oc=5",
+     "when": "2026-12-24 00:34",
+     "ts": 1798072477.0,
+     "flag": false
+    },
+    {
+     "title": "Unrivaled Comes to Intuit Dome in January",
+     "source": "Los Angeles Sentinel",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPZ2xyaUZzdmtIWHhzc2NtaUJWLVlHdXEyT0lya3lFbU1ab2I0T2Y3N0lIQUY0SGp3QVBwRDhwc1dvSVNFTWJBLWdUNkEtQVFidFRMMUJaQ1FpS0gzTWNBU3hnNlVORXdvWDNSXzdqTjNad2txRHZBQQ?oc=5",
+     "when": "2026-12-24 00:33",
+     "ts": 1798072391.0,
+     "flag": false
+    },
+    {
+     "title": "Omer Adam Inglewood tickets on sale at Intuit Dome",
+     "source": "TicketNews",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc2ZoVFVEMnZ4eXJZak5LY2N1TVBjZ3R2Y1NYZXYxRVdaaVctSFdZYXlEZG14SG5OTXRqcVlzWkZ5N3I3OG5JVXlCbjh6Y1hwYzg4NTJOUGZhN3R6eTVOTEtuMjV1NTA2RmpLa0hRamlPSjAwY1Y0alQwMkQydXZMOVRZc3N1MXljT3FUbEVWcw?oc=5",
+     "when": "2026-12-23 21:44",
+     "ts": 1798062255.0,
+     "flag": false
+    },
+    {
+     "title": "Intuit accounting chief sells $449,584 in company stock By Investing.com",
+     "source": "Investing.com Canada",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOEQ0ZGlBS0dqX2hQcTFpdHdVektFM2Rfbzk3elppX2Z6RmRqTDFNVFVqQllyYXZtaUp0cjNwR2xQbEN1eVQybzFFdWR2RE9YTm9aT2NuYzlRbEZ3YlBpMHBrM0wyYmR0YV9KWFl5TjlCaW9URW15NWpCQldEY05HZnVsRjM0U0F4OFI1ZlBoTWk1RFFUUjI2THRXMjZERFU2LWJ0eEI0bUZCTU1yeXJQVWtwZlo?oc=5",
+     "when": "2026-12-23 21:27",
+     "ts": 1798061268.0,
+     "flag": false
+    }
+   ]
   },
   {
    "tk": "CM.TO",
@@ -720,6 +769,14 @@
    "deep": null,
    "news": [
     {
+     "title": "Royal Bank of Canada (TSX:RY), Why Is It Drawing Fresh Attention?",
+     "source": "Simply Wall St",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLVBZVDEteWh0RGQ4V282ZnJLREVwQVlrbmYzVTVJWjFxNEQwaUZDSy1wVWVTZ3FMM2hsMWVKbE5mcF9INGpNdFhiNHlVRFdhc19iQVBHR05xeDBYMHdjc2hvVzdsVTFuMXJERjFuTmhJSkRpWmx4UElTUGRfNzA3ZDBSLWhEYVNfTUsxYnRfX1p0Vl93NXhSZVl0NXlQNUQ3TzFhZlJQaUJrV2FtUUVuRmNISGVKZ3hacjVGdkV4WEpXLUxJVGVWeDJ5QWd6WXA4V3B1UNIB2gFBVV95cUxOekJJTTV0aVNNeUl2QmhCaFlKdGRORzMzRmVXdGpBLWJaRi1fb1JlNHRmVXBlUllydk5Xc2w0aWFWRmExZk05bDV6YzdZVkdfWjctUU5mOUZIWVZXX2RaVmhIdEREUHllemRIb2JxWnk3dW5QRXBsQ2xsd2d1N2xNZF9qeXdSbngwVVRvQVVwN3p5Zkd0V3N6UFlNOV8wRGc3YjB3R2gzemZaeTZpWEZhYkNLa1lHZEdpYW83ODBGUzA2SF8wUnRESV9SNklaMzd2OWI2S3I4bjVzUQ?oc=5",
+     "when": "2026-12-24 01:11",
+     "ts": 1798074667.0,
+     "flag": false
+    },
+    {
      "title": "Royal Bank of Canada stock rises Wednesday, still underperforms market",
      "source": "MarketWatch",
      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZHRob3JhV1h0dGFqa2pZZjZNTURJNHZ3c3AtM0hMbXdRMHdFUlNfaUZ6LUZTTnAxMVZSWFhUN0MzWXBmV1FoWTVhSTRZWDJHNUNUbXhfWGpFMURDSlFiMV9rLUFBcmZJaDZna0RrTmRRUV93bEh5Z1ZobEZFdjRiUk5zc0c0S3NiQ2JqNUxIaVFuQXZtbGZrOWc1OFd1YV9kN0p1bk8zRlk1VC0wOC1sZ1Jxd2VPVGw5OUlJekFhVVJocGgyWkYyTQ?oc=5",
@@ -749,14 +806,6 @@
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRFd6SlBqSlpvemowT193Yy1MM05UTFZZZVluenFJci1hQjRxRW13RkhEWTk0X0tTNEhOX3lKOHhENURIVHFabVdSTkJJdXhOalZpOFMxX1htQUlfZGNQVGh1NlYwWFpLdnBRQUk2bFZMTHlYcUhpbmVhMVFFME5wdnNGWlBrTDhncV9XUUJpWnl5QW82S2RPX1R5MmVjTHc3ZHdnTlFfMmV4SENuWW84LXEwS05jQ0VJLTN0SHY2WQ?oc=5",
      "when": "2026-12-23 16:06",
      "ts": 1798042000.0,
-     "flag": false
-    },
-    {
-     "title": "Christmas Bank Run: Canadian Banks Run Out of Cash Days After Government Tells Citizens to Hoard It",
-     "source": "SilverTrade",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTWRucV9IXzVPeGFpamRPdi1nWnRQWU9WSndCdTdXTWZUY0xxOXEtOGtkbkVySmdCaWE1Ulh1dU1qUG42QkZUNEhXQzZhVUZnR1hyYjl1eFk5ckRQMDJIRFJXam9QNWk0QmtjcFY1OUR6bjF2cEIwU1A1R29jcURvMW1RS19TM292b1ZNYnFzdkhiNEVCZ25SMi1vLXcwUF9JMDk3cEotYW9TWkdISDZxRTJ4dzgzOFRPZDNHRF8zU1FnaWNBUi12QWtPS01VQkgydUE?oc=5",
-     "when": "2026-12-23 15:48",
-     "ts": 1798040938.0,
      "flag": false
     }
    ]
@@ -841,8 +890,8 @@
     },
     {
      "title": "Ruby Tuesday shrinks its footprint again with 60 more restaurants shuttered this year",
-     "source": "AOL.co.uk",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOHM2X3dPdk1pUDJPQTh3OFRpWWcxbV90bURXTVI4Um04cnB6ZkpXM3BEczFBeDRTRUFmQ3pPREgtNVJZVF8wRm9NcHFpNVpWbWpGSXkzd2VKZGlUOGVDdFV6ajh2OFUwdzRQcUJjWlhYa2wxNEFfeFY1NzEwbFo3cFRuY0ExWWVSbEE?oc=5",
+     "source": "AOL.ca",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVHQ3TXhHbkxmWTlucktOYVJtZ0dSVFR3YVFRejR4Wk5xQ2RZTEdGT2NteW9jNHo1VGRoNlljMENqUlpUVmxvb1hrdXJFMWkzYmJuOGlJYXl4TUF3bnNjMzFRdGM3RDZweTZ0LU9TV21CcmwyNVFwd1dNbWcyTGV0MmpBRjZfdw?oc=5",
      "when": "2026-12-23 14:48",
      "ts": 1798037280.0,
      "flag": false
@@ -864,11 +913,11 @@
      "flag": false
     },
     {
-     "title": "G Sachs Cuts YIHAI INTL (01579.HK) TP to HKD21.4, Reiterates Buy",
-     "source": "AASTOCKS.com",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tQnVEelhsYzdaZzZIdDUxZmlFM0ZjMlFwUlVjbGRDdEJDVzRnR3BGUldOREthOHI5M3pSRE0ybzN2YjE1N3JSakZjWUJOdXR4LWFZcFc2aUEzbzhIbXY1Uk1vSnAyMW1Ua2Jkc3ozc2w?oc=5",
-     "when": "2026-12-23 03:37",
-     "ts": 1797997020.0,
+     "title": "Who Owns Pizza Hut Now? LongRange Capital, Not Yum! Brands",
+     "source": "Digital Boom",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwMkhwUlExNXVocWQzc1hPbk1LMW5KNng3TVF0dko2LXlKZVhBWVNNTlpxR2ZrT3JsSjQzRERLeWFVQUQtVm1wZ0hUWUNsWlNlR2NrekdvNktxZng0NUhWbnpLdw?oc=5",
+     "when": "2026-12-22 19:40",
+     "ts": 1797968418.0,
      "flag": false
     }
    ]
@@ -888,19 +937,19 @@
    "deep": null,
    "news": [
     {
+     "title": "Bank holiday today: Are SBI, HDFC Bank and ICICI Bank open today on Christmas Eve?",
+     "source": "The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQcnhaNXF3aDNzSzlOUkZnUE5jdGVOVExhS2haUms3cDJadkdrU3FfYmhpcER6d0RQWVJqdzdXQ0l6S0Y2aUU2SnBwWktnR3V6cHkyNFZZOU1NZE5wVUNMZFFrUlRpUDVFM1l5OGhCbGNTdzZlbHFzSUk0c1BXV2hfTWhiTlRDZnZXUzloeHJCVWI3SERjdm5wWXZ6NGJJSXlfaG5qcXRQdWFKMFVYcUVGVjdIbGloUExxMHhDQkgzWC1YeTBrcWlJSGlZbkZobHpGRElMYmJyYldUSGFuekxuREQ1cDNaZmIxMlZRSU1jVWRSZ3k4ekQ3RkRJM0V4cDFZbjVyUEJHX3k1ekFCbTU5VWxR0gGXAkFVX3lxTFBuSjNUdXhqYi1hUGdnSXQ2dXAtUkVnNVd2cl9uNVdLQ0p5NmJnbXpwMjB1MDF1SHNqSUZZRmxobkZYME50RGxGaXRwQWhTSmZWOVpqT2VWX0thbmNmNmM4YkQxRzl4b1JhS1FaY25XMWMzNDVfMm5tSFhxWG9lMkhDUDF0LU5IQ2FMWGhQMWk2WE85bDU0N0ZNUTN5RE1lNEQ3WE8wNl9LT2NKNG5YVFQwblJ4NjNFcUZrczhXX1U0NkVBdTZvcVRaSFRNSWRjTE9wdkR2bmRDUnpGUjRXS2U2TC1GYmUxYURjUXU1VmxkcE5YazVaN0xCN05VcTJSOWZxblN6U2c1YlZWLTBQb1VXNGl3Rjhpdw?oc=5",
+     "when": "2026-12-24 01:30",
+     "ts": 1798075800.0,
+     "flag": false
+    },
+    {
      "title": "January 2027 Rule Changes: 6 Updates Affecting Bank Accounts, Income Tax, LPG and Credit Cards",
      "source": "LiveChennai",
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VVUdXS21mQnFBeDhyT3pMQWtsZ0FUWnhtejdxTE5jTTl2VldKNWNKc0lVNG56amZyM3NwbEVUcW9LQkNBeE1IenhTQ3hScUF4bmExTmd1WWZCRFZYV0hQRm95YUpLWFJkQmtPNy1pNXQ1SWJRUkRqUWVFTQ?oc=5",
      "when": "2026-12-23 19:20",
      "ts": 1798053654.0,
-     "flag": false
-    },
-    {
-     "title": "Nifty Bank Live | NSE Nifty Bank Index Today - S&P CNX Nifty Bank",
-     "source": "The Economic Times",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UWDgzbm9jRDVIMnYwdGNtY3NVVjdsSFhob2hXLVl1dDItVHp6SFBaaGY5M2NVeGszYm44bVVPTWc4bXF5dDU2eEJReGNuNUxiZ1ZLeTNBT1V1cEpiMEt3VjhJU0lsTE40Qm4yLUlEOWF2Rm8?oc=5",
-     "when": "2026-12-23 18:06",
-     "ts": 1798049184.0,
      "flag": false
     },
     {
@@ -912,19 +961,19 @@
      "flag": false
     },
     {
-     "title": "Credit Card Rule Changes From December 2026: SBI, ICICI, HDFC and Axis Bank",
-     "source": "LiveChennai",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9La0p2QXY2MkRkRERjRVE1N1VVdnJXZjRzZUowWnlKeDZDU3BaZlRCN25SSUxabVpiWEM2TFRaSko1T3dzeEMxQkZ4dC1LbDdaYjlEa09fNVlRaU4wcTFfaDdFLUpURV84bmdpN0VCc2taZw?oc=5",
-     "when": "2026-12-23 14:12",
-     "ts": 1798035158.0,
-     "flag": false
-    },
-    {
      "title": "ICICI Bank Limited Schedules Board Meeting for January 16, 2027 to Approve Financial Results",
      "source": "Nasdaq",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZGkxVzNsR2R0bjZjS2xDbmZVVnpTc3JYTHhxT0tfOFhkdmx0MFdKeUJuWlpMdktHZHV0TXRUem8tRTBKaHJIVVM4eWNrWmI5LUprWTRIVlB4SHI2TWs2NUtRUVlyNHdBSXd0MncxX2hKM3pwNmJ0ZlFkQUozazNYU2VUbms5a255LVFKS0w3Y1ZjM1dnUk5qYlcxdDVHT3pvTEc2VGF0dGxFYTRObjFXMGlxSlYtWTg?oc=5",
      "when": "2026-12-23 11:59",
      "ts": 1798027140.0,
+     "flag": false
+    },
+    {
+     "title": "Chanda Kochhar appears before Enforcement Directorate in ICICI-Videocon bank loan case",
+     "source": "Mumbai Mirror",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMUM3eE5SQTNWTzhmVUduMHNhUzd0cGtaODdzUDg5dHV4YkFQUUxwVFo4UTRVNm9EOFRHZVE4STBjMVN4SUFYcVhMZUwzcG1hRDljMThsZl91S3FCYjlkNzVodmVnYWVMaUpiVVo1bWY2U2UxTTV5SC1ITk9taU8xVTcyRmJyOXFYbnV0NlhmeXdRT1k4WXRqQTJXeUNrTWRwdkZvTGFyUW9zS29RMVhabG1iX1hoblhXUTRfam4tdU85UG1kcEU3SlZQYw?oc=5",
+     "when": "2026-12-23 11:37",
+     "ts": 1798025877.0,
      "flag": false
     }
    ]
@@ -1112,6 +1161,14 @@
    "deep": null,
    "news": [
     {
+     "title": "Ajith Mekkoth to Become NXP Chief Technology Officer in 2027",
+     "source": "https://hrtoday.in/",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZGloLXF1M1Y5SjBvMDlOcjB4cTVRa05LR1FwV3Ewd280SFR1RFlNQVM4OFZNRXozX2RnNWdBaE11LXNQWkt1Zm1OZWluUVYzbWI5RUtyWTk1TkxSYUhYNEJXd2NzYjBCYmVhY3RYNHJkYVloTzFmOS1aWmtrNjNYUUpLcXNyenc?oc=5",
+     "when": "2026-12-23 19:09",
+     "ts": 1798052971.0,
+     "flag": false
+    },
+    {
      "title": "STMicro, NXP see 'moderate' inventory builds in December, UBS says",
      "source": "TradingView",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQmhkUGJaZmE5SjB3Snk5Z3JJODFUZEFWNDBROGN5cE84ZDhSR2piYWNJN20zb29SamFmbzNidDVVbWlZN0tqWGowd29KZDQwZTFYbUVGbnFRSGUtU25fOFRLVFhnYURvTmRiaXFwVVItdXFla1pDbU12cjV2Z3ZRMlRJdXc1bUFjbkNDcU1ET2haNXZkanZoam0tYWwwbU1ITWl4YkxSZWhhUGdnSTlna0pzQzNCOGk5RW44OTZfak1Yek0?oc=5",
@@ -1141,14 +1198,6 @@
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcGpvT0Q2QWhzelgzVHdkWUNmb1BIQlhlQjBFOHBrLW1KcmJnY0xxZXR2cFJHUXB2YnBjaTRyOTl4RV9BbGdvZ3loU0wwWUR6eFl3NmVpMk1LNXJBYXNWN211VUtoUHI5ckYxMXRSZ0dJdURCZ2xWaTNoUXpWaXlQeUwzV2djSEFCVm15S0Yzc2w?oc=5",
      "when": "2026-12-23 00:28",
      "ts": 1797985710.0,
-     "flag": false
-    },
-    {
-     "title": "NXP Semiconductors N.V. Market Cap \u2013 NASDAQ:NXPI",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qSDRhQ1JaQmJwZ1h3NG9KczhScVREWERyaUk2RWNRcnRQV3Blck44NUV4TG1WNGk3WEFxVnNBVVlRbExEaHAySnFfLVQ0SHB1bkprS095cWJwX29hNnA5SzAwQ213RFFXdEVscHloV2h1eldoRXIwZkd3?oc=5",
-     "when": "2026-12-23 00:10",
-     "ts": 1797984609.0,
      "flag": false
     }
    ]
@@ -1215,6 +1264,14 @@
    "src": "https://ir.lemaitre.com/news-releases/news-release-details/lemaitre-q3-2026-financial-results",
    "deep": null,
    "news": [
+    {
+     "title": "LeMaitre Vascular, Inc. Market Cap \u2013 LSX:A0LB2B",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5La2RpZmdVUmxwU1U4ZmhWSzV6eW5QSTNLWjdYWjB2V21qVnJJSEJqazRZZDFsb0V6b0pVXzgyT0cyTjNBZU82cUVjNksyYlUyTnRhc2tkOVdka3dpNjVLb3VRSmluWGtCUEhFZXpadW9NTGV3MGRpSQ?oc=5",
+     "when": "2026-12-23 15:32",
+     "ts": 1798039925.0,
+     "flag": false
+    },
     {
      "title": "Irhythm Technologies (IRTC) Gets a Buy from Wells Fargo",
      "source": "The Globe and Mail",
@@ -1368,6 +1425,14 @@
    "deep": null,
    "news": [
     {
+     "title": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
+     "source": "The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSXZzbm9vSGszX3dvc204N0tpSnN2YXlldHNhdkFFSF9tMU9EcjBuNGlGUHZrdEo2UHhBNURLcTROeEJUMmp0Q0ZabEp2V21pWjZ5OTM2Mi1NZTZubDh4RG81US1hY09LdWJpM3pTSko5V3ZCdFF4TXg5aVVHYmpfZDVqWmd2Yl9PZ0NtTG9zMVVSQW1iOXVGbE9kaWxEV1hTZjFZTzVVTXRYeFdBNmhIdGtNU0NRNFgxSC1aWnVUNjNVdzB2eFI5ZnBUVlNFdmdUcFE4V3BSNA?oc=5",
+     "when": "2026-12-24 01:00",
+     "ts": 1798074000.0,
+     "flag": false
+    },
+    {
      "title": "Senator Blumenthal Warns Meta, Google, OpenAI, SpaceX Chiefs Against Silencing Whistleblowers",
      "source": "TradingView",
      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVXRZQWlWUXdiVU9DbHpPeHZGaS1PRXhzSzI3cHlrRHN0WXU3c1R1OXkwTm9YckVJOU82T1dtaWZ3MHh1OWYwSko5Q3hZUlBiMm5hV3p1bTNmWUZtYnFMU0g2a0hQbjZobnRCc1FiWE51VWViNVJJUkdzNDhkTDVHNktWMnY4QUs4aTl3UF9YLVFNeDUza3EzWWdvaXh4aXFWb2MwQnRsMVNpblFHOWR2OFItaGlQaWdEMnl6aXowVGlMaXdncVdlblA3ZFg3NlNtSFVBcldKaHd1VUotOTJYZW1DYTVVQQ?oc=5",
@@ -1398,21 +1463,13 @@
      "when": "2026-12-23 18:38",
      "ts": 1798051136.0,
      "flag": false
-    },
-    {
-     "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
-     "source": "Sacramento Bee",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxbFdzMHBGWWlteldRbXhVMXFiazJ1djFXR01hWFZMOVhfZEVyNW90cUxkX1RtR0c0bDBGbFFHRFFROTFyOEVXdWx0cnhRNlh0dUZZTzg0Rk5MeWhQVXppcFpRVmloTldNM0E?oc=5",
-     "when": "2026-12-23 18:25",
-     "ts": 1798050306.0,
-     "flag": false
     }
    ]
   }
  ],
  "crash": {
-  "SPY": -0.0542,
+  "SPY": NaN,
   "XEQT.TO": -0.037,
-  "QQQ": -0.1069
+  "QQQ": NaN
  }
 }
