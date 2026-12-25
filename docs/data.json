@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25 00:48 UTC",
- "usdcad": 1.4335,
+ "updated": "2026-12-25 01:31 UTC",
+ "usdcad": 1.4334,
  "portfolio": {
   "start": "2026-11-12",
   "start_cash": 10000.0,
-  "value": 10130.75,
+  "value": 10130.72,
   "pct": 0.0131,
   "bench": 9817.05,
   "bench_pct": -0.0183,
@@ -23,8 +23,8 @@
    {
     "tk": "ITUB",
     "cost": 500,
-    "value": 464.46,
-    "pct": -0.0711,
+    "value": 464.42,
+    "pct": -0.0712,
     "px": 6.97,
     "buy_px": 7.32,
     "cur": "USD",
@@ -416,6 +416,14 @@
      "flag": false
     },
     {
+     "title": "YETI Maintained at Neutral by Goldman Sachs, PT Cut to $36",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVXU3WFdLcXRlMVU3bGRoUjJnYUtKMlNhVFlIX0NOSUl4QTBKenVsXzlkdXc2WGFzbFRLY2ZfMlYyMXJYUVdqNzEzbzk5T2ljNHhVOVFXcU1CTVY4dGZpVWRraGVWeWdtdC1MQmFUZnQ1dGFmRHI5NmhOOW43Rk5wYjFIV0JqX0l4Qm5KRWpfLXoxQmlMbVpQSnRFaw?oc=5",
+     "when": "2026-12-23 16:59",
+     "ts": 1798045156.0,
+     "flag": false
+    },
+    {
      "title": "YETI Holdings, Inc. (YETI) Stock Forecasts",
      "source": "Yahoo Finance",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeEpSWTljcl90anBNMExIanh0S2gzdGlWdlFYa0N0S3BXMzZ3TE03NDBtU21VdUR3c3FrMFpYWS10anE3azA1d1c4TGF2dEFpMDB0c2pzaVkxU2xPLXdCNVdPa0JwN3gzWm1RQ2pWa3FQR3pVeFRIZkd1c2pYMEtJWTV1b3pIcUl5aGNNaGx2TQ?oc=5",
@@ -464,6 +472,14 @@
      "flag": false
     },
     {
+     "title": "Price performance",
+     "source": "Yahoo Finance UK",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BUHRMTktDN2ZzU0hKeTRiV1FWcWtwalRGMjVrVF9iNnpsZHZTajZqNmRSd0VTMGVmekVWcWxuQmFuR204ZzBaTnl2ODFRSzR0LTRsMy1R?oc=5",
+     "when": "2026-12-24 15:24",
+     "ts": 1798125889.0,
+     "flag": false
+    },
+    {
      "title": "Canadian Natural Resources stock outlook: Sideways trading as buyers hold a slight advantage",
      "source": "Traders Union",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ2M2VDhvYzFuXzVSSHFzSzZub3A2MkNNOHd5Tm1fc01DcVRNTFc3SEhpRl9fV3NmX3BVbVpoRll2bVZuc184SnN6dUEyNjFaYjhHYmxfZEFMVU5IbmlaVWVTRXRzdUF6VFRENlRhSXA4Q3psVUZHYU5iRnVnTTNyNEVsYzJPM21HY0FyLWZQWUlnTldTY25kTTRraw?oc=5",
@@ -477,14 +493,6 @@
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON0hURmhuQ2EwM3ZQS3pWdEJtNzlGT1RWdTBRajlFM3lZZGptNHF5V1BvaTZSY2EtOG94SjBBeHNRRzkxeGxxYmNjYVlwMllpMTZmRm9lY0F4Z2VSNk5raHh2NG1XaWhDNjBGLW1tWGo0N0tCZmJOU202R004LXpKT05YWXZkb2lQRmcxS0pPZVRPUFVkUC03ZHFJQWM0UWRyZkRxdVBUdFlMLUxQUDV0MUhPRXhFLTRrbDV3Zm8teXNsd0k?oc=5",
      "when": "2026-12-24 14:52",
      "ts": 1798123966.0,
-     "flag": false
-    },
-    {
-     "title": "Canadian Natural Resources Limited and Canada\u2019s Next Energy Leg: TSX Composite Signals for CNQ (TSX:CNQ)",
-     "source": "kalkine.ca",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVmVVRF9SLUNqSFNPUFNNN0V1NVZ3QWdjY3JCQXMtZkM5dTctOXVzMHM2blNtS1RzUUZ2UW1KUFBPMnktbXRWMHo4ekNtZG1XNU5mdkJBS3FKSUY1REkySzJ4ZTBRLTJ5eGF5QUZSSlBkVDF0bHlZMGFlWjVKeHR6RDFoREcwRGR0R0c2U0NvMEJ5YkRabVNkdFMweXlFRG53a3V5cGVKY3NHOTR6LW04WjJTMURucXFEYkVHQlg1c2hKc3hySWhRVjdR?oc=5",
-     "when": "2026-12-24 14:32",
-     "ts": 1798122720.0,
      "flag": false
     }
    ]
@@ -582,48 +590,7 @@
    "story": "Sales +31% from data centers, $1.5B cash; copper squeezing margins.",
    "src": "https://ir.muellerindustries.com/news/press-releases/detail/197/mueller-industries-inc-reports-third-quarter-2026-earnings",
    "deep": null,
-   "news": [
-    {
-     "title": "CRML Stock Drops 5.9%: 1.2x Book After a 74% Slide",
-     "source": "JournalArta",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOekhjWExIQ0loNk0xUDBueTFmbmJmeS1lUGtKTTJFTXp0Wm1ROFJOOENfV0xzdlB5VFI4TzdRdUdLUkxJSHEtUjlJNjhrdVpoT2ZyNjh3cmFOLWNLclk5bFVYVC1fRzRSZkpLVWtnRlVPRkZTYlRrMkpOZzZoME5tMm4xbHJ2NmcyNHRmb0xVR3d0QXR0UmRxdDdQMGJoVDYzTWZTRkMwbVF2N1V4UHAza1h4S2ZJc2VrQjFB?oc=5",
-     "when": "2026-12-24 16:36",
-     "ts": 1798130160.0,
-     "flag": false
-    },
-    {
-     "title": "Arista Networks Gains 2.44% as $7 Billion AI Sales Forecast Raises Stakes",
-     "source": "JournalArta",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYzd5OFNhdHNWbGh2RzJkOW1KX0U5TVVhZFp4WFZzT3ozZzRmUC1XWGZPSWNHUVJpY1o2djY0YTdJajlRZk53V0NOcUZtZEk4TmNYbGIzdDFsY0tocU5IRnhzd2hDS3F3cm9jaGQ4MlBDV2lUdlVSdGxsUXBwYnprRWpKaXNhM1N3c2VYSjY3b21YYVZhYzQyMG1KRktkdm1LZktkVDMxTmFOYWF1dGpR?oc=5",
-     "when": "2026-12-24 15:42",
-     "ts": 1798126920.0,
-     "flag": false
-    },
-    {
-     "title": "Amazon\u2019s $14 Billion Anthropic Gain Barely Moves Its Stock",
-     "source": "JournalArta",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZWozY3AzMGZHbXM4WllCTnpYNy11SUg2ZklWVkJac0xCSGFTSzJ3MzRBeGQ2ZGpHX1pma1lwaE04Q0FLMHIyU2tsdV9nYW9WOXpRTVQ2Y1hnM2Z3SncwbXduWFNxV050WEU5UlplblVuRFRkdlhXX0pobV82SmFILW9feFkzekZJTXdFVF9NcUc4MzU1ZWZhYmQtcFJxbXNuR3d6S0tXUQ?oc=5",
-     "when": "2026-12-24 15:36",
-     "ts": 1798126560.0,
-     "flag": false
-    },
-    {
-     "title": "Mueller Industries Gains 0.15%; Cash Flow Shapes Value Debate",
-     "source": "JournalArta",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ2kyVVc3emNnOUUtMGNnNHlNYmc4SHFINHUxbVhxeDQ0cUVuQzRsUmFNMXpxNTNfMVE4U1pxNUJNdjBLelBud09HR0JRY2ZwWUxrQXFLUVlSTHdkQ1N3REhJcldCcHFnSHhwRkVHM1NuT0tsMkZJLTRkYzN2dDc0ZjNEWHY1RHBCVVVvdXhKRHo2OV9lV3haWGNSdDNZcF84OFdJQ0RQZWJITnBoY1RsNGRwOHF4UUhIX0E?oc=5",
-     "when": "2026-12-24 15:30",
-     "ts": 1798126200.0,
-     "flag": false
-    },
-    {
-     "title": "Mueller Industries, Inc. (MLI) Stock Forecasts",
-     "source": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeTFtYWh0WHdPR0xkX1ZmSGFqd3NuMTFiXzZLNVg1M3FBZXg3MTA4UkhzMVB3RFRaUjJNdHdPNVI4QXM5ekRlaXNqNGpadnlUUkppaGFKUkJEX3RUc1oxb1Q5clhzMFhFZmlFWS1wRXJJZlhvTURwcktzSzZGb3FMeUlwUXY5T3VaelFjSXlaMA?oc=5",
-     "when": "2026-12-24 01:39",
-     "ts": 1798076398.0,
-     "flag": false
-    }
-   ]
+   "news": []
   },
   {
    "tk": "INTU",
@@ -664,19 +631,19 @@
      "flag": false
     },
     {
-     "title": "Memphis Grizzlies vs LA Clippers Dec 26, 2026 Game Details",
-     "source": "NBA.com",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUGYtWlM3UmZ0MDRiVXVjVFhmUjhvR0JVSUpoeVE1MktvclJnWVFGS2dOMS1NYnJuUlRzUE9aaUZhM0huWFpzU1FYSVdTUWpFUktua0RLcWFQUUpmeGFTYlBxQnAtOUhLdFlsMUgtV2kwMjhQbkhrSUdJdzBwQW56Ynh0VVk4SnQ1VG1sQ1lXc1o1TVZE?oc=5",
-     "when": "2026-12-24 14:39",
-     "ts": 1798123171.0,
-     "flag": false
-    },
-    {
      "title": "Intuit (INTU) Stock Could Trade At A Discount After The Mailchimp Sale",
      "source": "Yahoo Finance",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdFI2cG5ycHFMd3o0aFNyUzBIeFZHMGd6NVp2ZkdZeUN0Z1gtcGl5enE3WGxPajljRXhuWkg4X3UxZmxEWGlra05qUjNIOUxKM203S2t5Szl0UTB3MzIxV05ldmIyeWNvVjhnRE0yUEcwcU5zRTBhNlZMS1FHeFE4bkNwMENDaTJYbDkwMzZId3V0bnQ5cFhhYUZR?oc=5",
      "when": "2026-12-24 14:08",
      "ts": 1798121337.0,
+     "flag": false
+    },
+    {
+     "title": "S&P 500 laggards: What Went Wrong for FICO, Coinbase, Intuit and Lululemon?",
+     "source": "Invezz",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeTRTdDRXMFNtV2lManVIb3lFaXlERm5JTkRtSGtwR0JBTFFPaEtzTTFIckxyeG44TV8yLS05Q3BFVG5NN3ZMYXJfQkpQOGUwOWVYNWVUdUhxN0VzTFlNMWlvZm1oRWxabkVaTWdwSWJQOUhFMVoxVThkTnVTcmczWW8xN3g3dWlWUUwzYXdaWUJRX19JeDQ1N0NDbEQyX3RDTGRlejdjdFdjQQ?oc=5",
+     "when": "2026-12-24 13:06",
+     "ts": 1798117604.0,
      "flag": false
     }
    ]
@@ -797,7 +764,7 @@
    "tk": "LOGI",
    "name": "Logitech",
    "cur": "US$",
-   "px": 99.21,
+   "px": 99.2,
    "chg": 0.006,
    "buy": 51.02,
    "gap": -0.4857,
@@ -807,6 +774,22 @@
    "src": "https://ir.logitech.com/news/news-details/2026/Logitech-Announces-Q2-Fiscal-Year-2027-Results/default.aspx",
    "deep": null,
    "news": [
+    {
+     "title": "MacBook Pro Could Run \"Claude Fable 5\"-Level AI Models Next Year",
+     "source": "ASCII.jp",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBlOEdJUnQxNm9fcFpXZFh2aTA1UzYyOFBEcUpuR3FKbnhScnFlM0lIV25FOG44ZlY3cFNpQ09Lb0wxMmpEX2I5R0JhR09IMng4NTRIRWpDMm4?oc=5",
+     "when": "2026-12-25 01:00",
+     "ts": 1798160400.0,
+     "flag": false
+    },
+    {
+     "title": "People Going Out on Weekends Drops Below 50% for the First Time; 20-Somethings Also Traveling Less for Shopping",
+     "source": "ASCII.jp",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpb3d2T2NNUVc2eTVsb0d1ejFaNmdxSWpIN0J5V2lPZjhEdkkyTmNZLTRMVmxuX1N5bjdYaUJzM2VnVFY0aVlmMF9PYmoxX1VBcmwySnZWRnI?oc=5",
+     "when": "2026-12-25 00:45",
+     "ts": 1798159500.0,
+     "flag": false
+    },
     {
      "title": "No Apple Magic Keyboard Deal Comes Close to Logitech\u2019s MX Keys Mini at Its Current Record Low",
      "source": "Gizmodo",
@@ -830,22 +813,6 @@
      "when": "2026-12-24 15:13",
      "ts": 1798125239.0,
      "flag": false
-    },
-    {
-     "title": "8 \u2013 copy",
-     "source": "HiTech.Expert",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOb2tvVVZKcUFFNmRnQTZjcVJuNEF5OGp3X3pBMzhnSGs1MFZUbndpeldYdFNSTGxXcWFLNW1ENDYzNDEzcS1aVUNxSXZJMEJQaHRJWUZ0aUhPd1FmUURyWGltVDNHdGw0bjF0OTkxVG9oVEdxNENMeG5fVVNERGlkR1hJXzgyZVl5VnZCT01hRGtFT2xTZjZEd2RxaFdfUHpESmZBV1dZOHc3a3d4ZklpczNYclVoLVBmbGRNRXZ6RldiXzV3OFJJTmtWNGc?oc=5",
-     "when": "2026-12-24 14:53",
-     "ts": 1798124013.0,
-     "flag": false
-    },
-    {
-     "title": "Logitech app needs macOS permissions that protect your files from AI meddling",
-     "source": "AppleInsider",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa0JVZkFJTXFOLXd4YXA2bE0wV2dhNlhXYzEtbmhpVzFzOGhFYkgtb1ZfQ1E4VTJ0NE82SUpGZG1PaFVtUG10d3c4MnBoTmhBMnppeExNNzd6cVhPVVpKS0hZNkNqdlEzS2Z4VEZXY2h6WmI0VzZ1bUtiYWdDbS1xb1JyM2RGcENva0RjM2VUaXg0YWpnVlZRR2N1NWJSY2pkeG9xMmJscDBuTEJOQ2JjSzlYNWYzRC1NaGp5dw?oc=5",
-     "when": "2026-12-24 14:01",
-     "ts": 1798120860.0,
-     "flag": false
     }
    ]
   },
@@ -863,6 +830,14 @@
    "src": "https://ir.yumchina.com/news-releases/news-release-details/yum-china-reports-third-quarter-2026-results",
    "deep": null,
    "news": [
+    {
+     "title": "Once-popular restaurant chain quietly closed 60 restaurants in 2026",
+     "source": "Newswav",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbC0tV3V4NlVwZUhpTXUxazlCNlJ3bl8wR1hXLTd6Z09vU2dYUW8tWTBxTGozeFFMM25KdmxVaE42VTJHRWJxWWFGS1NrdzlJSlRNMlFJTWFveGs5OXNLTzhIVktLQ1BybDM0TTdBekZtR2xhbEMyOWFYc1p1a3BEWjFZaTctRUVPaTgxdnRyalQ5SnpGd1VpX0pSODJueExNcWR6V0Y5X3gzN2hY?oc=5",
+     "when": "2026-12-24 14:11",
+     "ts": 1798121516.0,
+     "flag": false
+    },
     {
      "title": "Yum! Brands, Inc. Completes Refinancing of Senior Secured Credit Facilities",
      "source": "Yahoo Finance",
@@ -891,14 +866,6 @@
      "title": "YUM CHINA Repurchases 20,900 Shrs on HKEX Tue, 51,400 Shrs on NYSE",
      "source": "AASTOCKS.com",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONmlfaGp0TXVQZzg2UXRtYmVNOUdRcUV2dHItell4U0pXd0hkd3dXZHhjeHVSb3kwaVJia1NaZnVvbFg2UGJQTjh6bDNGZ3NtNi1CYWJMYmxzU0J3UkRoZ3NPM1htZURRSzVIUFZ6TDRaZjAxTlh4VzN1czNRdmFDWk9SVGxpZw?oc=5",
-     "when": "2026-12-24 01:09",
-     "ts": 1798074540.0,
-     "flag": false
-    },
-    {
-     "title": "YUM CHINA Repurchases 20,900 Shrs on HKEX Tue, 51,400 Shrs on NYSE",
-     "source": "AASTOCKS.com",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORjdZOXA1Z25Qd1kyd0hlS2RfZzBtN3pOYk9ibW42Xy1nSFFVbTVtaHVWWkVPSkplTkNQaWo5eEJoblJnQ0V3eGlUU2NEQ0tPLV9tVGpkQ2RTa2lSWmZwOEF1c3hfNUZUMDc5andDNlZFNzlGcmxhU2ZKUFNlZFZna1Y4bHM?oc=5",
      "when": "2026-12-24 01:09",
      "ts": 1798074540.0,
      "flag": false
@@ -1088,6 +1055,14 @@
    "deep": null,
    "news": [
     {
+     "title": "Page 115 | The Value Investor's Analysis",
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWXFwemVRMFlpWkhFOG5nZEdqVnlFbDYyRjVMWGZZcWk0UWl1cmUzeVlQUkV6TDVaVjlsTU5TZS10YXNYbmJLUTMwcG9MQVl4WUxrSjgxbldkb3VrNXdzNUVQNUM0Y2x4SHNVenNJSFd6Vi1MT0JVbVRUNU4xdkg0SDFyUGF4OXF4MjdhWktFbUxDLVBfYmVrX09R?oc=5",
+     "when": "2026-12-24 15:47",
+     "ts": 1798127276.0,
+     "flag": false
+    },
+    {
      "title": "Valmont Industries (VMI)'s True Worth: A Complete Analysis of Its Market Value",
      "source": "GuruFocus",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQzBNZ2xibmFmczR5MU1MTHoyOVpXX1FRWVJJTnZyQXhDZGZkdGtpVTRaakVnemNpUHZRNXh6by13RlRtOUoxYzQyRFJvcGpLbmdtaXRnVk5ZMGxSeXlOVjdJeUlyOFJ1d19JTm45bTgxTFVYZUF5ek9SZXRrMUMwNDZ3N2dsYkQ0OUZQY0J2Vi16T3RBdHo0Yl9uem5FTUxRd1ZPYUs4UndSRXdTYjdBaTFCRQ?oc=5",
@@ -1144,6 +1119,14 @@
      "flag": false
     },
     {
+     "title": "2027 Outlook: India eyes shift from chip design services to indigenous IP, commercial silicon, say Cadence, ..",
+     "source": "electronics.economictimes.indiatimes.com",
+     "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNdnZ2OXVJdzJtSUowSkktWTFZTUZTanFNMlYybEFtU1E1a0RGQTRUVVI4bmdjWWpJTkVrbXFXZ2IxUXJ4ZkpNalJxWTdreVN6MXlqVDFva0Q3Qy0yRE9JQmZYa2RKdHgxUXFvaWFJUXRBTkZldFQwcmV3Y0Y4ODVqQm9oandyZnJ2dHRPcXNUdGJHa1NCVm5BZUcwb3ZfUXJVS3dodjlkbjR0SjgyZXFBRVN6R0g1X1JZMWdYNm9zRC11bTFILVctRDVRdVF4LXpyazFpLV9rX25KdmZDV1VfNTAwQUdfMG12eVU4R1pEYXBuUzJmSFdDSmlIX0d1QWE0R3RieXMxU1Z1YUdvYjY0VV9UTlN0MExmRXRLTS1laGdOR1NIaTJLQtIBrgJBVV95cUxQM19XODZRcnFBQnIydF93S2VvTG50clFqcER0VlNGTmlWU1lYZkJRM3RlYnBQUEJkdkhxMFdTU1llcDBLVE02UHlYZUtUMVNYNFNnUTBYNGhqbXViVHdIX1Nwb1pZRXlxRWQ5V3R6SklVSTVrWFNnVkdlVmZVQllqR1kxcXpueFBQTkctM0RMdUUxcXhQMS1Wam5HTVhXMjJVb3J5eGwwOW0xMUVYQWFINFVfbkVfQUtid3NYeEpkUFVWSEhCTkZtbGVGMmd1aWtnUjlEaTNZNVJFRnNOQlFRZWUwaEdOdm0yamE2THlHN1JpWUZxZl9mV2FqX1R1ZGcyTDlyREwxNHhURzdycDQ2Rk92TVRCekt2eUl6MVZpVUlFMnZubk1wcnZtMXEydw?oc=5",
+     "when": "2026-12-24 06:18",
+     "ts": 1798093087.0,
+     "flag": false
+    },
+    {
      "title": "NXP Semiconductors (NXPI), Why Is It Drawing Fresh Attention?",
      "source": "Simply Wall St",
      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOU2xGTXQ0bG9xaV9rbDdHbUdpR0U5M1R4MlRSbEFhS3Q3YWl5dm92dE52d3JuZ1lndlBENTFUVFFYN1FqYkpsaWthcTJrcGZkQVkwMVR1SDc3SVNmWnp1MTRuRk1sUF9Bd19BS05UTHhRTi1aaFUxLV9XN2toU2FIVlRocG5NZHlkR1c5X1lNaThhekJPdEJqa3g3S0hfblEtZnNkSmo2bGtqa0RaX2lOUWZEaV9YX2RwOHhyd2pPSkM0c01jaWRlcjhTMDJMQW0zSEJsazQ5d9IB3AFBVV95cUxOVlJWZjdtVlpaX2lNWXpJcEVJVEluM1ZOdFIxZzVBYVljNlZ5bHB1b29RZTlKQS02bGhoZGVrR3lralJZWHNFenpXa3pLbE1INDdZYmxRVkdhVVVKLTl1WUVKNWRFVy14eWxUQlpFYzEzd3RJSy1QZnhadDdMWFM3QkxpbEtTQzl5SFJBUWZ0TlFYd3dELVJBNl9UWjd6d1oyYnRlbUhfUzhxa2M3TDhzTnZSNHZTRUdfaU51bmtjRDEyandUVGhXSzVWOG5IVmpnWDBZX3hDb09DNDVJ?oc=5",
@@ -1165,14 +1148,6 @@
      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcnMwbW11VzFqNkNDTldIdFhvRG5IM0NZVS1iVVluUW92eGwzbzg3REhVVEFmM3RGVkpXcVozdFlFQzJVejNKRDFlWHRyZEczcDRPempFRUlLbzEzTWVEaWduUjNRekpUWm5vSFJKQlg0Xy1lUmVwaGt0NWs5cERRMEZNNFlIQ1h0dG1lSGJyUkEzTThIQTZlcnlGVGVsV2l4MUhTcjAtUkRtMzA0NVVWUVhZYXQ1QWduQW1TLWtLaWE0MkJEZmdEMHZZME1NaUJSWWtSNXhzZWcxRnpMMXMtVHNMQ0VPMms?oc=5",
      "when": "2026-12-23 21:46",
      "ts": 1798062360.0,
-     "flag": false
-    },
-    {
-     "title": "Ajith Mekkoth to Become NXP Chief Technology Officer in 2027",
-     "source": "https://hrtoday.in/",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZGloLXF1M1Y5SjBvMDlOcjB4cTVRa05LR1FwV3Ewd280SFR1RFlNQVM4OFZNRXozX2RnNWdBaE11LXNQWkt1Zm1OZWluUVYzbWI5RUtyWTk1TkxSYUhYNEJXd2NzYjBCYmVhY3RYNHJkYVloTzFmOS1aWmtrNjNYUUpLcXNyenc?oc=5",
-     "when": "2026-12-23 19:09",
-     "ts": 1798052971.0,
      "flag": false
     }
    ]
@@ -1387,8 +1362,8 @@
   }
  ],
  "crash": {
-  "SPY": -0.0468,
+  "SPY": NaN,
   "XEQT.TO": -0.0316,
-  "QQQ": -0.1022
+  "QQQ": NaN
  }
 }
