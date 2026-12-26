@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 00:36 UTC",
+ "updated": "2026-12-26 01:28 UTC",
  "usdcad": 1.4341,
  "portfolio": {
   "start": "2026-11-12",
@@ -64,14 +64,6 @@
     "why": "Highest-quality bank of the group at ~9x earnings. Brazil + currency risk = start with a half-size position; add only if 2027 credit holds up or price falls further."
    },
    "news": [
-    {
-     "title": "Q3 2026 Itau Unibanco Holding SA Earnings Call (English, Portuguese) Transcript",
-     "source": "GuruFocus",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tTlJUZ1RjaG5SSGRadU1JTmZZc0Rtb0dXTlp5V2FUYWxPcmNMNUZma1l2OUo4eU8td2NiTlMtYjUyS3JWellSTkVBY1JzT292RFk2M1loSGl2WjhKZWw1VGZDSnM3YnNZaGM5Mw?oc=5",
-     "when": "2026-12-25 09:26",
-     "ts": 1798190783.0,
-     "flag": false
-    },
     {
      "title": "Russia\u2019s Sber launches cryptocurrency trading for customers",
      "source": "Operativ M\u0259lumat M\u0259rk\u0259zi",
@@ -258,7 +250,7 @@
     {
      "title": "CGI Inc. Cl A stock rises Thursday, outperforms market",
      "source": "MarketWatch",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObDQ1dUhSY2Q0Z21MTTUtWW5mN0VpNzhoWEhFRFFBQUFZcEtIdVRya0VOUUxjRTVDMXE2cnZhRjVnVW1XWmY3VF9JZUNCRWpCdWw2cWpNVUtHWTZKUVNIcGpYczdTY2dvakpPcnVMR0pReUQ3VDZzRzlQbGxyQTFBcU54UkxoQXB3VGRmU0l3TmdWbUl6TUNmQ1dFWjB4RmFsamdIbl9USml0LXRMQno5YUx1SUtaTUtra1pmZndSLVRHa205b2p5R3pn?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVGJkd3k0cHo2Q04yTWFuLXZMc2gyX200MEY1bTJZaDJrRDVDSFF3UXJ3MmE1S2JNc19MeDhxVWJLS2lDN0xPLThzT0lGb0VYeEJub1FJczNLVHQwUkJNQkt6QlNOUTBLNkNMOGxGMG1UV1Fqa2huMzUtVExpUzJTS1E4b0JYVWhKWmtyQnAwMWlaYll6MnZrS0c4RlRTX1VORkdTb2hLT1p6YmszNnphLXZR?oc=5",
      "when": "2026-12-24 21:32",
      "ts": 1798147920.0,
      "flag": false
@@ -670,7 +662,7 @@
    "name": "CIBC",
    "cur": "C$",
    "px": 151.68,
-   "chg": 0.004,
+   "chg": 0.0039,
    "buy": 81.57,
    "gap": -0.4622,
    "verdict": "GREAT - wait for price",
@@ -691,8 +683,8 @@
      "title": "New Toronto skyscraper ranked one of world's best for 2026",
      "source": "blogTO",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcXl2ZWk5cU1kYkthcjRoVjRhc190RlREWi1rRlA0YktfZnpwdThHVVdoRGRaOTRqal9WRFZFSl9TY0JTWmxhQ2hmd2xUZDRHRFhhZ0VkM3h3czRCNXoyNnNYaHFVQkpNenZSbnI0b1FXOUNSdXlLdWZhXy1zTGdNUk55OWZPNW05UXlPMGRXVnJWR1U2ZkR5NjFwYVppNEk?oc=5",
-     "when": "2026-12-25 05:27",
-     "ts": 1798176464.0,
+     "when": "2026-12-25 05:30",
+     "ts": 1798176603.0,
      "flag": false
     },
     {
@@ -726,7 +718,7 @@
    "name": "Royal Bank of Canada",
    "cur": "C$",
    "px": 262.39,
-   "chg": 0.0009,
+   "chg": 0.0006,
    "buy": 136.44,
    "gap": -0.48,
    "verdict": "GREAT - wait for price",
@@ -792,6 +784,14 @@
    "deep": null,
    "news": [
     {
+     "title": "Gaming PC with RTX 5060 Priced at 259,800 Yen! New Year Special Deals",
+     "source": "ASCII.jp",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nbFdnc29FSFFxTVU5Mlp0WHNKV2NlamZCb3ctOUxPWW1aTVhrZzJQUkpxTUpzUkVkaGNybnB6aVJUaEctUGlrNEJNdmt4THBiOEpTWjk4eF8?oc=5",
+     "when": "2026-12-26 01:00",
+     "ts": 1798246800.0,
+     "flag": false
+    },
+    {
      "title": "PCs Featuring Core Ultra 7 & RTX 5080 Discounted by 90,000 Yen! PC Shop SEVEN Limited Sale",
      "source": "ASCII.jp",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51eG42UmJWNzJ5RzcyZDRYR2dELUQwZ082NEVmU0tfWUlBb0JSV2tIdnVHdTVaMmdCZUFVUVA4TFNaWHJ1WGVDVTkwaDIwUWZSMjl0YVNqcno?oc=5",
@@ -821,14 +821,6 @@
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuQ0UtMGdzeDJNaG1kVGcxUHN5enBPZ05yTFc0VHpmVlhIWlBqTHhqT1ktSWRYbFdlRVRuZ3NpQjFHTE9rVFlTQ2JPUzI0d0lhUTJORmw5dGc?oc=5",
      "when": "2026-12-25 09:10",
      "ts": 1798189800.0,
-     "flag": false
-    },
-    {
-     "title": "BoxLunch, GiftCards.com, and Logitech Offer Creative Gift Ideas",
-     "source": "KOIN.com",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYnZvM3luRl9EMzdvc01kemgtVDF0Q0VTR1RHTVAxVUN0OW5pcVN2emYwZDd3NE01ZkNMVFhReHYta3BDTmpjdXJBQXFZa1dEblFWWll4cHFKd05PRFphSEtVX1R2Wnk2M0tfUW9qdUJOY0JmQUtLdWFZZGZkQTgwcmV6V2NEOGQ3TjJILXNKOWFISnA0dUloaFZ3a2FodWs?oc=5",
-     "when": "2026-12-25 03:40",
-     "ts": 1798170029.0,
      "flag": false
     }
    ]
@@ -877,14 +869,6 @@
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWmg0MkNadTFpR3NwLWJWcHF4enZhbE5BWEVrbFJMTlBWbXRIQzM1dkk0anY2dXBLdzNQZmpvR2g2WW0tbnVhX3pWM1N1RjJFdnlBdFNqbC16dEljRThqMDlsbWhDaWtpM3UzNS1zaVNoekYyUHpLaDlUaC1qcnNvSTR4YmtvRDYtRDBTTmc5cDRzSjVzR3c?oc=5",
      "when": "2026-12-24 02:18",
      "ts": 1798078680.0,
-     "flag": false
-    },
-    {
-     "title": "YUM CHINA Repurchases 20,900 Shrs on HKEX Tue, 51,400 Shrs on NYSE",
-     "source": "AASTOCKS.com",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORjdZOXA1Z25Qd1kyd0hlS2RfZzBtN3pOYk9ibW42Xy1nSFFVbTVtaHVWWkVPSkplTkNQaWo5eEJoblJnQ0V3eGlUU2NEQ0tPLV9tVGpkQ2RTa2lSWmZwOEF1c3hfNUZUMDc5andDNlZFNzlGcmxhU2ZKUFNlZFZna1Y4bHM?oc=5",
-     "when": "2026-12-24 01:09",
-     "ts": 1798074540.0,
      "flag": false
     }
    ]
@@ -992,6 +976,14 @@
    "deep": null,
    "news": [
     {
+     "title": "Man Buys an $80,000 Jaguar for $4,500, but There's a Reason He's Not Supposed to Park It Near His House",
+     "source": "NewsBreak: Local News & Alerts",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOLXduZ3JzaHl0LUN5UUJoOUoybzBPNDNVV2ZzdjJFcVN1V3N5ZVFnay1udDJacUVMSE56czRLSEdYM1prTS1EZmZ0R1BpNXVuRTZzamdUaFFUYlhSdmF1ekxXWm8wWWZVTWpFSlp4SFo2SEQxb1Y3aVNqZTFyUEhZaTlFTFhQd0FYck9aZHhfeDA1NzVUa1NTQkhRQUlYMFEzQmYya1MzZ0sxZUNBaUlvai1SYldoME9QdDk3cXJXc20wZVFDRHRNNVpXWkNCTGgwM19waTFXd2JBeFRJUUtqQlAxcXhCSnNuOTRqZDFPdVIyVnNNTWpmeGZZbFRaMFE?oc=5",
+     "when": "2026-12-25 19:10",
+     "ts": 1798225853.0,
+     "flag": false
+    },
+    {
      "title": "A Rear-Ended 2025 Rivian R1S With 7,000 Miles Sold for $30,250 at Copart",
      "source": "MotorBiscuit",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdWVKS1FvU1lTLVZFdkhocHVRMWxTWG55b2pTbEMxVm85c2tOVjBSZUJESFh2eHppWUxHY2ZvaGN6elo0N3I1cWcyaEFnVUFPLTJ1MXBqQnllUXBwWkxqZEk0S1pnNzlQUHRpbVoweDRCaDlKYXh4S3JHczVObHJsamQ3X05NMm1Xa1p2RURncF8yYmwtV1Jkcm9XOG04OGpq?oc=5",
@@ -1011,14 +1003,6 @@
      "title": "Key facts: CRCL target cut; Variational plans Omni move to Arc; CRCL commits to Variational",
      "source": "TradingView",
      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQjREa0RDVzJCbG4tcUpvMDR2N3VQeTNsVXFtMlRmZ0FXb3BqM1lEcHlLOTh2SzR3Tjd6MU9vUGJ5NFgyODNSYzZBRUVKOGxEM01OTkx3VHo5N2RYQ01nbnZndndpZTJ5cS1oZ1UwaHozd09OMFVHZkpUaHZ1VUdma0EzdWpyMi1TWjY5cEFBb2FqMjhPT0FkdE9pcWFXZGRuWWQwczAyR0M5bGJWM01rQ0RmX0JsRWZnbU5YbUdvejZhZGdLTURidmxYZ3Zqd0V0QVRncW1MdF9JLXNaclZEN1ZuUV8?oc=5",
-     "when": "2026-12-24 08:00",
-     "ts": 1798099200.0,
-     "flag": false
-    },
-    {
-     "title": "Key facts: Carnival cuts debt, buys shares; sees 2027 EPS growth; bookings top year-ago",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTVVwTVl2VGEtcWRhOUdTbTltbTZWeHI0WnRtVWoxSmlBVjdlVEl6NlNIUzR0bGtwckJyR3Fjck1WMWFHNk1OZlJ1RU1FbGRhWk0wRFotUU9YV2dZYlFTZmZJeUZtWGxTcnExY2ZtV2l1TE1sYmt0eFZRRDBkYWktTlJGX0xKbHdOdU9UQW9VTG8tR0MtaTduNTZpQzcwYTJIUExvNWdYVjlIX1BrYnhBY2hKRkQ5eVFQOW1NMlRSYVpqSmt4UHBvZ0M0UEhkNGFtMWtSLXYwVjA3QVc2R1E?oc=5",
      "when": "2026-12-24 08:00",
      "ts": 1798099200.0,
      "flag": false
@@ -1239,22 +1223,6 @@
    "deep": null,
    "news": [
     {
-     "title": "Martin Marietta Materials, Inc. (MLM) Stock forecasts",
-     "source": "Yahoo Finance UK",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPanUyTjhremRRVWJNUkxUZXd3ZHhzc0E0YlIxdTJFT2hQSDVhdG9SNTQ5UkdKSkkwVlg5czJnVC1yakhfV0N3ekhqaVYxbk9jSkhSdmZUcWlORjBJa1VsazFyQ210SlZabFVoYUVkMHluU0V4cWU0RWJhY0ZxZF9PWlI2SmpKWjVoWkNtZXp3c00?oc=5",
-     "when": "2026-12-25 18:32",
-     "ts": 1798223536.0,
-     "flag": false
-    },
-    {
-     "title": "Martin Marietta Materials, Inc. (MLM) Stock Forecasts",
-     "source": "Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbzJwZE9lN0dlblR4RFJkOUYycW44UDdaNEttR1NPRjA0OFMzSW40WllaNWpEcEZIYXpGTzdvdmFqbkQzVVRtOHl3d3N0LVRFbDQyOFdMSTN2NHpRT1p2WEJzZlo2T3dDQUQ0dFo0Y29Yd2lOMzBETXRlak1VOVZqdkptRFk0bUxFYWl4VnAwXzk?oc=5",
-     "when": "2026-12-25 16:58",
-     "ts": 1798217885.0,
-     "flag": false
-    },
-    {
      "title": "Martin Marietta Materials, Inc. (MLM) Stock Forecasts",
      "source": "Yahoo Finance",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUHdGNFRpVWlOaW04MGRfVlhzNEZWX2tPZW5rSzV1anJjMFNockdRai1fMS1FbXZ6U1MzeWxaLXlVM2xWc1o4Y21ETEdLM3c3Q1hyOE1ySXZXQnpXZUtYR0MxVVpoSVNrbmFrY2JSZmxjNHA3MVdKcWc5RHhWTEJ4Ujd4UEJZVENGY0JURQ?oc=5",
@@ -1276,6 +1244,22 @@
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iMk5DaXhLeEkzN25WWHJjYk5rWWpWTFdPamQ0cE9KZFFrWG40Z0lhTzdzeUhIb0hnQUt5UVhya3ZyREZhVUVWbk9lWFhpWXVSVEhYUVNOTDhyYl9YRGQ2NA?oc=5",
      "when": "2026-12-24 20:53",
      "ts": 1798145628.0,
+     "flag": false
+    },
+    {
+     "title": "Morgan Advanced Materials (LSE:MGAM) Stock Still Looks Undervalued On Its 39% Run",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNTM0UnNPUDVsZW9VaWJjVF9HTThsR1pqZ1NxQ3BGU3BEQnhMTmZmVkZSZzdZejUyaTZCa3FDNlowcTVDSGNGRWo2b1h4cTRqREUwS1g0MXdZek50OHU0MGR2SFNpMHMybHFweDdLdGh3UHcwUnRPU2xVZF9nbXhRaThPM0ZUTVY2bl8xNFI2d1plWF9tQnJ1eEtaX21SZXYx?oc=5",
+     "when": "2026-12-24 18:10",
+     "ts": 1798135817.0,
+     "flag": false
+    },
+    {
+     "title": "ReTo Eco-Solutions, Inc. Announces Pricing of $6 Million Registered Direct Offering",
+     "source": "Quantisnow",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY2tsX2VPTHRqQnpFdHZHZXJtaTB5cVQxUVFzQzhiZnhPTjFvZ0ZUYmw0T05XVTZUN0ZBbTgxRFl4QVRfV0hnRk1ZZ1BKZ3loNTd3b2IzbVVZRmVfTnk2Qnd4NkVqNnZkSEFOQngwR0ptM2dJNWUxUUdSdzJqSk1jdHpDMW82c2sycmVGNGE4VFJ1TUY5UjJObE1BMDNvOF9ERS1aSUVUV0NsdkZmUkUzZzZRMTc?oc=5",
+     "when": "2026-12-24 13:34",
+     "ts": 1798119241.0,
      "flag": false
     }
    ]
