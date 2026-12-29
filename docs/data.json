@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28 23:58 UTC",
- "usdcad": 1.4345,
+ "updated": "2026-12-29 00:11 UTC",
+ "usdcad": 1.4339,
  "portfolio": {
   "start": "2026-11-12",
   "start_cash": 10000.0,
-  "value": 10127.08,
+  "value": 10126.88,
   "pct": 0.0127,
   "bench": 9817.05,
   "bench_pct": -0.0183,
@@ -23,8 +23,8 @@
    {
     "tk": "ITUB",
     "cost": 500,
-    "value": 460.78,
-    "pct": -0.0784,
+    "value": 460.59,
+    "pct": -0.0788,
     "px": 6.91,
     "buy_px": 7.32,
     "cur": "USD",
@@ -273,7 +273,16 @@
     "canada": "TSX 'CSW.A' in C$, eligible Canadian dividends; TFSA fits; thin trading - limit orders.",
     "why": "Steady dividend payer, cheap at buy price, but little growth and Pernod control. Small income position only."
    },
-   "news": []
+   "news": [
+    {
+     "title": "Corby Spirit and Wine Limited Stock Price Today | CSW.B/CAD Live Chart & News",
+     "source": "Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Dd1Qtc0NHdmE3NENsT0xlQlNuMFViempycXdFS21oMUt4cE1FNUxiY3hncGxvLTZLczczbklhUnZDbDF2QmVZS0hVMEZfbmdCRDVSUUplV1ZOSDk2bV9kag?oc=5",
+     "when": "2026-12-28 05:49",
+     "ts": 1798436948.0,
+     "flag": false
+    }
+   ]
   },
   {
    "tk": "BBVA",
@@ -367,6 +376,14 @@
      "flag": false
     },
     {
+     "title": "ENERGY NORTH: Oil Sands Now Has Policies Needed to Boost Output, Canada Says",
+     "source": "EnergyNow.com",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQnY5alVGd3FEMEhaRmRMOVlEN05neHR6QjM2ZUF5VUdHdkFMVWFkbHNpQ291T2pCX00zbHZhMlJMX0dUanRTb1d6ZTVZaTRuTzRSRXJlZDQ0TWtSZ1RRbGtUd1dDb0RJQkVpaUMxQVBXREV3eXI4T0paRnZnYi1nX2Z6V2h6Tk5FQ2xLWXVrNFIteVFPenow?oc=5",
+     "when": "2026-12-28 15:17",
+     "ts": 1798471045.0,
+     "flag": false
+    },
+    {
      "title": "Fort McMurray Leaders Frustrated by CNRL Mine Expansion Delay",
      "source": "EnergyNow",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNXzdMUFdzVXEzcnc4LXVPek44VTFPRUtyeGVVR0hteVdMSjJDbkFTb2JRNjJFazFGNUo1Q1V5SUExV1R5V0VuQVJicHQ5b04tTzhINElpczRNXzF5NkFDMWhhWmdlT1c3aW5RWU5yY1lZOFNlMW5FMUNIbEFxSzJGVHhlNElZRGgxMURXTmJJM01JRDhVeGc?oc=5",
@@ -380,14 +397,6 @@
      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUFJMMk9XdFdoRGlQWWJib2dBbWZ2Ylo2MmcxVTFrM084d0hhUXluYjNmc1I5c3gwYTV2UzBkMkxMc1VneGdyU2twUFpxTHBZa1BpbElMRkxHNGRhLXpFcHhRVW9rMldrSjV3dVRfb3RjVVVvUExxMWhiMFY2QkR4dEFNOHE0aXpzNFRyZUZ1dGVHOGFuTk9SRFQ4LVo4UDIzaDl6Y2FfbVlxTG9hWW5ocnpRU2EwbGFGVnZyS0l3?oc=5",
      "when": "2026-12-28 15:10",
      "ts": 1798470610.0,
-     "flag": false
-    },
-    {
-     "title": "FACING SCEPTICISM: Kevin O\u2019Leary\u2019s Huge Data Center in Alberta Faces a Skeptical Public",
-     "source": "EnergyNow",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZm9SVlFwVHRhXzkycjNDbGl6Ri10TThqNlhLc3IxeThrUFlVLVhGX3ZIS1RUc1FLT284VGRNekFUTmhSRjZiZXZuVXFzWXpPYjJWZENCQlJLZF9Zb1JNZFVtM2NaUVB1cmp0VmVpbVRsUjZOaVNXa0o5N0hxWHJCX2dMbHV6TkZSOWpBMkkxSGlxd1NZd0tuMzk0TQ?oc=5",
-     "when": "2026-12-28 15:09",
-     "ts": 1798470594.0,
      "flag": false
     }
    ]
@@ -656,18 +665,18 @@
     {
      "title": "BMO: SEC Form FWP filed by Bank Of Montreal",
      "source": "Quantisnow",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQkZFOWcweHVqMm85VWR6Sk1YaktyeUVHbHRNc0UtOUN0N2dnN1h3dzVVOXg3RGhIWlBIb2dzREVpSHJyQTFvcEpocTdqWHl1Ty1pV1UtbGF3M3BqYmo4SkFnaUZjYllUZ2pnTW1wYnhKaWNqSkttTVpSSHdMRGJXSmpRdw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOckZJU2U4V0lFdHRVVGpfeEpKLTdpeTJSNmFSbUpMeF94c0ROS2h0aGpCclk2VW1UMG1ZQmdpRTQ0U1BVRXdJX1Y3azhLR1R4LXFIWjlETFBiSHpzekl2TDFrVWNsTzhwbHZqdjN3N2R2b1p6Y3dxX2tIakt2NUx5U1BFdzU1c1ZO?oc=5",
      "when": "2026-12-28 19:58",
      "ts": 1798487927.0,
      "flag": true
     },
     {
-     "title": "Zoom Video Communications Inc: Buy by Royal Bank of Canada (Oct 21, 2026)",
-     "source": "www.sharewise.com",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbnRXTE1GZ2dFWWRFR2NzNDBSWUJKQ0hral9mVHAzMGJHaEhKcDczcTlSdXRBZXo1RWJxX1NGdmUwbXN5QnNlODFoUG5HRUFvbENvS2FOTEViMXNnTUlPd3lPem5ZUk5HNzJvU0xyYTZzTk5JRWhBLTBEWDNnN200anRhWFRpSTNfYV94anlLMGl6cVZlTXAwUUJUM2NTc3RER3dRSA?oc=5",
-     "when": "2026-12-28 16:08",
-     "ts": 1798474093.0,
-     "flag": false
+     "title": "TD: SEC Form FWP filed by Toronto Dominion Bank",
+     "source": "Quantisnow",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQclE3c2xYbWlueGJxSWJYdE4yZ1NaTVhGZGdlN1dFSDM5a1pGanBabkVfbTM4bTdKbVVrZFVJSFFHSWJhbmd6TE5uMzNPaG4yZkM5N29UcDhubTlVdU9JVEwtWGlqRXJiX0dmU0M2MW8wRUtpb1FDRXNMVUd2RzlIQXlSSjNNUWQ0VWxycHZUYw?oc=5",
+     "when": "2026-12-28 18:23",
+     "ts": 1798482227.0,
+     "flag": true
     }
    ]
   },
@@ -750,19 +759,19 @@
      "flag": false
     },
     {
+     "title": "Form 4 Yum China Holdings: Joey Wat (Director, CEO) For: 22 December",
+     "source": "Investing.com Canada",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOamdSd2UwMExnMm9mYWJMN2hFVnJMOGlHOUtsSUFLN2ZIYUtiQi1FQzFVa0xZYnRtc3RxcW5SaU5TYlI2ZlZaRlVJc3NjV0dlV1p4Q01jS2JneXdiRmFMdFkxOWg0dWJhbjdydWZRZllVWkJVRTFsNW50RndFdFl4cDctTXBBRm1EemkwV0o3UElodVMzUVJXV0FiWTFySk5qVXZNZzRDdXZScGUxSFFPSnVqekNVTUpiM0V2X0NwOWJfQQ?oc=5",
+     "when": "2026-12-28 12:36",
+     "ts": 1798461394.0,
+     "flag": false
+    },
+    {
      "title": "Form 4 Yum China Holdings: Jerry Ding (Chief People Officer) For: 22 December",
      "source": "Investing.com Canada",
      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeFRHSmRpa0dsXzkwaG5yZ19ZOWdtTDRaWUVUQ0paZUNHTjVRYWZZTTNwSE02UDkwdkkwcV9RSlV2TTVFdWM4ZUtoN3VETzd0akxZYlpCMXR6TnNTYURRaGNDa0VLNk1YY0ZOR3lqM1hGSVU3eWtiVTA2dTdtdEs5X1E5aTdqckJKMU1HaWE2ZlJ4SncyMk16UndyYUdPRFJqajNacHN3djFLdl9hNHpVcmc3SkRVYkh0NXp6dTA1OHF5TFgtcUd4QUxXYkF6ZUE?oc=5",
      "when": "2026-12-28 12:33",
      "ts": 1798461190.0,
-     "flag": false
-    },
-    {
-     "title": "Form 4 Yum China Holdings: Pingping Liu (CLO) For: 22 December By Investing.com",
-     "source": "Investing.com South Africa",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc01IdFlGb0xDZWQ0cmlwa2taY284WS12amtldXJJX3dDdTFrUXkxS0dhdEtNaU9KS0hCRGVDdWNCX25KR0JJTm9wZzFHZ2QzTDNYci02TWVLTThhUHdYU1FaMzJPT0xxaGM3d1F3d2ZFZ3pVcFlTRTZ2R1lQRDNwZVc4ZUh4dkxzeVdrdGo3el9zWWxvNXRpV29fbGwwQXJLcFJxa2JPRThNallURk5RZW9lV09ONjFCR1ow?oc=5",
-     "when": "2026-12-28 12:21",
-     "ts": 1798460463.0,
      "flag": false
     },
     {
@@ -1037,6 +1046,14 @@
      "flag": false
     },
     {
+     "title": "Bringing AI Closer to the Action: The Rise of Physical AI and Edge Intelligence in India",
+     "source": "Bisinfotech",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYVllQi1uNEU3TGhSajEzbFVvZmNGU1U0YlVPX0VkZW1NV2dnMXhXVXBqbWxhcG9XMGtmeDZZRUxELXVRYVU3VThWZ05vZGpXQ1Z0V052WVdkTXh1bEFkMTdROFE1clNDVHBYWWVPR1dtUzFNTnZnc05nM1JobFFoMmxpaXFvUUZBaF82YUFrd2I5Zy1DNWdvRnVJYjNldmNKU0tjdUZoOUEza2V6OGJ0eEZESkg1LWs?oc=5",
+     "when": "2026-12-28 11:11",
+     "ts": 1798456292.0,
+     "flag": false
+    },
+    {
      "title": "Top 10 Best Semiconductor Design Companies In India In 2027",
      "source": "Inventiva",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTTJrTjgtSmFjQnRtazZUWFY0NDM2aXJaZnd0ZDRXVURFLTBnQzBEcnJIbm83Z3E3anlqZ2ZVWTZqX19ha1pRS1NsM1RrQV96M2RkLVNXdVZ6RFlQdFFxMDhndHBlY0FJQXJFYWFTYnNVVVEwV052Yll3YVVoQ1JfLWs1M3JxSXRvTkpQTWVCN2pwX0lDY0ZXdWF2QQ?oc=5",
@@ -1050,14 +1067,6 @@
      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNdTlqMi00TkpJdUxOMFM0M2F1dk0ydEVKQVFiN1VNOVZ1RFBMbElzdkRGQ05nSEQ0OVRQdHZGUEs3Znk0TnRoRXlyS3VSYUhtQm5TRWszdWNWbUh4dTFpSzkxWUNQLWZVMWFWVDJCR2NtdEE1WFRtbU43dmdWZV93c2VsT1llbFFsSV9kVjJiRjVmeUxPYjRwX3g4QkZZSzB1VFpteFdZZVdQRV9EenFrM3Bkd1N1SExESUZoNERwQlYzM0dTa25HNk4xVGtXODJIcmNNdlJnNDJocnNZOUpUQlVJX3l2ZHB3Y0dfOWFMUU9TeEpwa2szdFdkc2J5SHM5NDJPMTAyQVZkTFl2MjlQYXk2RUpmTGRpdk9Ocl9sVjB3aGNMS0HSAe8BQVVfeXFMUDlhaGF5RzdIMmNva21Xa0tNc3BMaUpMRTYxRlZjZkctZG96V3V3OEU5elF0NXpoamxhMmE3Mi15RzZldEp2T0RkWHByQ21mTnVRQ1RxWGdnMU4tbEdmM2R1X24zeTktaVRxYWFtdzlOVFZDdTBpMm1manlzbXhrblRfbEdrNjBWR3dEMnAyOUN3d1lHTGY2eGQxZThTWlNvcjdSaGRxUUxvSnEzNkN2ODJvQzdDdEhVdVRXMUJaWGVvQkc1cmtDY2toVXhqRHhyU1VoUXFWWnBHaENaZ1FKRzdUUGNVZEw3T2RyS3JPVkk?oc=5",
      "when": "2026-12-28 02:14",
      "ts": 1798424041.0,
-     "flag": false
-    },
-    {
-     "title": "Ajith Mekkoth to Become NXP Chief Technology Officer in 2027",
-     "source": "https://hrtoday.in/",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZGloLXF1M1Y5SjBvMDlOcjB4cTVRa05LR1FwV3Ewd280SFR1RFlNQVM4OFZNRXozX2RnNWdBaE11LXNQWkt1Zm1OZWluUVYzbWI5RUtyWTk1TkxSYUhYNEJXd2NzYjBCYmVhY3RYNHJkYVloTzFmOS1aWmtrNjNYUUpLcXNyenc?oc=5",
-     "when": "2026-12-27 22:43",
-     "ts": 1798411423.0,
      "flag": false
     }
    ]
@@ -1092,6 +1101,14 @@
    "deep": null,
    "news": [
     {
+     "title": "Extraordinary matching gifts double the impact of local news in Richland County",
+     "source": "NewsBreak: Local News & Alerts",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRndWMlQ0NU83a1B5Rlg1UGUwdFJJNWd1Y0g0RUVBT1dtNUY3WWFfQ0RMQVlXQTBFd1ZXdUdraXltME5mNGd6OGgtWmRvOTRLRDJfMmhkRlpudDNKOHd5VjUxWmxsTWR3NWFoU1RxOG9mNjJPVmh0cHpQc09nWW1fWnZucVdvcW53UXM2ajVLaUtROUh4aWFUM1hxcFY4U0xDSFp5a3hCVVBBdVVnLTl1LWJIa19PX3JXOFdibHdEVERXNnhIVDVONW1FM2pscXpBUzU3dS0wMUxGRmdhaFE?oc=5",
+     "when": "2026-12-28 12:42",
+     "ts": 1798461722.0,
+     "flag": false
+    },
+    {
      "title": "The Gorman-Rupp Company",
      "source": "yespress.io",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DVXdDNlBpdjZoWmxGWVd6RGtoX0E2VHYzb2oxcndXeXlNVGljT1E4NDNlRlV4cHIwM1JfYmdqSHoxNF96S0VWSnU0R0JPREZRcEtxTk53?oc=5",
@@ -1114,48 +1131,7 @@
    "story": "Local quarry monopolies; big Lhoist deal added debt + new shares; P/E ~39.",
    "src": "https://ir.martinmarietta.com/news-releases/news-release-details/martin-marietta-reports-record-third-quarter-2026-results-and",
    "deep": null,
-   "news": [
-    {
-     "title": "Univest Securities, LLC Announces Closing of $6.0 Million...",
-     "source": "Quantisnow",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZEI1M2dZYUhPcmZMdXhzUEdWcm52WVJSaXhVMjFsbG1UUjlNYThva2pSSDM5aTlTaU1iR3BlSkpuSWNzSWVkeGxuRThGT2FRRzZLSEk5cUdHS09ENUJKOVNmdUI1LVZuTHNPRjQtUW11Y1NsNXZXU3VFbF80b0RqZ3ZSRWhHNW9INF9zNG8tb2JxQXdyd0NOOGx4aFBDckw1Nm9DTjFxb0tZOTd6T0NMcmxMNGt4Zw?oc=5",
-     "when": "2026-12-28 22:38",
-     "ts": 1798497539.0,
-     "flag": false
-    },
-    {
-     "title": "Jack Hodge Obituary",
-     "source": "Knoxville News Sentinel",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TNk9rbk1pRWgwcm8wZlhTV3NvSTAwM3VGVkZqSk5YbWNLbkdDS3ducnVlb0ZZcEo0VFdUNUM1U3AweV83UW9NTXlWUklLRUF0U0R5bzFwa1pnZzA?oc=5",
-     "when": "2026-12-28 17:50",
-     "ts": 1798480235.0,
-     "flag": false
-    },
-    {
-     "title": "Carmel quarry water level down about 85 feet as city releases White River flood review",
-     "source": "Hoosier Enquirer",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPU0FNdFNNbzFZM0ZtSjFVVjVzbmJoMXAzZU1lSTNwd3FWdi1xT0MzYzJtTVZGOFNyZHYtb2JpUW1VNFduUVVXazd1azZycnhkZTQ0SEZQa1hhem42Z3RSMzdhMUUyTUZYaVNEdUFmQjNXaHBvZHQ5em5DOW10aXJYQllIdTZSTm9xZFdHaV9TbG04ZVRTalc5WlNXY3YyRHdjcGtJLVdhdjhBQ1BRMHItZXJtRGZBVmdhOUs0bE5YcHY?oc=5",
-     "when": "2026-12-28 13:35",
-     "ts": 1798464919.0,
-     "flag": false
-    },
-    {
-     "title": "Materials stocks with the highest relative strength index readings in 2026 (XLB)",
-     "source": "Seeking Alpha",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ1U5NmJ0Nm5WUndCcnFEQWRLZWx3NVB2UnhsTERseVFaeVVVWU1VS2lVYUc0M0VUN3pibnZFbTRKbWFTUmZ2R1NwRnF2cnFBSmo2d3lmMDVVNHV3SFZOWW5oc0pBYkRGdG52N3kwSVFreHZfYVMxbFlZZnYtQ3VjMngwaWJqNUMwc1h3eDZoWHV2Xy1hbFJXaG5ZTkNjeUY4TnRpU21GRXFiZW1ESDN2dUR3?oc=5",
-     "when": "2026-12-28 11:51",
-     "ts": 1798458694.0,
-     "flag": false
-    },
-    {
-     "title": "Conrad T. Williams",
-     "source": "The Virgin Islands Daily News",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSzRjOXNGQ25QQkFaYWQ0bUQ5bFpPZGtEQ2w4X3hUVURPcGVjQm5tZVBnSEFCMGdrUGhTWkZoNnBMbl9qaVlTRldQZlh1RGlDa3BfZ2pPOFN6LWYwLXJrLTlEc2pxVk5WQnlSdzliNWs0V3I5LU5nTDBKaXcyWHZqTThQU281TEFhT0QwY0hxUUlwZkg4ZF83SksxWDMxZHZrWjIyTEd0ZW9yTG1EWjk0ZUhtdDNjbXB5?oc=5",
-     "when": "2026-12-28 07:00",
-     "ts": 1798441200.0,
-     "flag": false
-    }
-   ]
+   "news": []
   },
   {
    "tk": "GOOGL",
@@ -1197,10 +1173,10 @@
     },
     {
      "title": "I Own Alphabet Stock. Do I Really Need to Buy SpaceX and Anthropic in 2027?",
-     "source": "The Motley Fool",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYU9CQktvVExwUE9ja2dUVjFvNFAxYVpFQl9keFd4X1VyVFJzR0J6YnVXV29qV19uR09TWjdMTzBiNG85MU93LXZ5aW5TR0NVSmhXSHBMcWFIMTRQOHhVbTd0N1Nndy0xMXVYT1FHQmRuVDlBWEZPWUdSUlYzVTBqdW0tOF8wMGF2ZUJqbXEtZXBacjNfWUZZTlkyeDV0a2Vua20ydEk4TkgtWXlMaDlFS1l5SFdYc2c?oc=5",
-     "when": "2026-12-27 19:33",
-     "ts": 1798399981.0,
+     "source": "Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPalE4Q3I1Mzc1SUJsRXNKc3FRSFFtcDdFVlo2dHFpcWNESGFOYVNRM3dwVFl0emtyNVVaS3lOSXdSOTV4a0ltekRhejVYOTdYR1BhN3RSV2lZXzdkU2hNUVBnWG9aSmZjQTV6bGI1T2xqbnFfVzVXZ0RQekc3UDJwLVN0TVlSZlBHSkhwbXg5aWVYLVVqUlMxZ0lVWHNJbkhp?oc=5",
+     "when": "2026-12-27 19:53",
+     "ts": 1798401180.0,
      "flag": false
     },
     {
