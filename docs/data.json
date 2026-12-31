@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31 21:04 UTC",
- "usdcad": 1.4464,
+ "updated": "2026-12-31 21:23 UTC",
+ "usdcad": 1.4466,
  "portfolio": {
   "start": "2026-11-12",
   "start_cash": 10000.0,
-  "value": 10139.01,
+  "value": 10139.09,
   "pct": 0.0139,
   "bench": 9677.92,
   "bench_pct": -0.0322,
@@ -23,8 +23,8 @@
    {
     "tk": "ITUB",
     "cost": 500,
-    "value": 458.54,
-    "pct": -0.0829,
+    "value": 458.61,
+    "pct": -0.0828,
     "px": 6.82,
     "buy_px": 7.32,
     "cur": "USD",
@@ -287,11 +287,11 @@
      "flag": false
     },
     {
-     "title": "CGI Inc. Cl A stock rises Tuesday, outperforms market",
-     "source": "MarketWatch",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZHhzUVlveFVWUFg2dTVNdTN5dTZ6NzZSYUxvc0FoNTdialBSS2NiRFRMWG02dElraFk0SWJVRjAyX29BZHNfa3AxSXJjcXFVd1U1dmkxNGtFZlRBUndud3pBRVNmcWJVYUtqSVRNVXRxMFNHaDVwTFFFUU15emFfY0RoUUlhcXlfbS1zdll0VHZKNTZueURFMnIzYkd5ZngzWVFFWl9CYmhMTzcybFVsVQ?oc=5",
-     "when": "2026-12-29 21:32",
-     "ts": 1798579920.0,
+     "title": "CGI Inc. (GIB) Stock forecasts",
+     "source": "Yahoo Finance Australia",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUVJzS1N5QzlvX29WSGFsOVlHRGRMOENSdjM1UWg3dmtzX3ZpeVRYTUpxZ2lmSHpkQjlaYW5yTGhyUzA1Q0F4YUsyMEtBeHN5a2FGVnV4dWlHaXFwcDA1QlAyZ3lGNHBqZWhmdXA4Yy1aR29RNDBxM2RkeW5OWXF5aW1keVFUckYyb091RDFsRTBVX28?oc=5",
+     "when": "2026-12-30 08:00",
+     "ts": 1798617600.0,
      "flag": false
     }
    ]
@@ -328,10 +328,10 @@
    "tk": "BBVA",
    "name": "BBVA (Spain bank, mostly Mexico)",
    "cur": "US$",
-   "px": 22.91,
-   "chg": -0.0078,
+   "px": 22.89,
+   "chg": -0.0087,
    "buy": 21.02,
-   "gap": -0.0825,
+   "gap": -0.0817,
    "verdict": "\u274c PASS for now",
    "what": "BBVA: Spanish bank, mostly Mexico.",
    "story": "Profit +19%; Spain miss; Mexico/Turkey risk. ~6% above buy price.",
@@ -444,10 +444,10 @@
    "tk": "WMS",
    "name": "Advanced Drainage Systems",
    "cur": "US$",
-   "px": 109.6,
-   "chg": -0.014,
+   "px": 109.61,
+   "chg": -0.0139,
    "buy": 71.5,
-   "gap": -0.3476,
+   "gap": -0.3477,
    "verdict": "GREAT - wait for price",
    "what": "Plastic stormwater/drainage pipes (replacing concrete).",
    "story": "Leader with scale + recycling cost edge; construction weak, 23x earnings now.",
@@ -524,10 +524,10 @@
    "tk": "MLI",
    "name": "Mueller Industries",
    "cur": "US$",
-   "px": 51.04,
-   "chg": -0.0051,
+   "px": 51.06,
+   "chg": -0.0047,
    "buy": 32.18,
-   "gap": -0.3695,
+   "gap": -0.3698,
    "verdict": "GREAT - wait for price",
    "what": "Mueller: copper pipes + fittings.",
    "story": "Sales +31% from data centers, $1.5B cash; copper squeezing margins.",
@@ -656,8 +656,8 @@
     },
     {
      "title": "CIBC Asset Management announces revised CIBC ETF cash distributions for December 2026",
-     "source": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdzRGazU3NmZodGp2c2stbkZaQnJUMlFlNVRWaU1QMVItZUFCNWVVZlZES1JLMWROUmcwdzNnQ1hNNHE3cE9HMk51OFFhNElrZkt3cl9ra1luT1RYb2N2dUtjR29DMzByMUNoS2VLZ2xEdUpuZ3cxLWhuUTlweFZqenNtdlVIVlg5VE1yV0hPX3JkTmxpbUNFUjVuNUdxdkdjcVhVZmZhQQ?oc=5",
+     "source": "Financial Times",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON1ZITzRkTkthdS01aktNQkZ1cUVhTWo1MHE4WTEwMUxyYWFuVWpuRkQxNGs3eDJJeHhubC1qd3J0WUpodU9FbkNRM2RDeWlwRm9FNm1DYndSUFZNOWc1LU81R0Y2Nlhnd1NyMkJXaktTZ0xienA3cXlaM0N3a3A1Z3FyRHBlcEdZNW43YXRRcGZuMHRFdlE?oc=5",
      "when": "2026-12-30 21:00",
      "ts": 1798664400.0,
      "flag": false
@@ -686,6 +686,14 @@
    "src": "https://www.rbc.com/investor-relations/_assets-custom/pdf/2026q3_report.pdf",
    "deep": null,
    "news": [
+    {
+     "title": "Royal Bank Of Canada (RY): RBC notes pay quarterly coupon if indexes hold, due 2031",
+     "source": "Quantisnow",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOHVpSUdVQjdJSVJoTjB2QzNoUk9TN083dGs1UnY0VkhKYTBEZmc4ZmFJRTlaekZ5ZDU1bVNQVGpkaXluWE1wdW9JWlh0ZzJua0k5LUZSMmpLQ0JOUHdiNXJfZE5iOWIxX1ZuQUFxdHVMdHMwdVFVYXUzQlNwUWd5T01RZlhqeGJ6cG9tSWtn?oc=5",
+     "when": "2026-12-31 21:05",
+     "ts": 1798751115.0,
+     "flag": false
+    },
     {
      "title": "Royal Bank Of Canada (RY): Notes tied to CrowdStrike stock offer memory coupons and auto-call",
      "source": "Quantisnow",
@@ -717,14 +725,6 @@
      "when": "2026-12-31 16:25",
      "ts": 1798734320.0,
      "flag": false
-    },
-    {
-     "title": "Royal Bank of Canada stock holds C$259.11 support amid oversold Stoch RSI and low volatility",
-     "source": "Traders Union",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZkJrLW43RGJtZlE2Z2t2Z0xMVUZLbEsyb3U2MFNNVHJHUUsxMnloSDNvZEg1RTFFYmV3Mm1IdWRuN2FkYjBab1IyMnF0YkM5ZmMzSzF6VXNhRGV5VDc5UU9uT1FMaExoRFcwQ0Q0WnhRbV9hX0F1YUtvNVoyeVRuOENn?oc=5",
-     "when": "2026-12-31 14:41",
-     "ts": 1798728105.0,
-     "flag": false
     }
    ]
   },
@@ -733,7 +733,7 @@
    "name": "Logitech",
    "cur": "US$",
    "px": 97.73,
-   "chg": -0.0209,
+   "chg": -0.0207,
    "buy": 51.02,
    "gap": -0.4779,
    "verdict": "GREAT - wait for price",
@@ -788,10 +788,10 @@
    "tk": "YUMC",
    "name": "Yum China",
    "cur": "US$",
-   "px": 53.53,
-   "chg": 0.0006,
+   "px": 53.52,
+   "chg": 0.0004,
    "buy": 25.55,
-   "gap": -0.5227,
+   "gap": -0.5226,
    "verdict": "GREAT - wait for price",
    "what": "Yum China: KFC + Pizza Hut in China.",
    "story": "EPS +20%, net cash, big buybacks; China consumer + political risk.",
@@ -876,10 +876,10 @@
    "tk": "IBN",
    "name": "ICICI Bank",
    "cur": "US$",
-   "px": 36.94,
-   "chg": 0.0008,
+   "px": 36.95,
+   "chg": 0.0011,
    "buy": 16.67,
-   "gap": -0.5487,
+   "gap": -0.5488,
    "verdict": "GREAT - wait for price",
    "what": "ICICI: India's #2 private bank.",
    "story": "Profit +20%, very low bad loans; India growth runway. Priced at premium.",
@@ -932,10 +932,10 @@
    "tk": "SSD",
    "name": "Simpson Manufacturing",
    "cur": "US$",
-   "px": 177.17,
-   "chg": -0.0135,
+   "px": 177.22,
+   "chg": -0.0132,
    "buy": 73.86,
-   "gap": -0.5831,
+   "gap": -0.5832,
    "verdict": "GREAT - wait for price",
    "what": "Strong-Tie steel connectors for wood-frame buildings.",
    "story": "Margins 22% even in weak housing; dominant brand + building-code loyalty.",
@@ -1020,10 +1020,10 @@
    "tk": "VMI",
    "name": "Valmont Industries",
    "cur": "US$",
-   "px": 403.57,
-   "chg": -0.0021,
+   "px": 403.12,
+   "chg": -0.0032,
    "buy": 160.21,
-   "gap": -0.603,
+   "gap": -0.6026,
    "verdict": "GREAT - wait for price",
    "what": "Valmont: utility poles + Valley irrigation.",
    "story": "EPS +25%, low debt; grid boom priced in.",
@@ -1041,9 +1041,17 @@
     {
      "title": "Valmont Industries, Inc. (VMI) Stock Forecasts",
      "source": "Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQakt2MWNuYS1KbnRPOXBGbzNldTZtR3BzcTJFem5hZG9jYU1IOEdXWklOWHBuOGFGcS1yS3NqVDVwaHVqUlAtNkhpZkUzeW1oa2syb3IzaFNwR181a3U1XzVybHZOOUVQaTlHbmxsMjlCRHpyMXp1MTdhc3BLYUJhLVk4bzJqanJLTlY2TzdFaFNPRHc?oc=5",
-     "when": "2026-12-31 03:39",
-     "ts": 1798688372.0,
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTzhaUm5fTnJKeGNOZktMWHM3YkVHS3A0a1N6RlJvRnFEYy1xRElwQUxPcGpBaUVDUzdxNDVQOVdzVFpna2xiYWZBMEVYMmNndDgzZEhXUFJPanVBOEJuWjZ4RV9MVHpWTm5pVTJsUUtlVFVTekNEM0k1OTIzemRkWmg2ZGhzSGZ0Z3M1X2JteEV5bXc?oc=5",
+     "when": "2026-12-31 13:14",
+     "ts": 1798722883.0,
+     "flag": false
+    },
+    {
+     "title": "Nigeria Signs MoU With Global Irrigation Firm For 40,000-hectare Pilot Project",
+     "source": "LEADERSHIP Newspapers",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQVdQRkZ1c3JMSTJpbWc1Q0FrWTZkdGh4eGxTbVl1TWx1WVR6clI3ejFlT0FXdkE0THlkb0xKUUdzcEtia201SDNWQzhfSmlvR1pUNmxWQzdxSjNPcmRKMjhDQnJmdlc1NmtQN2hTS3FKQWtsYWFPcmRjanprUlRDM1U5X0FPdE5BNVc3aUNmNkNGU3RSV1ltWHBvWWx4T3ZtYXc?oc=5",
+     "when": "2026-12-31 08:54",
+     "ts": 1798707286.0,
      "flag": false
     },
     {
@@ -1061,14 +1069,6 @@
      "when": "2026-12-30 21:30",
      "ts": 1798666213.0,
      "flag": true
-    },
-    {
-     "title": "Valmont Industries, Inc. (VMI) Stock Forecasts",
-     "source": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRkZjd2t1X2ZQLS03VExWUTkzVDhMaDdxY2VUNVA3VVR0QWtpVzFUclNWSkc2aUVVMU1oS2J6TERaM24tVHJtVmRNOElILUl4LUFIR3lkczZDUVFveElacWJSd3NwcXFlaUFPd2pZSTJrZkVKaUVqNUhabkc4aS14czlYNmlEN3hZZXlMbGdZUQ?oc=5",
-     "when": "2026-12-30 20:51",
-     "ts": 1798663874.0,
-     "flag": false
     }
    ]
   },
@@ -1133,7 +1133,7 @@
    "name": "Interparfums",
    "cur": "US$",
    "px": 119.34,
-   "chg": -0.0068,
+   "chg": -0.0072,
    "buy": 45.73,
    "gap": -0.6168,
    "verdict": "GREAT - wait for price",
@@ -1191,6 +1191,14 @@
      "flag": false
     },
     {
+     "title": "Form 4 LeMaitre Vascular Inc: David B. Roberts (Director, President and Director) For: 28 December",
+     "source": "Investing.com India",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbTNhVzVVNmZOcVRXM3U1Sm1QN3A3WG9TUnJ3MjNpOG8xbnkxZHF6M2tBTjNsaWFZZkNlM2IyZTZua2RSVVhWS0ZFb1JiYktZYW1QQU01dkZrZy1jZGNNQnVTbzROMXNIWkF5cWIyOE05SVpENlY2dDQ2ekJ4aUVoM3dJUUx5QUNQNHhiczJjdUdpUGVMMjhoZ1V3Zi1NVi1vOHNYdmFUaE0tLVhGUzV6OGZvZUUwd3c5QjZ1UkJQX3daUVVpUHBEWTI5eHZ1ZDhKQ1RUY2FkU1J3LWhPeFZpYXRVRFFXUVFy?oc=5",
+     "when": "2026-12-29 22:43",
+     "ts": 1798584238.0,
+     "flag": false
+    },
+    {
      "title": "LeMaitre Vascular President Roberts Exercises 3,350 Options",
      "source": "kalkine.com",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ25BamxCcVR3VmpqSDVnN0MyanRtNnphZEQ1OFpYT09lclVQcV9QbWxvanRPbjZqNUtFX25ncC1qMHBZWVdSNnJfVi1nV0xpS2tNRC1udjVXUjBPRE1pd09LYzRDdkVoWlRVZ1g4TDlVcEM2TFpKSkExZWd4S19QN0l5Z0V0empkTlJjVEt3MERlRnJWakFhbE9CSFJ1QQ?oc=5",
@@ -1204,10 +1212,10 @@
    "tk": "GRC",
    "name": "Gorman-Rupp",
    "cur": "US$",
-   "px": 66.55,
-   "chg": -0.0157,
+   "px": 66.62,
+   "chg": -0.0167,
    "buy": 18.21,
-   "gap": -0.7264,
+   "gap": -0.7267,
    "verdict": "GREAT - wait for price",
    "what": "Gorman-Rupp: water/industrial pumps.",
    "story": "Record sales; durable 100-year niche; orders flat, P/E 25.",
@@ -1236,32 +1244,16 @@
    "tk": "MLM",
    "name": "Martin Marietta Materials",
    "cur": "US$",
-   "px": 551.01,
-   "chg": -0.013,
+   "px": 550.84,
+   "chg": -0.0133,
    "buy": 130.36,
-   "gap": -0.7634,
+   "gap": -0.7633,
    "verdict": "GREAT - wait for price",
    "what": "Martin Marietta: quarries (crushed stone, gravel).",
    "story": "Local quarry monopolies; big Lhoist deal added debt + new shares; P/E ~39.",
    "src": "https://ir.martinmarietta.com/news-releases/news-release-details/martin-marietta-reports-record-third-quarter-2026-results-and",
    "deep": null,
    "news": [
-    {
-     "title": "Martin Marietta Materials, Inc. (MLM) Stock Forecasts",
-     "source": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRlBlSTcyYmRnX3c5eE1NVVEyLV9Cd2ctNUNNeHl1U1dxanNwVjhoaHE0YWFzUWdnY2tyQjFhOE1BMUZwNW5BMm1ISE11VXZoTl9PLTFudDgyZkc0REFxMUtRaXVBNGQ2cXZXZ1ZmQU5jOGdGUkE5OWl4dWFiS1RTc0tQVDdpd1BiNS1aWFpiMA?oc=5",
-     "when": "2026-12-31 09:04",
-     "ts": 1798707862.0,
-     "flag": false
-    },
-    {
-     "title": "Martin Marietta Materials, Inc. (MLM) Stock Forecasts",
-     "source": "Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbXJDNnBSbEM1bmxORjdzY3lJZ0xCNEJYMnhYVjBoWTlxcjQySTdHT2RWVnV5WkZXV1FfYmxibHRIRlBKamdZUkFpU0hZOWM0Z2w4aENTTXRXN1ZDSVVVRUxITng4NC1KLXFObWJjMlZWdVpfcTFaVmFjVEx3TFNlTTV5TGVhVl9vU3FNb0hBZ2k?oc=5",
-     "when": "2026-12-31 05:04",
-     "ts": 1798693491.0,
-     "flag": false
-    },
     {
      "title": "Martin Marietta stock gets Iowa permit recommendation on December 17, 2026",
      "source": "AD HOC NEWS",
@@ -1284,6 +1276,22 @@
      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcEF4ZU1tVkdBV0h3aW9Ca3FWYU1CQnFYRUk2Y0xyWEdCUlpjMV9GQ2xmSFg1SFFVZnZOdHRxU1ozaG1iRmRFMXZndVpKTkxCQ1U5RTMxRGJmTExwYVRNXzB5bzhDQ2lpbWZ1TG5pT2xhbVZhZ0tiektnV2JQN2ppTS1xZl80U3l5QVl2MDBGcWN0UUFrWE1BUWVpdnVxTVFRRzJtV0cycy02eVY3MHJiNFpSU2NGaGRRNVpMSTVaWUo3ZHpqUjVtVENHQzZwSThPSm5ROW0wYzVyMUdnaXFHcFlXeTJaTXpvcUxibDdKZHRKYmFmTGc?oc=5",
      "when": "2026-12-30 21:53",
      "ts": 1798667580.0,
+     "flag": false
+    },
+    {
+     "title": "Martin Marietta Materials, Inc. (MLM) Stock Forecasts",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ3dESGJMUllzd0RGVHVKMFhmYW1tZUtKN21xUFludE9LXzFSeGI4TWlnYjM5N1dlanUwbU5sUkFxNVNhaEM3TEVLbF9Zb0x2TXdRRmY3dG9rRE9tMVpPYzRDUEhSa0lsbElqSmZLWGVfN2UyeUN0Nk5xaDB6bmlWcTEwX3U1TFF2OVhWUWhB?oc=5",
+     "when": "2026-12-30 19:20",
+     "ts": 1798658407.0,
+     "flag": false
+    },
+    {
+     "title": "Martin Marietta Materials, Inc. (MLM) Stock forecasts",
+     "source": "Yahoo Finance Australia",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVEpBZUJtLXU0Qk9TbTI1YUl0Zk16Um5tcU5lLXlmUGVMenFIQTZNc2gzRzlCMnZ4ZF9QNTFRcGxGa3luaER1eFItVnJtY0s2LVJlN214Vi1TVGJQNERzUmlra2U0SGlTR3N1VDQ0QzNRRlY3bTItS1ZNd1NqY0ZCSHExcXdvY1NNM29QY1Rmbjk?oc=5",
+     "when": "2026-12-30 16:25",
+     "ts": 1798647958.0,
      "flag": false
     }
    ]
